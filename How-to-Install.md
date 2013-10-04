@@ -40,6 +40,7 @@ git clone git@github.com:secure411dotorg/OpenGL-Malicious-Host-Finder.git
 
 ```bash
 cd /opt/OpenGL-Malicious-Host-Finder
+./autogen.sh
 ./configure
 make
 make install
