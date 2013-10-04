@@ -22,3 +22,5 @@ The multilib libraries may not be needed, but if they are, it would be good to h
 ##Windows C++ compiler
 
 The recommended compiler can be downloaded from the [Code Blocks project](http://www.codeblocks.org/downloads/26).
+
+[SDL 2.0 Library](http://www.libsdl.org/download-2.0.php)
