@@ -18,3 +18,7 @@ sudo apt-get install libtinyxml-dev  # TinyXML library (optional)
 ```
 
 The multilib libraries may not be needed, but if they are, it would be good to have them available.
+
+##Windows C++ compiler
+
+The recommended compiler can be downloaded from the [Code Blocks project](http://www.codeblocks.org/downloads/26).
