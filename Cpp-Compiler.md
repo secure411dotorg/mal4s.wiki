@@ -17,6 +17,10 @@ sudo apt-get install libboost-filesystem-dev  # Boost Filesystem library
 sudo apt-get install libtinyxml-dev  # TinyXML library (optional)
 ```
 
+```bash
+sudo apt-get install libsdl1.2-dev libsdl-image1.2-dev libpcre3-dev libfreetype6-dev libglew-dev libglm-dev libboost-filesystem-dev libtinyxml-dev 
+```
+
 The multilib libraries may not be needed, but if they are, it would be good to have them available.
 
 ##Windows C++ compiler
