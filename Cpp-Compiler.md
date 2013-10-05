@@ -4,7 +4,7 @@
 ```
 sudo apt-get update # Update package lists
 
-sudo apt-get install g++-multilib  autoconf libtool
+sudo apt-get install g++ g++-multilib  autoconf libtool
 
 sudo apt-get install libsdl1.2-dev libsdl-image1.2-dev libpcre3-dev libfreetype6-dev libglew-dev libglm-dev libboost-filesystem-dev libtinyxml-dev 
 ```
@@ -12,7 +12,8 @@ sudo apt-get install libsdl1.2-dev libsdl-image1.2-dev libpcre3-dev libfreetype6
 Here's the list individually of what is included above:
 
 ```
-sudo apt-get install g++-multilib  # Installs g++ and multilib
+sudo apt-get install g++ # Installs g++
+sudo apt-get install g++-multilib  # Installs multilib
 sudo apt-get install autoconf  # Installs automatic configuration script builder
 sudo apt-get install libtool  # Installs generic library support script
 # Library files required to compile
