@@ -1,6 +1,10 @@
 ***
 Ideally when you are looking at some Internet domain name or netblock data you can just click on the data and instantly have it displayed in the Malicious Host Finder. (You can do this right now with Ubuntu and Firefox. We are working on linking instructions for Mac and Windows.)
 
+If you have a pre-formatted data file, send it into Malicious Host Finder using STDIN, such as:
+
+`cat myfile.txt|gource`
+
 If you are not working with data that someone else has pre-formatted for Malicious Host Finder, what follows are the details of the input file format expected.
 
 ####Format of custom input file:
