@@ -1,4 +1,4 @@
-[Compile](wiki/Compile-Hub) for Mac, Windows, Ubuntu
+Compile on [Mac](wiki/Compile-on-Mac), [Windows](wiki/Compile-on-Windows), [Ubuntu](wiki/Compile-on-Ubuntu)
 
 [Import data](wiki/Import-Data-Hub)
 
