@@ -65,3 +65,6 @@ COLOR2=`echo "obase=16; ${OCTET2}"|bc`
 COLOR3=`echo "obase=16; ${OCTET3}"|bc`
 ```
 
+####As-yet unused feature - captions on timeline
+
+http://code.google.com/p/gource/wiki/Captions
