@@ -1,4 +1,4 @@
-[See also Share Data out to external programs](wiki/Share-selected-data-hub)
+[See also Share Data out to external programs](Share-selected-data-hub)
 
 Interactive keyboard and mouse commands:
 
