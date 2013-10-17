@@ -37,9 +37,9 @@ make&&make install
 
 ####Next to read: 
 
- - [Cheat Sheet - keyboard and mouse controls](wiki/Cheat-Sheet)
+ - [Cheat Sheet - keyboard and mouse controls](Cheat-Sheet)
 
- - [how to import data](wiki/Import-Data-Hub).
+ - [how to import data](Import-Data-Hub).
 
 ***
 The above guide was simplified from:
