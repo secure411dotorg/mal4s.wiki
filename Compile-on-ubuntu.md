@@ -35,7 +35,7 @@ git pull
 make&&make install
 ```
 
-<B>Next:</B> See 
+####Next to read: 
 
  - [Cheat Sheet - keyboard and mouse controls](/wiki/Cheat-Sheet)
 
