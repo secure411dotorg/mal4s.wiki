@@ -35,7 +35,11 @@ git pull
 make&&make install
 ```
 
-<B>Next:</B> See [how to import data](/wiki/Import-Data-Hub).
+<B>Next:</B> See 
+
+ - [Cheat Sheet - keyboard and mouse controls](/wiki/Cheat-Sheet)
+
+ - [how to import data](/wiki/Import-Data-Hub).
 
 ***
 The above guide was simplified from:
