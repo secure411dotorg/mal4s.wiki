@@ -4,7 +4,7 @@ Get [brew](http://brew.sh) . Seriously they tell the truth, it was incredibly ea
 
 `ruby -e "$(curl -fsSL https://raw.github.com/mxcl/homebrew/go)"`
 
-This makes installing everything that is needed quite easy, as proven by the fact that it installs gource cleanly, ie brew install gource  (That works perfectly for me but won't have the new features we have added.)
+This makes installing everything that is needed quite easy, as proven by the fact that it installs gource cleanly, ie `brew install gource`  (That works perfectly for me but won't have the new features we have added.)
 
 However we are still working on perfecting our mal4s.formula for brew. That means we have tried creating one and still trying to understand all the ins and outs. 
 
