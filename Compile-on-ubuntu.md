@@ -1,0 +1,47 @@
+***
+Tested with Ubuntu 12.04
+***
+
+```
+sudo apt-get update # Update package lists
+
+sudo apt-get install g++ g++-multilib  autoconf libtool
+
+sudo apt-get install libsdl1.2-dev libsdl-image1.2-dev libpcre3-dev libfreetype6-dev libglew-dev libglm-dev libboost-filesystem-dev libtinyxml-dev 
+
+sudo apt-get install git
+
+mkdir /opt;cd /opt
+
+git clone git@github.com:secure411dotorg/OpenGL-Malicious-Host-Finder.git
+
+cd /opt/OpenGL-Malicious-Host-Finder
+./autogen.sh
+./configure
+make
+make install
+```
+
+To check that the program is installed, type in your terminal window:
+
+`gource`
+
+and press the enter key.
+
+####How to Update
+
+```
+git pull
+make&&make install
+```
+
+<B>Next:</B> See [how to import data](/wiki/Import-Data-Hub).
+
+***
+The above guide was simplified from:
+
+https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/How-to-Install
+
+https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Cpp-Compiler
+
+The above URLs contain more detail in case you need it.
