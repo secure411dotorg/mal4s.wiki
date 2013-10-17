@@ -1,3 +1,5 @@
+[See also Share Data out to external programs](wiki/Share-selected-data-hub
+
 Interactive keyboard and mouse commands:
 
           (SPACE) Pause or resume
