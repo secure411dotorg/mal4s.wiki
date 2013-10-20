@@ -1,3 +1,4 @@
+####Needs further testing.  This did not work from a clean install.  Something is missing.
 ---
 
 Get [brew](http://brew.sh) . Seriously they tell the truth, it was incredibly easy to install:
