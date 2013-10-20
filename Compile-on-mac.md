@@ -77,7 +77,7 @@ end
 Now we are ready to install mal4s.
 
 ```
-brew install --use-gcc-4.8 mal4s
+brew install --cc=gcc-4.8 mal4s
 ```
 
 We are working to simplify this install process and work out all the kinks, but those are the steps we took to create our successful compile of mal4s on Mac.
