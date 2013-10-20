@@ -10,7 +10,7 @@ This build of mal4s uses some C++11 code that requires a newer version of GCC (w
 
 ```
 brew tap homebrew/versions
-brew install gcc48  #Should takes a while
+brew install gcc48  #Should take a while
 ```
 
 It is very likely that gcc exists in /usr/bin already, and will be the older version, so the next step is moving that file and linking in the new one.
