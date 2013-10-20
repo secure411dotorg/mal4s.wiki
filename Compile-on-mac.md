@@ -6,7 +6,7 @@ Get [brew](http://brew.sh) . Seriously they tell the truth, it was incredibly ea
 
 After brew finishes installing issue `brew doctor` and `brew update`.  Brew is based on git, and update will clone the Formulas.
 
-This build uses some C++11 code that requires a newer version of GCC (we used 4.8).  This will install gcc 4.8:
+This build of mal4s uses some C++11 code that requires a newer version of GCC (we used 4.8).  This will install gcc 4.8:
 
 ```
 brew tap homebrew/versions
