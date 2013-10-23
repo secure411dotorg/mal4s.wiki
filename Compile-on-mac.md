@@ -26,7 +26,7 @@ require 'formula'
 
 class Mal4s < Formula
 
-    url 'https://github.com/acaudwell/Core.git'
+    url 'https://github.com/secure411dotorg/mal4sCore.git'
     url 'https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder.git'
 
     depends_on :automake
