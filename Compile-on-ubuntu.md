@@ -24,7 +24,7 @@ make install
 
 To check that the program is installed, type in your terminal window:
 
-`gource`
+`mal4s`
 
 and press the enter key.
 
