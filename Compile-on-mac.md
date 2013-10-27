@@ -44,6 +44,7 @@ class Mal4s < Formula
   depends_on 'pcre'
   depends_on 'sdl'
   depends_on 'sdl_image'
+  depends_on 'sdl_image'
 
   def install
     # For non-/usr/local installs
