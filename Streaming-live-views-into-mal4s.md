@@ -36,13 +36,13 @@ mal4s will continue waiting for more input.
 
 On your local GUI machine (such as a Macbook that has mal4s installed) in a terminal window start a netcat listener:
 
-nc -klvv 20000 > pipen2mal4s
+`nc -klvv 20000 > pipen2mal4s`
 
 You must set up port forwarding to bring Internet traffic arriving on port 20000 to your local machine.
 
 On the remote machine(s) that produce mal4s formatted data from logs:
 
-cat test.mal4s|nc 1.2.3.4 20000
+`cat test.mal4s|nc 1.2.3.4 20000`
 
 where 1.2.3.4 is the public IP of the router your GUI machine running mal4s sits behind.
 
