@@ -69,6 +69,16 @@ COLOR2=`echo "obase=16; ${OCTET2}"|bc`
 COLOR3=`echo "obase=16; ${OCTET3}"|bc`
 ```
 
+####Obtaining RIR, Country Code and ASN
+
+On Ubuntu:
+
+apt-get install cpanminus
+
+cpanm Net::Abuse::Utils
+
+(This doc is in progress, need to add the simplified script here to gather info from Net::Abuse::Utils for mal4s)
+
 ####As-yet unused feature - captions on timeline
 
 http://code.google.com/p/gource/wiki/Captions
