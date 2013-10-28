@@ -77,6 +77,8 @@ apt-get install cpanminus
 
 cpanm Net::Abuse::Utils
 
+cpanm AutoLoader
+
 (This doc is in progress, need to add the simplified script here to gather info from Net::Abuse::Utils for mal4s)
 
 ####As-yet unused feature - captions on timeline
