@@ -1,5 +1,5 @@
 ***
-[Streaming Live Views into mal4s](wiki/Streaming-Live-Views-into-mal4s)
+[Streaming Live Views into mal4s](Streaming-Live-Views-into-mal4s)
 ***
 ####Formatting data for mal4s
 
