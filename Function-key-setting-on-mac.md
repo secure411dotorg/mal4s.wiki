@@ -1,0 +1,1 @@
+http://support.apple.com/kb/HT3399?viewlocale=en_US&locale=en_US
