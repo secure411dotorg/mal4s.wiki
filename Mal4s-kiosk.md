@@ -36,7 +36,7 @@ Install socat (a more featureful, stable, robust alternative to the built in net
 `apt-get install socat`
 
 Set up a socat listener on a high port (and configure your router to forward that port to the kiosk machine):
-`socat -u TCP4-LISTEN:20000,reuseaddr,fork OPEN:/Users/youruser/mal4s/pipen2mal4s,creat,append`
+`socat -u TCP4-LISTEN:20000,allow-table=mal4s.acl,reuseaddr,fork OPEN:/Users/youruser/mal4s/pipen2mal4s,creat,append`
 
 Pipe a tail of the data file into mal4s:
 `script -qc /dev/null tail -n3 -Ff pipen2mal4s|mal4s --load-config dissect.conf`
