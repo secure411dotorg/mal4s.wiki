@@ -1,4 +1,5 @@
 ---
+[Having trouble compiling on Mac?](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Mac-Compile-Troubleshooting)
 
 Get [brew](http://brew.sh) . Seriously they tell the truth, it was incredibly easy to install:
 
