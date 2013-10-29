@@ -9,7 +9,6 @@ brew remove --force autoconf automake boost cloog018 ecj freetype gcc48 glew glm
 libmpc08 libpng libtool mpfr2 pcre pkg-config sdl sdl_image sdl_mixer mal4s
 
 #The packages are also in the cache
-
 cd /Library/Caches/Homebrew/
 rm -rf autoconf* automake* boost* cloog018* ecj* freetype* gcc48* glew* glm* gmp4* isl011* jpeg* \
 libmpc08* libpng* libtool* mpfr2* pcre* pkg-config* sdl* mal4s*
