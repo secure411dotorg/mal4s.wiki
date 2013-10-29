@@ -1,4 +1,4 @@
-Malicious Host Finder appends output to one of four file names when you click on a dot or hover while pressing F5, F7, or F9. 
+Malicious Host Finder appends output to one of four file names when you click on a dot or hover while pressing F5, F7, or F9. ( [Function key setting on Mac](Function-key-setting-on-Mac) )
 
 The keys selected are spaced apart to help avoid mistakenly hitting the wrong key.
 
