@@ -1,5 +1,7 @@
 ***
 
+[Mal4s-Kiosk](Mal4s-Kiosk) with line buffering
+
 ####Streaming Example Using bash:
 
 #####Create a named pipe:
