@@ -24,5 +24,3 @@ October 23: [mal4s Cheat Sheet](https://github.com/secure411dotorg/OpenGL-Malici
 October 17: [Compile on windows](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Compile-on-windows)
 
 October 5: [Cpp Compiler](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Cpp-Compiler)
-
-October 4: [How to Install](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/How-to-Install)
