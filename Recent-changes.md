@@ -22,5 +22,3 @@ October 26: [Compile on ubuntu](https://github.com/secure411dotorg/OpenGL-Malici
 October 23: [mal4s Cheat Sheet](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/mal4s-Cheat-Sheet)
 
 October 17: [Compile on windows](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Compile-on-windows)
-
-October 5: [Cpp Compiler](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Cpp-Compiler)
