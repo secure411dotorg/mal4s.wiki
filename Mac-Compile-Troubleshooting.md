@@ -19,3 +19,22 @@ libmpc08* libpng* libtool* mpfr2* pcre* pkg-config* sdl* mal4s*
 ```
 
 You should now be able to try again with the compiling [instructions for Mac](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Compile-on-Mac).
+
+####Using gcc-4.8 for some cases
+
+We did not need this for Mavericks but it is possible it may be needed for some other OS versions, depending on if the C++11 code is supported by your compiler or not.
+
+This will install gcc 4.8:
+
+```
+brew tap homebrew/versions
+brew install gcc48 --enable-all-languages #Should take a while
+```
+
+There are a few dependencies for mal4s that do not build well with --cc=gcc-4.8 so we must build them first. boost may break the build if installed as a bottle, so we may need to build boost before using the Formula for mal4s.
+
+`brew install boost --HEAD --cc=gcc-4.8`
+
+`brew install --cc=gcc-4.8 mal4s`
+
+The above is not well tested because I upgraded to Mavericks after successfully compiling using gcc-4.8 on a lesser Mac OS / xcode version. I believe I also set the compiler to gcc-4.8 in the `def install` section of the brew formula the time that I successfully compiled with gcc-4.8.
