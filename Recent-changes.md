@@ -3,9 +3,9 @@
 ###Wiki pages changed in the last 30 days
 ---
 
-October 30: [Mac Compile Troubleshooting](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Mac-Compile-Troubleshooting)
+November 6: [Mac Compile Troubleshooting](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Mac-Compile-Troubleshooting)
 
-October 30: [Compile on mac](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Compile-on-mac)
+November 6: [Compile on mac](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Compile-on-mac)
 
 October 29: [Streaming live views into mal4s](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Streaming-live-views-into-mal4s)
 
