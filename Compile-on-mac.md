@@ -2,6 +2,7 @@
 [Having trouble compiling on Mac?](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Mac-Compile-Troubleshooting)
 ___
 ######Already have mal4s and want to re-compile latest version?
+
 `brew remove --force mal4s && brew install --fresh mal4s`
 ---
 
