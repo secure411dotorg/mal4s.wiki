@@ -20,5 +20,3 @@ October 28: [Import data hub](https://github.com/secure411dotorg/OpenGL-Maliciou
 October 26: [Compile on ubuntu](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Compile-on-ubuntu)
 
 October 23: [mal4s Cheat Sheet](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/mal4s-Cheat-Sheet)
-
-October 17: [Compile on windows](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Compile-on-windows)
