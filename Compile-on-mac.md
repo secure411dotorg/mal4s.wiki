@@ -1,5 +1,5 @@
 ---
-[Having trouble compiling on Mac?](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Mac-Compile-Troubleshooting)
+[Having trouble compiling on Mac?](https://github.com/secure411dotorg/mal4s/wiki/Mac-Compile-Troubleshooting)
 ***
 ######Already have mal4s and want to re-compile latest version?
 
@@ -31,7 +31,7 @@ require 'formula'
 class Mal4s < Formula
 
     url 'https://github.com/secure411dotorg/mal4sCore.git'
-    url 'https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder.git'
+    url 'https://github.com/secure411dotorg/mal4s.git'
 
     depends_on :automake
     depends_on :libtool
