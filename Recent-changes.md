@@ -18,5 +18,3 @@ October 29: [Mal4s kiosk](https://github.com/secure411dotorg/OpenGL-Malicious-Ho
 October 29: [Function key setting on mac](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Function-key-setting-on-mac)
 
 October 28: [Import data hub](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Import-data-hub)
-
-October 26: [Compile on ubuntu](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Compile-on-ubuntu)
