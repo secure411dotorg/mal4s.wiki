@@ -1,4 +1,8 @@
 ---
+####Make sure your formula is up to date
+
+See the Mac Compile page for the correct formula.
+
 ####OSX Mavericks
 After installing Maverick, you need to update xcode via the app store.  After updating xcode, the command line tools need to be installed again, which currently is missing from the GUI, so you can install them by typing `xcode-select --install` at the terminal.
 
