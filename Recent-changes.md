@@ -3,11 +3,11 @@
 ###Wiki pages changed in the last 30 days
 ---
 
+November 27: [Mac Compile Troubleshooting](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Mac-Compile-Troubleshooting)
+
+November 27: [Compile on mac](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Compile-on-mac)
+
 November 24: [Mal4s open file type Mac](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Mal4s-open-file-type-Mac)
-
-November 22: [Compile on mac](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Compile-on-mac)
-
-November 18: [Mac Compile Troubleshooting](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Mac-Compile-Troubleshooting)
 
 October 29: [Streaming live views into mal4s](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Streaming-live-views-into-mal4s)
 
@@ -16,5 +16,3 @@ October 29: [Share selected data hub](https://github.com/secure411dotorg/OpenGL-
 October 29: [Mal4s kiosk](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Mal4s-kiosk)
 
 October 29: [Function key setting on mac](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Function-key-setting-on-mac)
-
-October 28: [Import data hub](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Import-data-hub)
