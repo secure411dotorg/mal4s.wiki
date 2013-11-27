@@ -3,7 +3,7 @@
 ***
 ######Already have mal4s and want to re-compile latest version?
 
-`brew remove --force mal4s && brew install --fresh mal4s`
+`brew remove --force mal4s && brew install -v --env=std --fresh mal4s`
 ***
 
 ####First time compile on Mac
@@ -66,7 +66,7 @@ end
 Now we are ready to install mal4s.
 
 ```
-brew install mal4s
+brew install -v --env=std --fresh mal4s
 ```
 
 We are working to simplify this install process and work out all the kinks, but those are the steps we took to create our successful compile of mal4s on Mac.
