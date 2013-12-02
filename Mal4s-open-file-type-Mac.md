@@ -7,10 +7,17 @@ Automater may start with a window offering that you could open an existing Autom
 
 Automator should prompt you to pick a document type.  Choose Application.
 
-In the search bar next to Actions and Variables, type `Run Shell Script`.  Double click it.  There is a pull down next to `Pass input:`.  The default is `to stdin`, so change that to `as arguments`, then delete the text in the box below.  Open a terminal window, and type `which mal4s`.  Likely it will return `/usr/local/bin/mal4s`.  In the text box of the `Run Shell Script` enter the path returned from `which mal4s` followed by "${1}" like this:
+![automator-to-applicaton](https://f.cloud.github.com/assets/655557/1655541/c0ff9be0-5b64-11e3-94bd-01357b9b4759.png)
+
+In the search bar next to Actions and Variables, type `Run Shell Script`.  Double click it.  
+
+There is a pull down next to `Pass input:`.  The default is `to stdin`, so change that to `as arguments`, then delete the text in the box below.  Open a terminal window, and type `which mal4s`.  Likely it will return `/usr/local/bin/mal4s`.  In the text box of the `Run Shell Script` enter the path returned from `which mal4s` followed by "${1}" like this:
 ```
 /usr/local/bin/mal4s "${1}"
 ```
+
+![automator-mal4s-actions](https://f.cloud.github.com/assets/655557/1655566/3cd9c222-5b65-11e3-8323-b2a9f721bfa2.png)
+
 If you need to set additional command line arguments, you can do that before the `${1}`, if not, the script is done.  File -> Save, and in the `Save As:` text box, type `Mal4s`, and in `Where:`, select Applications.  Leave `File Format:` as `Application` and click `Save`.
 
 Locate a saved .mal4s file in the Finder, double click the file.  It will open a dialogue telling you there is no application associated with that file type.  Select `Choose Application...`, and locate Mal4s in the list of Applications, select it and click `Open`.  Mal4s should launch and open the file.
