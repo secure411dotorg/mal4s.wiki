@@ -25,7 +25,6 @@ The first time you save a file ending in mal4s in Chrome, you will need to let i
 
 Now look in the lower left corner of the Chrome window. Click the down arrow next to the file name you just downloaded and then click on "Always Open Files of This Type". If you look again, it should have a checkmark next to it. 
 
-![Always Open after downloading in Chrome](https://github.com/secure411dotorg/mal4s/blob/master/data/always-open-chrome.png)
+![always-open-chrome](https://f.cloud.github.com/assets/655557/1655519/3a2301de-5b64-11e3-9b67-c303dc196977.png)
 
 Remember that your Chrome settings may be associated with any Google user you are logged in as, and may change if you log out or login as a different user.
-
