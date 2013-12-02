@@ -1,9 +1,13 @@
 ---
 
 #Making .mal4s files open with mal4s
-To use mal4s as the default application to open a file type, first we need to set up a application file.  This is done through Automator.  Finder -> Applications -> Automator.  It will prompt for document type.  Choose Application.
+To use mal4s as the default application to open a file type, first we need to set up a application file.  This is done through Automator.  Finder -> Applications -> Automator.  
 
-In the search bar next to Actions and Variables, type `Run Shell Script`.  Double click it.  There is a pull down next to `Pass input:`.  The default is `to stdin`, so change that to `as arguments`, then delete the text in the box below.  Open a terminal window, and type `which mal4s`.  Likely it will return `/usr/local/bin/mal4s`.  In the text box of the `Run Shell Script` enter the path returned from `which mal4s` followed by "${1}" as so:
+Automater may start with a window offering that you could open an existing Automator file. On that window, click the Done button. Automator closes. Start it again.
+
+Automator should prompt you to pick a document type.  Choose Application.
+
+In the search bar next to Actions and Variables, type `Run Shell Script`.  Double click it.  There is a pull down next to `Pass input:`.  The default is `to stdin`, so change that to `as arguments`, then delete the text in the box below.  Open a terminal window, and type `which mal4s`.  Likely it will return `/usr/local/bin/mal4s`.  In the text box of the `Run Shell Script` enter the path returned from `which mal4s` followed by "${1}" like this:
 ```
 /usr/local/bin/mal4s "${1}"
 ```
