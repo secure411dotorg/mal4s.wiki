@@ -22,6 +22,18 @@ If you need to set additional command line arguments, you can do that before the
 
 Locate a saved .mal4s file in the Finder, double click the file.  It will open a dialogue telling you there is no application associated with that file type.  Select `Choose Application...`, and locate Mal4s in the list of Applications, select it and click `Open`.  Mal4s should launch and open the file.
 
+####Website syntax to make your Mal4s files open automatically
+
+```
+<!DOCTYPE html>
+<HTML>
+    <BODY>
+        <a href="http-test.mal4s" download="http-test.mal4s">Download file</a>
+...
+```
+
+The above works with Firefox and Chrome on Mac.
+
 ####Opening from Firefox
 
 Assuming the web server is configured to present *.mal4s files as mime type text/mal4s, Firefox likely will start Mal4s with the data file if you click on a link to the data file. Bear in mind that the config file used will be the one set up in your Automator application above. Your config file must have full paths to any resources such as the user images and background image.
