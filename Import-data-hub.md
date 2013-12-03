@@ -1,21 +1,21 @@
 ***
-[Streaming Live Views into mal4s](Streaming-Live-Views-into-mal4s)
+[Streaming Live Views into mal4s](Streaming-Live-Views-into-mal4s) Send continuously updated data to a lobby or common area Mal4s monitor display.
 ***
 ####Opening mal4s files automatically or by downloading
 
+Ideally when you are looking at some Internet domain name or netblock data on a web page you can just click on the data and instantly have it displayed in the mal4s. (You can do this right now with Mac and Ubuntu with Firefox or Chrome.)
+
 [Open .mal4s files automatically: Mac](https://github.com/secure411dotorg/mal4s/wiki/Open-.mal4s-files-automatically:-Mac)
 
-[Open .mal4s files automatically: Mac](https://github.com/secure411dotorg/mal4s/wiki/Open-.mal4s-files-automatically:-Ubuntu)
+[Open .mal4s files automatically: Ubuntu](https://github.com/secure411dotorg/mal4s/wiki/Open-.mal4s-files-automatically:-Ubuntu)
 
 ####Formatting data for mal4s
-
-Ideally when you are looking at some Internet domain name or netblock data you can just click on the data and instantly have it displayed in the mal4s Malicious Host Finder. (You can do this right now with Ubuntu and Firefox. We are working on linking instructions for Mac and Windows.)
 
 If you have a pre-formatted data file, send it into Malicious Host Finder using STDIN, such as:
 
 `cat myfile.txt|mal4s`
 
-If you are not working with data that someone else has pre-formatted for Malicious Host Finder, what follows are the details of the input file format expected.
+If you are not working with data that someone else has pre-formatted for Malicious Host Finder, what follows are the details of the input file format expected. We have recently added the ability to handle extra fields and customize the display of the fields in the hover text box with custom labels. Documentation below will be updated as soon as the new feature is stable.
 
 ####Format of custom input file:
 
