@@ -3,11 +3,11 @@
 ###Wiki pages changed in the last 30 days
 ---
 
-December 3: [Open .mal4s files automatically: Ubuntu](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Open-.mal4s-files-automatically:-Ubuntu)
+December 4: [Open .mal4s files automatically: Ubuntu](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Open-.mal4s-files-automatically:-Ubuntu)
+
+December 4: [Import data hub](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Import-data-hub)
 
 December 3: [Open .mal4s files automatically: Mac](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Open-.mal4s-files-automatically:-Mac)
-
-December 3: [Import data hub](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Import-data-hub)
 
 December 2: [Share selected data hub](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Share-selected-data-hub)
 
