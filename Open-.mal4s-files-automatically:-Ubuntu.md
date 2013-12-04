@@ -2,13 +2,17 @@
 
 https://apps.ubuntu.com/cat/applications/manage-launcher/
 
+![manage-launcher-mal4s](https://f.cloud.github.com/assets/655557/1669599/5eb9f952-5c7d-11e3-8a23-360bcf660bbd.png)
+
 Or this describes manual methods:
 
 http://askubuntu.com/questions/13758/how-can-i-edit-create-new-launcher-items-in-unity-by-hand
 
-placeholder for screenshot
-
 #####Future State: we should be able to supply a .desktop file for Ubuntu and an icon.
+
+####Default to open .mal4s with mal4s in Firefox:
+
+![ubuntu-firefox-save-mal4s](https://f.cloud.github.com/assets/655557/1669611/986d6882-5c7d-11e3-9534-1224dfa4c5d6.png)
 
 ***
 
