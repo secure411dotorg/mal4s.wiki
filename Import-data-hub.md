@@ -15,15 +15,21 @@ If you have a pre-formatted data file, send it into Malicious Host Finder using 
 
 `cat myfile.txt|mal4s`
 
+You can also open the file like this now too:
+
+`mal4s myfile.txt`
+
 If you are not working with data that someone else has pre-formatted for Malicious Host Finder, what follows are the details of the input file format expected. We have recently added the ability to handle extra fields and customize the display of the fields in the hover text box with custom labels. Documentation below will be updated as soon as the new feature is stable.
 
 ####Format of custom input file:
 
-`EPOCH|REGISTRAR|A|RIR/COUNTRY/1/2/3/4/REGISTRATION DATE/REGISTRAR/example.com.COUNTRYNNASNNN|HEXCOLOR`
+`EPOCH|REGISTRAR|A|RIR/COUNTRY/1/2/3/4/REGISTRATION DATE/REGISTRAR/example.com|HEXCOLOR|USERIMAGE|COUNTRYNNASNNN|NONBRANCHING2|NONBRANCHING3`
+
+The last two are optional.
 
 #####Example:
 
-`1369141249|GoDaddy.com LLC R171-LRMS|A|apnic/JP/106/187/94/116/2012-04-11/GoDaddy.com LLC R171-LRMS/vyqhdtnsfrie.info.JP2516|6ABB5E`
+`1369141249|GoDaddy.com LLC R171-LRMS|A|apnic/JP/106/187/94/116/2012-04-11/GoDaddy.com LLC R171-LRMS/vyqhdtnsfrie.info|6ABB5E|jp|JP2516|`
 
 #####Detailed explanation of fields:
 
@@ -31,7 +37,7 @@ If you are not working with data that someone else has pre-formatted for Malicio
 
 A timestamp representing the number of seconds since the year 1970. Here the value controls the speed and chronology of how the display of your clusters progresses. Don't use timestamps that are years apart unless you are skipping dead space in the configuration variables. At present we just increment the datalines so the EPOCH is unique on which one and controls the sort order.
 
-######REGISTRAR
+######REGISTRAR ${1}
 
 The domain name registrar company
 
@@ -39,29 +45,31 @@ The domain name registrar company
 
 This field may be used to Add, Delete, or Modify the dot on the screen for this host. We presently always set it to A for Add.
 
-######RIR
+######RIR  ${6}
 
 Regional Internet Registry such as arin, ripe, apnic, afrinic, lacnic etc. This needs to be the RIR for the netblock where the IP address of the host is pointed.
 
-######COUNTRY
+This is the first branching field and is displayed in ${6}.  Branching fields are ${6}+.
+
+######COUNTRY  ${7}
 
 Two letter country code for the netblock where the IP address of the host is pointed.
 
-######1/2/3/4
+######1/2/3/4  ${8} ${9} ${10} ${11}
 
 The octets of an IPv4 address separated by forward slashes instead of dots, or try your preferred IPv6 format here. Bear in mind that each forward slash creates a branch on the tree, and that hosts on the same branch cluster together.
 
-######REGISTRATION DATE
+######REGISTRATION DATE  ${12}
 
 The registration date of the Internet domain name.
 
-######REGISTRAR
+######REGISTRAR   
 
 The registrar name for the Internet domain name is repeated here. Without the placement here in the forward slash separated path data, there would be no clustering / gathering / branching by registrar.
 
-######example.com.COUNTRYNNASNNN
+######example.com  ${2}
 
-The domain name, such as example.com, followed by a dot, then the 2 letter country code repeated, followed by the Autonomous System Number for the IP address. There is no space or punctuation between the two letter country code and the ASN. The reason for this arrangement is that the legend on the left with counts is formed by the last element after the last dot in the "path". Although country code and ASN do not have a direct relationship to each other, people do seem to find it useful to get a handle on both pieces of info with a count.
+The domain name appears as a colored ball.
 
 ######HEXCOLOR
 
@@ -73,7 +81,33 @@ Here's how we produce the colors in bash shell scripts for IPv4 addresses:
 COLOR1=`echo "obase=16; ${OCTET1}"|bc`
 COLOR2=`echo "obase=16; ${OCTET2}"|bc`
 COLOR3=`echo "obase=16; ${OCTET3}"|bc`
+
+######USERIMAGENAME
+
+This is an image name without the extension to attempt to match to the registrar.  If the file exists in the user-image-dir then it will be used instead of the default.
+
 ```
+######COUNTRYNNASNNN / NONBRANCHING1  ${3}
+
+Anything in this field will be tracked in the key with a count of all matching entries. The 2 letter country code repeated, followed by the Autonomous System Number for the IP address. Although country code and ASN do not have a direct relationship to each other, people do seem to find it useful to get a handle on both pieces of info with a count.  This is also the first non-branching field and must be terminated with a `|`.
+
+######NONBRANCHING2  ${4}
+
+Hover text is now customizable up to 16 lines.  Each line is specified in the config and ${FIELDNUM} is replaced with the corresponding field.  This field must be terminated with a `|`
+
+######NONBRANCHING3  ${5}
+
+This works just like NONBRANCHING2.
+
+```
+[gource]
+hover-line-1=${1} (registrar)
+hover-line-2=${2}
+hover-line-3=${8}.${9}.${10}.${11}
+hover-line-4=
+hover-line-5=${4}
+```
+Line 3 would appear like an IPv4 address.
 
 ####Obtaining RIR, Country Code and ASN
 
