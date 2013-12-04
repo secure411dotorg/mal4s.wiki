@@ -23,7 +23,7 @@ If you are not working with data that someone else has pre-formatted for Malicio
 
 ####Format of custom input file:
 
-`EPOCH|REGISTRAR|A|RIR/COUNTRY/1/2/3/4/REGISTRATION DATE/REGISTRAR/example.com|HEXCOLOR|USERIMAGE|COUNTRYNNASNNN|NONBRANCHING2|NONBRANCHING3`
+`EPOCH|REGISTRAR|A|RIR/COUNTRY/1/2/3/4/REGISTRATION DATE/REGISTRAR/example.com|HEXCOLOR|USERIMAGE|COUNTRYNNASNNN|NONBRANCHING2`
 
 The last two are optional.
 
@@ -93,12 +93,7 @@ Anything in this field will be tracked in the key with a count of all matching e
 
 ######NONBRANCHING2  ${4}
 
-Hover text is now customizable up to 16 lines.  Each line is specified in the config and ${FIELDNUM} is replaced with the corresponding field.  This field must be terminated with a `|`
-
-######NONBRANCHING3  ${5}
-
-This works just like NONBRANCHING2.
-
+Hover text is now customizable up to 16 lines.  Each line is specified in the config and ${FIELDNUM} is replaced with the corresponding field.
 ```
 [gource]
 hover-line-1=${1} (registrar)
