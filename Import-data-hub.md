@@ -37,7 +37,7 @@ The last two are optional.
 
 A timestamp representing the number of seconds since the year 1970. Here the value controls the speed and chronology of how the display of your clusters progresses. Don't use timestamps that are years apart unless you are skipping dead space in the configuration variables. At present we just increment the datalines so the EPOCH is unique on which one and controls the sort order.
 
-######REGISTRAR ${1}
+######REGISTRAR ${plotter}
 
 The domain name registrar company
 
@@ -45,21 +45,21 @@ The domain name registrar company
 
 This field may be used to Add, Delete, or Modify the dot on the screen for this host. We presently always set it to A for Add.
 
-######RIR  ${6}
+######RIR  ${b1}
 
 Regional Internet Registry such as arin, ripe, apnic, afrinic, lacnic etc. This needs to be the RIR for the netblock where the IP address of the host is pointed.
 
 This is the first branching field and is displayed in ${6}.  Branching fields are ${6}+.
 
-######COUNTRY  ${7}
+######COUNTRY  ${b2}
 
 Two letter country code for the netblock where the IP address of the host is pointed.
 
-######1/2/3/4  ${8} ${9} ${10} ${11}
+######1/2/3/4  ${b3} ${b4} ${b5} ${b6}
 
 The octets of an IPv4 address separated by forward slashes instead of dots, or try your preferred IPv6 format here. Bear in mind that each forward slash creates a branch on the tree, and that hosts on the same branch cluster together.
 
-######REGISTRATION DATE  ${12}
+######REGISTRATION DATE  ${b7}
 
 The registration date of the Internet domain name.
 
@@ -67,7 +67,7 @@ The registration date of the Internet domain name.
 
 The registrar name for the Internet domain name is repeated here. Without the placement here in the forward slash separated path data, there would be no clustering / gathering / branching by registrar.
 
-######example.com  ${2}
+######example.com  ${host}
 
 The domain name appears as a colored ball.
 
@@ -87,20 +87,17 @@ COLOR3=`echo "obase=16; ${OCTET3}"|bc`
 This is an image name without the extension to attempt to match to the registrar.  If the file exists in the user-image-dir then it will be used instead of the default.
 
 ```
-######COUNTRYNNASNNN / NONBRANCHING1  ${3}
+######COUNTRYNNASNNN / NONBRANCHING1  ${n1}
 
-Anything in this field will be tracked in the key with a count of all matching entries. The 2 letter country code repeated, followed by the Autonomous System Number for the IP address. Although country code and ASN do not have a direct relationship to each other, people do seem to find it useful to get a handle on both pieces of info with a count.  This is also the first non-branching field and must be terminated with a `|`.
+Anything in this field will be tracked in the key with a count of all matching entries. The 2 letter country code repeated, followed by the Autonomous System Number for the IP address. Although country code and ASN do not have a direct relationship to each other, people do seem to find it useful to get a handle on both pieces of info with a count.  Mal4s is now capable of parsing an unlimited number of non-branching fields after the plotter image name.  Each field is separated by a `|` symbol.
 
-######NONBRANCHING2  ${4}
-
-Hover text is now customizable up to 16 lines.  Each line is specified in the config and ${FIELDNUM} is replaced with the corresponding field.
 ```
 [gource]
-hover-line-1=${1} (registrar)
-hover-line-2=${2}
-hover-line-3=${8}.${9}.${10}.${11}
+hover-line-1=${plotter} (registrar)
+hover-line-2=${host}
+hover-line-3=${b3}.${b4}.${b5}.${b6}
 hover-line-4=
-hover-line-5=${4}
+hover-line-5=${n1}
 ```
 Line 3 would appear like an IPv4 address.
 
