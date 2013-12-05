@@ -3,9 +3,15 @@
 ###Wiki pages changed in the last 30 days
 ---
 
-December 4: [Open .mal4s files automatically: Ubuntu](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Open-.mal4s-files-automatically:-Ubuntu)
+December 5: [Remote X window execution of mal4s](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Remote-X-window-execution-of-mal4s)
 
-December 4: [Import data hub](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Import-data-hub)
+December 5: [Import data hub](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Import-data-hub)
+
+December 5: [Hover box text formatting](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Hover-box-text-formatting)
+
+December 5: [Compile on mac](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Compile-on-mac)
+
+December 4: [Open .mal4s files automatically: Ubuntu](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Open-.mal4s-files-automatically:-Ubuntu)
 
 December 3: [Open .mal4s files automatically: Mac](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Open-.mal4s-files-automatically:-Mac)
 
@@ -14,5 +20,3 @@ December 2: [Share selected data hub](https://github.com/secure411dotorg/OpenGL-
 December 2: [Apache Server Configuration for Mal4s file download](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Apache-Server-Configuration-for-Mal4s-file-download)
 
 November 27: [Mac Compile Troubleshooting](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Mac-Compile-Troubleshooting)
-
-November 27: [Compile on mac](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Compile-on-mac)
