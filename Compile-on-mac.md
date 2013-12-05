@@ -30,6 +30,8 @@ require 'formula'
 
 class Mal4s < Formula
 
+    version '0.1'
+
     url 'https://github.com/secure411dotorg/mal4sCore.git'
     url 'https://github.com/secure411dotorg/mal4s.git'
 
