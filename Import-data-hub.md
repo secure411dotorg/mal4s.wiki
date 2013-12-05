@@ -93,15 +93,7 @@ This is an image name without the extension to attempt to match to the registrar
 
 Anything in this field will be tracked in the key with a count of all matching entries. The 2 letter country code repeated, followed by the Autonomous System Number for the IP address. Although country code and ASN do not have a direct relationship to each other, people do seem to find it useful to get a handle on both pieces of info with a count.  Mal4s is now capable of parsing an unlimited number of non-branching fields after the plotter image name.  Each field is separated by a `|` symbol.
 
-```
-[gource]
-hover-line-1=${plotter} (registrar)
-hover-line-2=${host}
-hover-line-3=${b3}.${b4}.${b5}.${b6}
-hover-line-4=
-hover-line-5=${n1}
-```
-Line 3 would appear like an IPv4 address.
+See [formatting hover text](Hover-box-text-formatting) to display any data you wish to see in the hover text.
 
 ####Obtaining RIR, Country Code and ASN
 
