@@ -18,13 +18,7 @@ Get [brew](http://brew.sh) . They tell the truth, it was incredibly easy to inst
 
 After brew finishes installing issue `brew doctor` and `brew update`.  Brew is based on git, and update will clone the Formulas.
 
-```
-brew install sdl
-brew install sdl_image
-brew install boost
-```
-
-`vi /usr/local/Library/Formula/mal4s.rb` type `i` for insert and paste the contents of box below then `ZZ` save.
+`brew edit mal4s` type `i` for insert and paste the contents of box below then `ZZ` save.
 ```
 require 'formula'
 
@@ -48,9 +42,9 @@ class Mal4s < Formula
   depends_on 'glew'
   depends_on 'jpeg'
   depends_on 'pcre'
-  depends_on 'sdl'
-  depends_on 'sdl_image'
-  depends_on 'sdl_mixer'
+  depends_on 'sdl2'
+  depends_on 'sdl2_image'
+  depends_on 'sdl2_mixer'
 
   def install
     # For non-/usr/local installs
