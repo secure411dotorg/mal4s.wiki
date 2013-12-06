@@ -2,6 +2,7 @@
 [Streaming Live Views into mal4s](Streaming-Live-Views-into-mal4s) Send continuously updated data to a lobby or common area Mal4s monitor display.
 
 [Hover box text formatting](Hover-box-text-formatting)
+
 [Key Formatting](Key-formatting)
 
 ***
