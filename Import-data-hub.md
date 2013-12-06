@@ -1,7 +1,9 @@
 ***
 [Streaming Live Views into mal4s](Streaming-Live-Views-into-mal4s) Send continuously updated data to a lobby or common area Mal4s monitor display.
 
-See [formatting hover text](Hover-box-text-formatting) to display any data you wish to see in the hover text.
+[Hover box text formatting](Hover-box-text-formatting)
+[Key Formatting](Key-formatting)
+
 ***
 ####Opening mal4s files automatically or by downloading
 
