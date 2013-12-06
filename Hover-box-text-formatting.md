@@ -1,5 +1,7 @@
 ---
 
+See also [Formatting the key](Key-Formatting)
+
 ######Field identifiers
 Example line: 
 `1369141249|GoDaddy.com LLC R171-LRMS|A|apnic/JP/106/187/94/116/2012-04-11/GoDaddy.com LLC R171-LRMS/vyqhdtnsfrie.info|6ABB5E|jp|JP2516`
