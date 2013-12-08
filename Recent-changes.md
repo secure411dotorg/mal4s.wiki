@@ -3,11 +3,11 @@
 ###Wiki pages changed in the last 30 days
 ---
 
-December 6: [Key Formatting](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Key-Formatting)
+December 8: [Key Formatting](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Key-Formatting)
+
+December 8: [Hover box text formatting](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Hover-box-text-formatting)
 
 December 6: [Import data hub](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Import-data-hub)
-
-December 6: [Hover box text formatting](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Hover-box-text-formatting)
 
 December 5: [Remote X window execution of mal4s](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Remote-X-window-execution-of-mal4s)
 
