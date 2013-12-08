@@ -12,10 +12,10 @@ Example line:
 * ${nNUM} - Non-branching fields:  In the example we have only one non-branching field.  `${n1}` would display `JP2516`.
 
 ######Formatting the lines
-In the config file, which can be specified through the command line argument `--load-config FILE`, under the [gource] section of the config file, `hover-line-NUM=FORMAT` will define the hover text format.
+In the config file, which can be specified through the command line argument `--load-config FILE`, under the [text] section of the config file, `hover-line-NUM=FORMAT` will define the hover text format.
 
 ```
-[gource]
+[text]
 hover-unset-field=(No Data)
 hover-line-1=${plotter} (registrar)
 hover-line-2=${host}
