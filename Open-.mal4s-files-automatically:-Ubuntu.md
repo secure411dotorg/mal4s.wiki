@@ -6,6 +6,8 @@ https://apps.ubuntu.com/cat/applications/manage-launcher/
 
 Or this describes manual methods:
 
+https://help.ubuntu.com/community/UnityLaunchersAndDesktopFiles
+
 http://askubuntu.com/questions/13758/how-can-i-edit-create-new-launcher-items-in-unity-by-hand
 
 #####Future State: we should be able to supply a .desktop file for Ubuntu and an icon.
