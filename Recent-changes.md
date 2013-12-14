@@ -3,6 +3,8 @@
 ###Wiki pages changed in the last 30 days
 ---
 
+December 14: [Compile on mac](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Compile-on-mac)
+
 December 13: [Open .mal4s files automatically: Ubuntu](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Open-.mal4s-files-automatically:-Ubuntu)
 
 December 8: [Key Formatting](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Key-Formatting)
@@ -12,8 +14,6 @@ December 8: [Hover box text formatting](https://github.com/secure411dotorg/OpenG
 December 6: [Import data hub](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Import-data-hub)
 
 December 5: [Remote X window execution of mal4s](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Remote-X-window-execution-of-mal4s)
-
-December 5: [Compile on mac](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Compile-on-mac)
 
 December 3: [Open .mal4s files automatically: Mac](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Open-.mal4s-files-automatically:-Mac)
 
