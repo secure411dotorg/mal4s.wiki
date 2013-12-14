@@ -3,7 +3,7 @@
 ***
 ######Already have mal4s and want to re-compile latest version?
 
-`brew remove --force mal4s && brew install -v --env=std --fresh mal4s`
+`brew remove --force mal4s && brew install -v --env=std --fresh mal4s --HEAD`
 ***
 
 ####First time compile on Mac
