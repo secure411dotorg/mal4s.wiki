@@ -36,7 +36,7 @@ brew install -v --env=std --fresh mal4s
 ```
 If our formula isn't yet in the official repo, you can tap it in the meantime like this:
 ```
-brew tap ZLigtning/mal4s
+brew tap ZLightning/mal4s
 brew install -v --env=std --fresh mal4s
 ```
 ####Get the HEAD (most recent, frequently changing) version:
