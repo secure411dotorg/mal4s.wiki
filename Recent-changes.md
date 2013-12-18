@@ -3,9 +3,9 @@
 ###Wiki pages changed in the last 30 days
 ---
 
-December 15: [Customizing Actions](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Customizing-Actions)
+December 18: [Compile on mac](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Compile-on-mac)
 
-December 14: [Compile on mac](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Compile-on-mac)
+December 15: [Customizing Actions](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Customizing-Actions)
 
 December 13: [Open .mal4s files automatically: Ubuntu](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Open-.mal4s-files-automatically:-Ubuntu)
 
