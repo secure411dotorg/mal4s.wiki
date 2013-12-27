@@ -22,5 +22,3 @@ December 3: [Open .mal4s files automatically: Mac](https://github.com/secure411d
 December 2: [Share selected data hub](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Share-selected-data-hub)
 
 December 2: [Apache Server Configuration for Mal4s file download](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Apache-Server-Configuration-for-Mal4s-file-download)
-
-November 27: [Mac Compile Troubleshooting](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Mac-Compile-Troubleshooting)
