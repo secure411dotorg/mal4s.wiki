@@ -1,5 +1,57 @@
 ---
 
+Mal4s uses two config files, one which has the settings specific to your own computer and the other which will change for various types of *.mal4s data files.
+
+Mal4s will try to find default config files and will try to guess the name of the config files based on the name of the data file if possible. (A data input file named anything--httpm.mal4s indicates for Mal4s to look for a text configuration file named httpm.conf, for example.)
+
+You can also specify one or both config file names on the command line when you start Mal4s, such as:
+
+`mal4s --load-config /opt/mal4s/dissect.conf --load-text-config /opt/mal4s/httpm.conf 2014-01-01--httpm.conf`
+
+####dissect.conf
+
+The main config file could be named anything - for ease of referring to it we'll call it dissect.conf. The first thing you may wish to customize is the viewport resolution for the size of your screen:
+
+```
+[display]
+#viewport=1024x768
+#viewport=1200x960
+viewport=1920x1280
+```
+
+I use # at the start of lines that I want to comment out for no effect. By leaving several common screen resolutions in place, I can quickly switch for situations where I attach to an external monitor such as a projector.
+
+The rest of the options which must be in the main config file are in a section headed `[gource]`
+
+```
+[gource]
+# Expect data on STDIN if no file is specified on command line
+path=-
+# Path to images of any kind whose name plus ".png" will exactly match the "n1" field
+# For example put a set of png files named for two letter country codes in the dir
+plotter-image-dir=/opt/mal4s/flags
+# To prevent custom commands from executing external programs set to true
+disable-exec=false
+# To prevent opening a browser from within Mal4s set to true
+disable-browser=false
+# To take a screenshot and exit after awhile at end of data, uncomment
+#screenshot-at-end=true
+# You will want stop-at-end=true - otherwise the display shrinks and folds up to nothing
+stop-at-end=true
+# Controls the amount of white fog by the lines and balls
+bloom-intensity=.025
+# Display and timing controls - probably already optimal for Mal4s
+disable-auto-rotate=false
+camera-mode=overview
+file-idle-time=0
+auto-skip-seconds=1
+#hide=dirnames,filenames
+key=true
+background-image=/opt/mal4s/dissectcyber.png
+title=Get tools and data at https://DissectCyber.com
+
+Some additional esoteric settings probably not needed by most Mal4s users can be found by reading about "gource", the program for data visualization of version control logs.
+
 See also [Formatting the key](Key-Formatting)
 
 ######Field identifiers
