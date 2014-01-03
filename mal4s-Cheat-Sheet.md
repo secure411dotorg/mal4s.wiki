@@ -10,11 +10,13 @@ Interactive keyboard and mouse commands:
 
           **Hover pauses the display - resume by pressing spacebar**
 
-          (C) copies the hover box details to your clipboard for sharing
+          (c) copies the hover box details to your clipboard for sharing
 
-          Left click displays the host name, which remains on the screen
+          Left click displays the host name, which remains on the screen until you click elsewhere
 
+          F5, F7 and F9 can write selected items from the hover box to a file or as args when running an external program. Configure the desired URL and variables in the config files.
 
+          Press (b) while hovering to open a specified browser to automatically perform web lookups on certain hosts. Configure the desired URL and variables in the config files.
 
           (K)   Toggle display of the legend on left
           (TAB) Cycle through the plotter labels
