@@ -45,3 +45,7 @@ Instead of the above brew install command substitute this one:
 brew install -v --fresh mal4s --HEAD
 ```
 Note that this development version may change often.
+
+***
+NEXT - Quick Start (minimum configuration, importing data, cheat sheet)
+***
