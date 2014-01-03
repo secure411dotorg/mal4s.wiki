@@ -1,21 +1,21 @@
 ####Copy to clipboard
 
-While hovering over a dot, press F8 to copy all the text in the box to your clipboard. Future state: key combo standard for each OS for copy to clipboard such as command-c for Mac, ctrl-c for Windows.
+While hovering over a dot, press c to copy all the text in the box to your clipboard.
 
 ####Output selected items to file
 
-Mal4s appends output to one of four file names when you click on a dot or hover while pressing F5, F7, or F9. ( [Function key setting on Mac](Function-key-setting-on-Mac) )
+Mal4s can be configured to append output to one of four file names when you click on a dot or hover while pressing F5, F7, or F9. ( [Function key setting on Mac](Function-key-setting-on-Mac) )
 
 The keys selected are spaced apart to help avoid mistakenly hitting the wrong key.
 
-The output appended to the file is the Internet domain name. We suggest you have external programs monitoring the output files to take further actions as you classify and group items of interest.
+The output appended to the file can be configured in the `[text]` section of the conf files. There you can specify which variables to output such as the domain name, IP address, registrar or AS number etc.
 
-The file name and location in beta is:
+One way to act on the data you select to send out to the files is to have external programs monitoring the output files to take further actions as you classify and group items of interest.
 
-~/malhost.txt (for clicks)
+####Run an external command with data element args
 
-~/malhost-F5.txt (F5 while hover)
+You can also open a web browser to your preferred URL with data elements from Mal4s as URL variables, by pressing b while hovering. Configuration is set in the `[text]` section of the conf files.
 
-~/malhost-F7.txt (F7 while hover)
+***
 
-~/malhost-F9.txt (F9 while hover)
+You'll hear a sound when taking any of the above actions as a positive audible cue.
