@@ -4,6 +4,8 @@
 
 should succeed. 
 
+####How-to Video
+
 You may wish to watch the "How to Use Mal4s" video (FIXME add link here) to see an overview of features.
 
 Below are links to resources for customizing your installation and dealing with special situations.
