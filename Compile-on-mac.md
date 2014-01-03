@@ -32,16 +32,16 @@ After brew finishes installing issue `brew doctor` and `brew update`.  Brew is b
 
 Try this first (in case they pull in our formula before I can update this wiki).
 ```
-brew install -v --env=std --fresh mal4s
+brew install -v --fresh mal4s
 ```
 If our formula isn't yet in the official repo, you can tap it in the meantime like this:
 ```
 brew tap ZLightning/mal4s
-brew install -v --env=std --fresh mal4s
+brew install -v --fresh mal4s
 ```
 ####Get the HEAD (most recent, frequently changing) version:
 Instead of the above brew install command substitute this one:
 ```
-brew install -v --env=std --fresh mal4s --HEAD
+brew install -v --fresh mal4s --HEAD
 ```
 Note that this development version may change often.
