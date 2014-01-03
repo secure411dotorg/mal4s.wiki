@@ -1,11 +1,5 @@
 http://www.gidforums.com/t-3369.html
 
-###Installing gource
-
-Mac:
-
-[Update your macports or install macports](http://www.macports.org/install.php)
-
 ###Creating mime-types and file associations:
 
 Mac:
