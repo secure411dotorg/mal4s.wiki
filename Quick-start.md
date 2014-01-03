@@ -1,6 +1,6 @@
 **Typing at your command line:**
 
-mal4s test.mal4s 
+`mal4s test.mal4s` 
 
 should succeed. 
 
