@@ -2,7 +2,23 @@
 
 Interactive keyboard and mouse commands:
 
+          (ESC) Quit
+
           (SPACE) Pause or resume
+
+          Hover the mouse over individual dots to see details of the host
+
+          **Hover pauses the display - resume by pressing spacebar**
+
+          (C) copies the hover box details to your clipboard for sharing
+
+          Left click displays the host name, which remains on the screen
+
+
+
+          (K)   Toggle display of the legend on left
+          (TAB) Cycle through the plotter labels
+          (U)   Toggle display of plotter labels
 
           Mouse wheel zooms in and out
 
@@ -10,16 +26,6 @@ Interactive keyboard and mouse commands:
 
           Left click drag allows panning
 
-          Middle click toggles camera mode
-
-          Hover the mouse over individual dots to see details of the host
-
-          Left click displays the host name, which remains on the screen
-
-          (V)   Toggle camera mode
-          (K)   Toggle display of CountryCode ASN on left
-          (TAB) Cycle through names such as registrars (top level sort key)
-          (ESC) Quit
           (M)   Toggle mouse visibility
           (N)   Jump forward in time to next log entry
           (S)   Randomize colours
@@ -27,4 +33,4 @@ Interactive keyboard and mouse commands:
           (<>)  Adjust time scale
 
 
-       The camera mode, either tracking activity or showing the entire code tree, can be toggled using the Middle mouse button.
+       The camera mode, either tracking activity or showing the entire code tree, can be toggled by clicking the Middle mouse button or (V)
