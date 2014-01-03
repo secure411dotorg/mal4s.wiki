@@ -1,6 +1,6 @@
 [See also Share Data out to external programs](Share-selected-data-hub)
 
-Interactive keyboard and mouse commands:
+####Basics:
 
           (ESC) Quit
 
@@ -10,6 +10,8 @@ Interactive keyboard and mouse commands:
 
           **Hover pauses the display - resume by pressing spacebar**
 
+####Sharing data out to other programs & people:
+
           (c) copies the hover box details to your clipboard for sharing
 
           Left click displays the host name, which remains on the screen until you click elsewhere
@@ -18,9 +20,15 @@ Interactive keyboard and mouse commands:
 
           Press (b) while hovering to open a specified browser to automatically perform web lookups on certain hosts. Configure the desired URL and variables in the config files.
 
-          (K)   Toggle display of the legend on left
+####Legend and Labels:
+
+          (k)   Toggle display of the legend on left
           (TAB) Cycle through the plotter labels
-          (U)   Toggle display of plotter labels
+          (u)   Toggle display of plotter labels
+          (m)   Toggle mouse visibility
+
+
+####Zoom - Pan - Rotate:
 
           Mouse wheel zooms in and out
 
@@ -28,11 +36,14 @@ Interactive keyboard and mouse commands:
 
           Left click drag allows panning
 
-          (M)   Toggle mouse visibility
-          (N)   Jump forward in time to next log entry
-          (S)   Randomize colours
+          The camera mode, either tracking activity or showing the entire code tree, can be toggled by clicking the Middle mouse button or (v)
+
+####Timing Controls:
+
+          (n)   Jump forward in time to next log entry
           (+-)  Adjust simulation speed
           (<>)  Adjust time scale
 
+####Commands you never knew you would need:
 
-       The camera mode, either tracking activity or showing the entire code tree, can be toggled by clicking the Middle mouse button or (V)
+          q and t and s - try them :)
