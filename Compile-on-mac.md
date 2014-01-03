@@ -47,5 +47,5 @@ brew install -v --fresh mal4s --HEAD
 Note that this development version may change often.
 
 ***
-NEXT - Quick Start (minimum configuration, importing data, cheat sheet)
+NEXT - [Quick Start](Quick-Start) (minimum configuration, [importing data](Import-data-hub), [cheat sheet](https://github.com/secure411dotorg/mal4s/wiki/mal4s-Cheat-Sheet) )
 ***
