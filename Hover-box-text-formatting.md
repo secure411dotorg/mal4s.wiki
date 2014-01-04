@@ -49,8 +49,9 @@ auto-skip-seconds=1
 key=true
 background-image=/opt/mal4s/dissectcyber.png
 title=Get tools and data at https://DissectCyber.com
+```
 
-Some additional esoteric settings probably not needed by most Mal4s users can be found by reading about "gource", the program for data visualization of version control logs.
+Some additional esoteric settings probably not needed by most Mal4s users can be found by reading about "[gource](https://code.google.com/p/gource/wiki/Controls)", the program for data visualization of version control logs.
 
 See also [Formatting the key](Key-Formatting)
 
