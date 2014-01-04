@@ -53,7 +53,7 @@ title=Get tools and data at https://DissectCyber.com
 
 Some additional esoteric settings probably not needed by most Mal4s users can be found by reading about "[gource](https://code.google.com/p/gource/wiki/Controls)", the program for data visualization of version control logs.
 
-See also [Formatting the key](Key-Formatting)
+####text--httpm.conf
 
 ######Field identifiers
 Example line: 
@@ -88,3 +88,7 @@ JP2516
 (No Data)
 ```
 Mal4s supports a maximum of 16 hover lines.  You must specify each line from 1 to the desired number of lines.  No line number can be skipped.  `hover-unset-field=TEXT` will replace any field that is out of the range of the data supplied to it with `TEXT`.  In the example above, `${n2}` is not filled in for that log entry, therefore it was replaced with `(No Data)`.
+
+####See Also:
+
+[Formatting the key](Key-Formatting)
