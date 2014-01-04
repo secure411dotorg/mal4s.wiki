@@ -8,7 +8,7 @@ You can also specify one or both config file names on the command line when you 
 
 `mal4s --load-config /opt/mal4s/dissect.conf --load-text-config /opt/mal4s/httpm.conf 2014-01-01--httpm.conf`
 
-####dissect.conf
+####--load-config dissect.conf
 
 The main config file could be named anything - for ease of referring to it we'll call it dissect.conf. The first thing you may wish to customize is the viewport resolution for the size of your screen:
 
@@ -53,7 +53,7 @@ title=Get tools and data at https://DissectCyber.com
 
 Some additional esoteric settings probably not needed by most Mal4s users can be found by reading about "[gource](https://code.google.com/p/gource/wiki/Controls)", the program for data visualization of version control logs.
 
-####text--httpm.conf
+####--load-text-config text--httpm.conf
 
 ######Field identifiers
 Example line: 
