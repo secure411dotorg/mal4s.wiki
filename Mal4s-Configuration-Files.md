@@ -2,9 +2,11 @@
 
 Mal4s uses two config files, one which has the settings specific to your own computer and the other which will change for various types of *.mal4s data files.
 
-Mal4s will try to find default config files and will try to guess the name of the config files based on the name of the data file if possible. (A data input file named anything--httpm.mal4s indicates for Mal4s to look for a text configuration file named httpm.conf, for example.)
+Mal4s will try to find default config files and will try to guess the name of the config files based on the name of the data file if possible. A data input file named anything--httpm.mal4s indicates for Mal4s to look for a text configuration file named httpm.conf, for example.
 
-You can also specify one or both config file names on the command line when you start Mal4s, such as:
+`mal4s --text-config-dir ~/Downloads` will help Mal4s to find your text config files automatically, for example if you are downloading them along with a data file into your Downloads dir. Another common place to keep text config files is /opt/mal4s.
+
+You can optionally specify one or both config file names on the command line when you start Mal4s, such as:
 
 `mal4s --load-config /opt/mal4s/dissect.conf --load-text-config /opt/mal4s/httpm.conf 2014-01-01--httpm.conf`
 
