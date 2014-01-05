@@ -15,6 +15,6 @@ The Formula we submitted to Homebrew was approved.  You can now remove the Tap w
 
 `brew update&&brew doctor`
 
-Now you can follow the usual instructions for new installs which is simply:
+Now you can follow the [usual instructions for new installs](Compile-on-Mac#install-mal4s) which is simply:
 
 `brew -v install --fresh mal4s`
