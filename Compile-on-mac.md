@@ -7,7 +7,7 @@ Early beta users [click here for how to remove early beta versions](Mac-remove-e
 
 ####Prepare your Mac
 
-Have your Mac OS at Mavericks or beyond. (For older than Mavericks, see [this](Mac-Compile-Troubleshooting).)
+Have your [Mac OS at Mavericks](http://www.apple.com/osx/) or beyond. (For older than Mavericks, see [this](Mac-Compile-Troubleshooting).)
 
 Be sure [xcode is installed and update it](https://developer.apple.com/xcode/).
 
