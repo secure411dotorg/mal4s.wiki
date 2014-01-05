@@ -17,4 +17,4 @@ The Formula we submitted to Homebrew was approved.  You can now remove the Tap w
 
 Now you can follow the [usual instructions for new installs](Compile-on-Mac#install-mal4s) which is simply:
 
-`brew -v install --fresh mal4s`
+`brew install -v --fresh mal4s`
