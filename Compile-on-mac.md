@@ -18,11 +18,13 @@ We are about to get approved into the brew repo so you'll want to remove your ex
 
 ####First time compile on Mac
 
+Have your Mac OS at Mavericks or beyond. (For older than Mavericks, see [this](Mac-Compile-Troubleshooting).)
+
 Be sure xcode is installed and update it.
 
 Install the xcode command line tools. ( Much easier than searching for this option in xcode GUI, just initiate the install from Terminal like this: `xcode-select --install` )
 
-Get [brew](http://brew.sh) . They tell the truth, it was incredibly easy to install:
+Get [brew](http://brew.sh) . We found brew incredibly easy to install:
 
 `ruby -e "$(curl -fsSL https://raw.github.com/mxcl/homebrew/go)"`
 
