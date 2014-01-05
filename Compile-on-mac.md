@@ -1,7 +1,7 @@
 ---
 [Having trouble compiling on Mac?](https://github.com/secure411dotorg/mal4s/wiki/Mac-Compile-Troubleshooting)
 
-####UPDATE: We have submitted a formula to homebrew.  While we are waiting for them to accept our pull request, we have a tap set up to make it easier.
+####UPDATE: The Formula we submitted to Homebrew was approved.  You can now remove the Tap with `brew untap zlightning/mal4s` if you were using our temporary Tap.
 
 ***
 ######Already have mal4s and want to re-compile latest version?
@@ -29,7 +29,6 @@ Get [brew](http://brew.sh) . They tell the truth, it was incredibly easy to inst
 After brew finishes installing issue `brew doctor` and `brew update`.  Brew is based on git, and update will clone the Formulas.
 
 ####Everybody:
-For people that were using our temporary brew formula from our Tap, you may now wish to use `brew untap zlightning/mal4s` as we now have an approved formula into Hombrew.
 
 ```
 brew install -v --fresh mal4s
