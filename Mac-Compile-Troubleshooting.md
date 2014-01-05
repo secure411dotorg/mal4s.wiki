@@ -1,7 +1,7 @@
 ---
-####Make sure your formula is up to date
+####Pre-Mavericks
 
-See the Mac Compile page for the correct formula.
+Advanced users may succeed with versions of Mac OS older than Mavericks but if you want it to be easy and definitely work, have Mavericks. We did compile on older versions in the past but haven't tried with recent versions of Mal4s due to a variety of challenges.
 
 ####OSX Mavericks
 After installing Maverick, you need to update xcode via the app store.  After updating xcode, the command line tools need to be installed again, which currently is missing from the GUI, so you can install them by typing `xcode-select --install` at the terminal.
@@ -69,3 +69,4 @@ There are a few dependencies for mal4s that do not build well with --cc=gcc-4.8 
 `brew install --cc=gcc-4.8 mal4s`
 
 The above is not well tested because I upgraded to Mavericks after successfully compiling using gcc-4.8 on a lesser Mac OS / xcode version. I believe I also set the compiler to gcc-4.8 in the `def install` section of the brew formula the time that I successfully compiled with gcc-4.8.
+
