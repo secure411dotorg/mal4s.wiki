@@ -9,7 +9,7 @@ Early beta users [click here for how to remove early beta versions](Mac-remove-e
 
 Have your Mac OS at Mavericks or beyond. (For older than Mavericks, see [this](Mac-Compile-Troubleshooting).)
 
-Be sure [xcode is installed and update it](itms.PageData.itunesDownloadUrl='http://www.apple.com/mac/app-store/?id=497799835';).
+Be sure [xcode is installed and update it](http://www.apple.com/mac/app-store/?id=497799835).
 
 Install the xcode command line tools. ( Much easier than searching for this option in xcode GUI, just initiate the install from Terminal like this: `xcode-select --install` )
 
