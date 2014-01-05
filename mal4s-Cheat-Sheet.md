@@ -16,9 +16,9 @@
 
           Left click displays the host name, which remains on the screen until you click elsewhere
 
-          F5, F7 and F9 can write selected items from the hover box to a file or as args when running an external program. Configure the desired URL and variables in the config files.
+          F5, F7 and F9 can write selected items from the hover box to a file or as args when running an external program. [Configure](Customizing-Actions) the desired URL and variables in the config files.
 
-          Press (b) while hovering to open a specified browser to automatically perform web lookups on certain hosts. Configure the desired URL and variables in the config files.
+          Press (o) while hovering to open a specified browser to automatically perform web lookups on certain hosts. [Configure](Customizing-Actions) the desired URL and variables in the config files.
 
 ####Legend and Labels:
 
