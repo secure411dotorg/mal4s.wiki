@@ -1,8 +1,10 @@
 **Typing at your command line:**
 
-`mal4s test.mal4s` 
+`mal4s` 
 
-should succeed. 
+should cause a black background window to come up and display sample data which ends up looking similar to this if you hover over an item:
+
+FIXME add image here
 
 ####How-to Video
 
