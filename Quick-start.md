@@ -4,7 +4,8 @@
 
 should cause a black background window to come up and display sample data which ends up looking similar to this if you hover over an item:
 
-FIXME add image here
+![mal4s-sample](https://f.cloud.github.com/assets/655557/1850188/621dfef8-76c8-11e3-8050-2b1c7b59a801.png)
+
 
 ####How-to Video
 
