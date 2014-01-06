@@ -13,6 +13,7 @@ You can optionally specify one or both config file names on the command line whe
 ***
 
 ####--load-config dissect.conf
+***
 
 The main config file could be named anything - for ease of referring to it we'll call it dissect.conf. The first thing you may wish to customize is the viewport resolution for the size of your screen:
 
@@ -59,6 +60,7 @@ Some additional esoteric settings probably not needed by most Mal4s users can be
 ***
 
 ####--load-text-config newns.conf
+***
 
 Included in the data/ dir of mal4s is a sample text config file named newns.conf as well as more sample text config files such as httpm.conf and dnsm.conf.
 
