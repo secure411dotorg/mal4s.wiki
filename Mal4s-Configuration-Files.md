@@ -1,6 +1,6 @@
 ---
 
-Mal4s uses two config files, one which has the settings specific to your own computer and the other which will change for various types of *.mal4s data files.
+Mal4s uses two config files, [one which has the settings](https://github.com/secure411dotorg/mal4s/wiki/_preview#--load-config-dissectconf) specific to your own computer and [the other which will change for various types of *.mal4s data files](https://github.com/secure411dotorg/mal4s/wiki/_preview#--load-text-config-newnsconf).
 
 Mal4s will try to find default config files and will try to guess the name of the config files based on the name of the data file if possible. A data input file named anything--httpm.mal4s indicates for Mal4s to look for a text configuration file named httpm.conf, for example.
 
@@ -9,6 +9,8 @@ Mal4s will try to find default config files and will try to guess the name of th
 You can optionally specify one or both config file names on the command line when you start Mal4s, such as:
 
 `mal4s --load-config /opt/mal4s/dissect.conf --load-text-config /opt/mal4s/httpm.conf 2014-01-01--httpm.conf`
+
+***
 
 ####--load-config dissect.conf
 
@@ -54,6 +56,8 @@ title=Get tools and data at https://DissectCyber.com
 
 Some additional esoteric settings probably not needed by most Mal4s users can be found by reading about "[gource](https://code.google.com/p/gource/wiki/Controls)", the program for data visualization of version control logs.
 
+***
+
 ####--load-text-config newns.conf
 
 Included in the data/ dir of mal4s is a sample text config file named newns.conf as well as more sample text config files such as httpm.conf and dnsm.conf.
@@ -81,7 +85,7 @@ Branching control fields are prefaced by a `b`; non-branching control fields are
 
 A few fields have names, such as `plotter`, `host`, and `tld`. We tried to keep the names generic since Mal4s could be used to display things other than Internet hosts - however given how handy it is for Internet hosts, here we are with features and names related to Internet domain name syntax.
 
-Example line: 
+**Example line:** 
 `1369141249|GoDaddy.com LLC R171-LRMS|A|apnic/JP/106/187/94/116/2012-04-11/GoDaddy.com LLC R171-LRMS/vyqhdtnsfrie.info|6ABB5E|jp|JP2516`
 * ${plotter} - The plotter name.  This is the image that shoots the green lasers as it is plotting new round balls.  In the example line, this is the first `GoDaddy.com LLC R171-LRMS`.
 * ${host} - The host name.  `vyqhdtnsfrie.info`
@@ -89,30 +93,66 @@ Example line:
 * ${bNUM} - The branch names.  In the branching field, `apnic` would be `${b1}` and `GoDaddy.com LLC R171-LRMS` would be `${b8}`
 * ${nNUM} - Non-branching fields:  In the example we have only one non-branching field.  `${n1}` would display `JP2516`.
 
+![hover-box-format-sample](https://f.cloud.github.com/assets/655557/1850351/3529482e-76cf-11e3-9a11-5f124b984865.png)
+
 ######Formatting the lines
-In the config file, which can be specified through the command line argument `--load-config FILE`, under the [text] section of the config file, `hover-line-NUM=FORMAT` will define the hover text format.
+Under the [text] section of the config file, `hover-line-NUM=FORMAT` will define the hover text format.
 
 ```
 [text]
+# What to show by default if a field has no data:
 hover-unset-field=(No Data)
-hover-line-1=${plotter} (registrar)
-hover-line-2=${host}
-hover-line-3=
-hover-line-4=${b3}.${b4}.${b5}.${b6}
-hover-line-5=${n1}
-hover-line-6=${n2}
+# Up to 16 lines to display when hovering over a ball:
+hover-line-1=${plotter}
+hover-line-2=========================================
+hover-line-3=${host}
+hover-line-4=${n4} (registration date)
+hover-line-5=
+hover-line-6=${n3} (registrar)
+hover-line-7=${n5} (status)
+hover-line-8=
+hover-line-9=${b7} (nameserver)
+hover-line-10=========================================
+hover-line-11=${b1} ${b2} ${n6} (RIR & country of IP)
+hover-line-12=AS${n1}
+hover-line-13=${b8} (organization of IP)
+hover-line-14=
+hover-line-15=${b3}.${b4}.${b5}.${b6}
+hover-line-16=${n2} (ptr)
+
+# When designing what to put in the display, I find it useful to make myself a guide to the fields in my data:
+# GUIDE TO FIELD POSITIONS
+# plotter	Email address of domain registrant if available otherwise registrar
+# host		FQDN such as my.example.com
+# tld		All characters to the right of last dot in host
+#
+# FIELDS STARTING WITH b CAUSE BRANCHING OF LINES
+# b1		RIR such as arin, ripe, et al from IP whois
+# b2		Two letter country code from IP whois
+# b3		ipv4 1st octet
+# b4		ipv4 2nd octet
+# b5		ipv4 3rd octet
+# b6		ipv4 4th octet
+# b7		Authoritative name server host for my.example.com
+# b8		Company name that IP address netblock is allocated to
+#
+# FIELDS STARTING WITH n HAVE NO BRANCHING EFFECT
+# n1		Name of png to display for the plotter, such as a two letter country code
+#		n1 works if you have a /flags/ dir with us.png, fr.png etc for every country code
+# n2		Reverse DNS of the IP address aka PTR
+# n3		Registrar
+# n4		Registration date
+# n5		Status of domain at registrar
+# n6		Full name of country from IP whois
 ```
 
 With the above config, the example line would display this on hover:
-```
-GoDaddy.com LLC R171-LRMS (registrar)
-vyqhdtnsfrie.info
 
-106.187.94.116
-JP2516
-(No Data)
-```
-Mal4s supports a maximum of 16 hover lines.  You must specify each line from 1 to the desired number of lines.  No line number can be skipped.  `hover-unset-field=TEXT` will replace any field that is out of the range of the data supplied to it with `TEXT`.  In the example above, `${n2}` is not filled in for that log entry, therefore it was replaced with `(No Data)`.
+![hover-box-format-sample](https://f.cloud.github.com/assets/655557/1850351/3529482e-76cf-11e3-9a11-5f124b984865.png)
+
+Mal4s supports a maximum of 16 hover lines.  You must specify each line from 1 to the desired number of lines.  No line number can be skipped.  `hover-unset-field=TEXT` will replace any field that is out of the range of the data supplied to it with whatever you put as the `TEXT`, basically a default value.
+
+***
 
 ####Legend aka Key Field Counts:
 ---
