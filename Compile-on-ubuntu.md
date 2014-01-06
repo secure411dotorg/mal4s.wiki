@@ -14,9 +14,9 @@ sudo apt-get install git
 
 mkdir /opt;cd /opt
 
-git clone git@github.com:secure411dotorg/OpenGL-Malicious-Host-Finder.git
+git clone git@github.com:secure411dotorg/mal4s.git
 
-cd /opt/OpenGL-Malicious-Host-Finder
+cd /opt/mal4s
 ./autogen.sh
 ./configure
 make
