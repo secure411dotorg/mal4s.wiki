@@ -1,10 +1,6 @@
 ***
 [Streaming Live Views into mal4s](Streaming-Live-Views-into-mal4s) Send continuously updated data to a lobby or common area Mal4s monitor display.
 
-[Hover box text formatting](Hover-box-text-formatting)
-
-[Key Formatting](Key-formatting)
-
 ***
 ####Opening mal4s files automatically or by downloading
 
@@ -16,7 +12,7 @@ Ideally when you are looking at some Internet domain name or netblock data on a 
 
 ####Formatting data for mal4s
 
-If you have a pre-formatted data file, send it into Malicious Host Finder using STDIN, such as:
+If you have a pre-formatted data file, send it into Mal4s using STDIN, such as:
 
 `cat myfile.txt|mal4s`
 
@@ -24,7 +20,29 @@ You can also open the file like this now too:
 
 `mal4s myfile.txt`
 
-If you are not working with data that someone else has pre-formatted for Malicious Host Finder, what follows are the details of the input file format expected. We have recently added the ability to handle extra fields and customize the display of the fields in the hover text box with custom labels. Documentation below will be updated as soon as the new feature is stable.
+If you are not working with data that someone else has pre-formatted for Mal4s, what follows are the details of the input file format expected. 
+
+You can add extra fields and customize the display of the fields in the hover text box with custom labels. Mal4s isn't limited to displaying data about Internet hosts and malware - feel free to try it with any type of hierarchal data. 
+
+***
+
+####Do you have data you'd like to have magically formatted for Mal4s?
+
+Here are a few options for painless formatting:
+
+* Service that converts a pasted list of domains into a *.mal4s file
+
+* Service that accepts pcaps (packet capture files) and automatically extracts the network activity, formatting it for the httmp.conf and dnsm.conf. Files named with an MD5 hash will be looked up for malware type.
+
+* Post a sample of your data as a [github gist](https://gist.github.com) and then share the link to your gist with us in an [issue](https://github.com/secure411dotorg/mal4s/issues) for community help.
+
+* Subscribe to a custom Amazon ec2 instance with Mal4s data processing built in
+
+* Hire us to write a custom parser and data gathering script to turn your live data into a Mal4s display
+
+Send email to data at dissectcyber dot com to request access to automated parsing of your data.
+
+*** 
 
 ####Format of custom input file:
 
