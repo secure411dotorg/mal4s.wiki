@@ -47,7 +47,6 @@ disable-auto-rotate=false
 camera-mode=overview
 file-idle-time=0
 auto-skip-seconds=1
-#hide=dirnames,filenames
 key=true
 background-image=/opt/mal4s/dissectcyber.png
 title=Get tools and data at https://DissectCyber.com
@@ -91,6 +90,18 @@ JP2516
 ```
 Mal4s supports a maximum of 16 hover lines.  You must specify each line from 1 to the desired number of lines.  No line number can be skipped.  `hover-unset-field=TEXT` will replace any field that is out of the range of the data supplied to it with `TEXT`.  In the example above, `${n2}` is not filled in for that log entry, therefore it was replaced with `(No Data)`.
 
-####See Also:
+####Legend aka Key Field Counts:
+---
 
-[Formatting the key](Key-Formatting)
+By default a legend with counts displays on the left side of the screen. The field(s) to aggregate in the count are set using the `key-format` under the `[text]` section, normally located in the text config file.
+
+```
+[text]
+key-format=${b2}${n1} ${tld}
+key-width=130
+```
+
+With the above settings the legend will display the 2nd branching field (such as the two letter country code), next to the 1st non-branching field (such as the AS number), a space, and the TLD of the host.
+
+You can adjust the width of the key with `key-width`.  Key width should be an integer representing the desired width in pixels for the left hand legend display.
+
