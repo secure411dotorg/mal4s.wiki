@@ -30,9 +30,9 @@ You can add extra fields and customize the display of the fields in the hover te
 
 Here are a few options for painless formatting:
 
-* Service that converts a pasted list of domains into a *.mal4s file
+* Our service that converts a pasted list of domains into a *.mal4s file
 
-* Service that accepts pcaps (packet capture files) and automatically extracts the network activity, formatting it for the httmp.conf and dnsm.conf. Files named with an MD5 hash will be looked up for malware type.
+* Our service that accepts pcaps (packet capture files) and automatically extracts the network activity, formatting it for the httmp.conf and dnsm.conf. Files named with an MD5 hash will be looked up for malware type.
 
 * Post a sample of your data as a [github gist](https://gist.github.com) and then share the link to your gist with us in an [issue](https://github.com/secure411dotorg/mal4s/issues) for community help.
 
