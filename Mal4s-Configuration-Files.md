@@ -1,6 +1,6 @@
 ---
 
-Mal4s uses two config files, [one which has the settings](https://github.com/secure411dotorg/mal4s/wiki/_preview#--load-config-dissectconf) specific to your own computer and [the other which will change for various types of *.mal4s data files](https://github.com/secure411dotorg/mal4s/wiki/_preview#--load-text-config-newnsconf).
+Mal4s uses two config files, [one which has the settings](https://github.com/secure411dotorg/mal4s/wiki/Mal4s-Configuration-Files#--load-config-dissectconf) specific to your own computer and [the other which will change for various types of *.mal4s data files](https://github.com/secure411dotorg/mal4s/wiki/Mal4s-Configuration-Files#--load-text-config-newnsconf).
 
 Mal4s will try to find default config files and will try to guess the name of the config files based on the name of the data file if possible. A data input file named anything--httpm.mal4s indicates for Mal4s to look for a text configuration file named httpm.conf, for example.
 
