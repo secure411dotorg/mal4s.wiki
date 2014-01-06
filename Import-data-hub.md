@@ -46,6 +46,19 @@ Send email to data at dissectcyber dot com to request access to automated parsin
 
 ####Format of custom input file:
 
+####FIXME this section needs updating to include the newest Mal4s features and sample config file definitions such as newns.conf (new name servers example), httpm.conf and dnsm.conf (malware network activity displays).
+
+#####newns
+`1388892986|BIGROCK SOLUTIONS LIMITED|A|arin/US/198/56/238/61/NS1.COOLRINGSONLINE.COM~NS2.COOLRINGSONLINE.COM/Enzu Inc/NS2.COOLRINGSONLINE.COM|C638EE|us|18978|subpoena.coolringsonline.com|BIGROCK SOLUTIONS LIMITED|2006-07-18|OK`
+
+####httpm
+`1386850224|Troj~Bckdr-RAK|A|ripencc/PT/195/22/26/231/ns1.csof.net/ClaraNET LTD/uupqgmlru.net|C3161A|pt|8426|anubisnetworks.com|GODADDY.COM LLC|2013-12-03|80 GET|200 OK|[SLASH]||39cce9206bf0724188fee82efb7d4388`
+
+####dnsm
+`1386849853|DomainIQ pay-per install|A|arin/US/4/2/2/3/ns5.tguhost.com/Level 3 Communications/staticrr.paleokits.net|C8C8C8|us|3356|c.resolvers.level3.net|SOLUCIONES CORPORATIVAS IPSLU|2011-06-03|53|A|NOERROR|staticrr.tgusrv.com,85.12.8.28|3b1369b3b02b81e0609444d7a2c4e5fa`
+
+####NEEDS UPDATING BELOW HERE TO MATCH NEW FEATURES:
+
 `EPOCH|REGISTRAR|A|RIR/COUNTRY/1/2/3/4/REGISTRATION DATE/REGISTRAR/example.com|HEXCOLOR|USERIMAGE|COUNTRYNNASNNN|NONBRANCHING2`
 
 The last two are optional.
