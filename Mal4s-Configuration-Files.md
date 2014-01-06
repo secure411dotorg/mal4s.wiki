@@ -105,3 +105,5 @@ With the above settings the legend will display the 2nd branching field (such as
 
 You can adjust the width of the key with `key-width`.  Key width should be an integer representing the desired width in pixels for the left hand legend display.
 
+![mal4s-sample](https://f.cloud.github.com/assets/655557/1850188/621dfef8-76c8-11e3-8050-2b1c7b59a801.png)
+
