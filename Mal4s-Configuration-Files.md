@@ -86,12 +86,12 @@ Branching control fields are prefaced by a `b`; non-branching control fields are
 A few fields have names, such as `plotter`, `host`, and `tld`. We tried to keep the names generic since Mal4s could be used to display things other than Internet hosts - however given how handy it is for Internet hosts, here we are with features and names related to Internet domain name syntax.
 
 **Example line:** 
-`1369141249|GoDaddy.com LLC R171-LRMS|A|apnic/JP/106/187/94/116/2012-04-11/GoDaddy.com LLC R171-LRMS/vyqhdtnsfrie.info|6ABB5E|jp|JP2516`
-* ${plotter} - The plotter name.  This is the image that shoots the green lasers as it is plotting new round balls.  In the example line, this is the first `GoDaddy.com LLC R171-LRMS`.
-* ${host} - The host name.  `vyqhdtnsfrie.info`
-* ${tld} - From the example line: `info`
-* ${bNUM} - The branch names.  In the branching field, `apnic` would be `${b1}` and `GoDaddy.com LLC R171-LRMS` would be `${b8}`
-* ${nNUM} - Non-branching fields:  In the example we have only one non-branching field.  `${n1}` would display `JP2516`.
+`1388892986|BIGROCK SOLUTIONS LIMITED|A|arin/US/198/56/238/61/NS1.SOMENSHOST.COM~NS2.SOMENSHOST.COM/Enzu Inc/NS2.COOLRINGSONLINE.COM|C638EE|us|18978|subpoena.coolringsonline.com|BIGROCK SOLUTIONS LIMITED|2006-07-18|OK`
+* ${plotter} - The plotter name.  This is the image that shoots the green lasers as it is plotting new round balls.  In the example line, this is the first `BIGROCK SOLUTIONS LIMITED`.
+* ${host} - The host name.  `NS2.COOLRINGSONLINE.COM` 
+* ${tld} - The Top Level Domain of the host, in this case `COM`
+* ${bNUM} - The branch names.  In the branching field, `arin` would be `${b1}` and `Enzu Inc` would be `${b8}`
+* ${nNUM} - Non-branching fields: `${n1}` would display `18978`, `${n2}` is subpoena.coolringsonline.com, etc.
 
 ![hover-box-format-sample](https://f.cloud.github.com/assets/655557/1850351/3529482e-76cf-11e3-9a11-5f124b984865.png)
 
