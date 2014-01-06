@@ -54,9 +54,33 @@ title=Get tools and data at https://DissectCyber.com
 
 Some additional esoteric settings probably not needed by most Mal4s users can be found by reading about "[gource](https://code.google.com/p/gource/wiki/Controls)", the program for data visualization of version control logs.
 
-####--load-text-config text--httpm.conf
+####--load-text-config newns.conf
 
-######Field identifiers
+Included in the data/ dir of mal4s is a sample text config file named newns.conf as well as more sample text config files such as httpm.conf and dnsm.conf.
+
+The main purpose of a text config file is to control how imported data fields display on screen when hovering the mouse over a particular ball.
+
+######Non-displayable Fields:
+
+A few of the fields are required by the original gource platform that Mal4s is based on, such as:
+* first field: epoch time stamp which controls display sequence / timing
+* third field: A(dd), M(odify) or D(elete)
+* fifth field: which is an RGB color instruction for the individual ball 
+
+The fields mentioned above are not addressable or displayable.
+
+######Displayable Field Identifiers
+
+Pipe symbols `|` delimit all fields except the "branching" field which is delimited by forward slash `/`. Branching fields are what creates a new branching off of the diagram. 
+
+Let's say your main category is continents, roughly ARIN, RIPE, APNIC, LACNIC, AFRINIC for Internet hosts. All data branches off initially from a central point on one of those 5 branches. If your next branching category is the country, a new branch is created for each country represented in the data.
+
+Each additional `/` separating data elements will cause another category level of branching. The end of branching activity is reached when you hit the next pipe symbol `|`.
+
+Branching control fields are prefaced by a `b`; non-branching control fields are prefaced by an `n`.
+
+A few fields have names, such as `plotter`, `host`, and `tld`. We tried to keep the names generic since Mal4s could be used to display things other than Internet hosts - however given how handy it is for Internet hosts, here we are with features and names related to Internet domain name syntax.
+
 Example line: 
 `1369141249|GoDaddy.com LLC R171-LRMS|A|apnic/JP/106/187/94/116/2012-04-11/GoDaddy.com LLC R171-LRMS/vyqhdtnsfrie.info|6ABB5E|jp|JP2516`
 * ${plotter} - The plotter name.  This is the image that shoots the green lasers as it is plotting new round balls.  In the example line, this is the first `GoDaddy.com LLC R171-LRMS`.
@@ -106,4 +130,3 @@ With the above settings the legend will display the 2nd branching field (such as
 You can adjust the width of the key with `key-width`.  Key width should be an integer representing the desired width in pixels for the left hand legend display.
 
 ![mal4s-sample](https://f.cloud.github.com/assets/655557/1850188/621dfef8-76c8-11e3-8050-2b1c7b59a801.png)
-
