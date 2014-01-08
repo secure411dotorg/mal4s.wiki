@@ -44,12 +44,22 @@ Send email to data at dissectcyber dot com to request access to automated parsin
 
 *** 
 
-####Format of custom input file:
+####Format of *.mal4s files:
 
-####FIXME this section needs updating to include the newest Mal4s features and sample config file definitions such as newns.conf (new name servers example), httpm.conf and dnsm.conf (malware network activity displays).
+Mal4s files are plain text and contain one record per line. Each line causes the display of one colored ball in the screen which carries with it all the details to display in the text box that appears when hovering your mouse cursor over that ball.
 
-#####newns
-`1388892986|BIGROCK SOLUTIONS LIMITED|A|arin/US/198/56/238/61/NS1.COOLRINGSONLINE.COM~NS2.COOLRINGSONLINE.COM/Enzu Inc/NS2.COOLRINGSONLINE.COM|C638EE|us|18978|subpoena.coolringsonline.com|BIGROCK SOLUTIONS LIMITED|2006-07-18|OK`
+Mal4s lines have three types of fields:
+
+ - required by the program but cannot be displayed
+
+ - causes a branching of the cluster tree and can be displayed
+
+ - non-branching, used for displaying info only
+
+Here are some examples of the formats we use currently for various types of data. The first is for new authoritative name server host lists, next is http traffic of malware samples, and the last is dns traffic of malware samples. While Mal4s is handy for Internet hosts, we believe it can also be used with non-Internet data such as finding clustering in any type of textual data.
+
+####newns
+`1388892986|BIGROCK SOLUTIONS LIMITED|A|arin/US/198/56/238/61/NS1.COOLRINGSONLINE.COM~NS2.COOLRINGSONLINE.COM/Enzu Inc/NS2.COOLRINGSONLINE.COM|C638EE|us|18978|subpoena.coolringsonline.com|BIGROCK SOLUTIONS LIMITED|2006-07-18|OK|United States`
 
 ####httpm
 `1386850224|Troj~Bckdr-RAK|A|ripencc/PT/195/22/26/231/ns1.csof.net/ClaraNET LTD/uupqgmlru.net|C3161A|pt|8426|anubisnetworks.com|GODADDY.COM LLC|2013-12-03|80 GET|200 OK|[SLASH]||39cce9206bf0724188fee82efb7d4388`
@@ -79,21 +89,25 @@ The domain name registrar company
 
 ######A
 
-This field may be used to Add, Delete, or Modify the dot on the screen for this host. We presently always set it to A for Add.
+This field may be used to Add, Delete, or Modify the dot on the screen for this host. For simplicity for now you can set it to A for Add.
+
+#####Branching Fields:
+
+Each forward slash in the data creates another offshoot branch on the tree. This is what controls how hosts on the same branch sequence cluster together.
 
 ######RIR  ${b1}
 
-Regional Internet Registry such as arin, ripe, apnic, afrinic, lacnic etc. This needs to be the RIR for the netblock where the IP address of the host is pointed.
+The first branching field is like the first level categorization. Notice that Mal4s plots from an original center point; this is the point from which each of the first category levels branches off.
 
-This is the first branching field and is displayed in ${6}.  Branching fields are ${6}+.
+In our data we use RIR for the netblock where the IP address of the host is pointed as the first branching field. RIR is the Regional Internet Registry such as arin, ripe, apnic, afrinic, lacnic etc. 
 
 ######COUNTRY  ${b2}
 
-Two letter country code for the netblock where the IP address of the host is pointed.
+We use the two letter country code for the netblock where the IP address of the host is pointed as the second branching field.
 
-######1/2/3/4  ${b3} ${b4} ${b5} ${b6}
+######1/2/3/4  ${b3}/${b4}/${b5}/${b6}
 
-The octets of an IPv4 address separated by forward slashes instead of dots, or try your preferred IPv6 format here. Bear in mind that each forward slash creates a branch on the tree, and that hosts on the same branch cluster together.
+The octets of an IPv4 address separated by forward slashes instead of dots, or try your preferred IPv6 format here. 
 
 ######REGISTRATION DATE  ${b7}
 
@@ -103,9 +117,17 @@ The registration date of the Internet domain name.
 
 The registrar name for the Internet domain name is repeated here. Without the placement here in the forward slash separated path data, there would be no clustering / gathering / branching by registrar.
 
+######ADDITIONAL BRANCHING FIELDS
+
+You can add more branching fields such as authoritative name server host, company name from IP whois etc. Separate each piece of data you want to cause an additional branch with a forward slash `/`. 
+
+In theory there's no limit on the number of branching fields where that number would also be practical. However in practice we feel sure the limits of your computer would be hit fairly rapidly if you tried a crazy amount of branching fields. 
+
 ######example.com  ${host}
 
-The domain name appears as a colored ball.
+This is the end of the branching fields and is usually an FQDN that is the subject of the record. Note that an additional addressable field is automatically created called ${tld} based on any text to the right of the last dot in this field
+
+####Non-Branching Fields:
 
 ######HEXCOLOR
 
@@ -118,16 +140,26 @@ COLOR1=`echo "obase=16; ${OCTET1}"|bc`
 COLOR2=`echo "obase=16; ${OCTET2}"|bc`
 COLOR3=`echo "obase=16; ${OCTET3}"|bc`
 
+The color field value itself can't be addressed or displayed.
+
 ######USERIMAGENAME
 
-This is an image name without the extension to attempt to match to the registrar.  If the file exists in the user-image-dir then it will be used instead of the default.
+The user-image-dir is specified in the main config file. For example we have a dir name flags and in it is a file named for each two letter country code. They are all png files named such as fr.png for France's flag. The first field after the color will be ignored if your main config file has no user-image-dir defined, or will show the image if you have properly named images and the user-image-dir defined. 
+
+This field cannot be addressed or displayed.
 
 ```
-######COUNTRYNNASNNN / NONBRANCHING1  ${n1}
+######ASN ${n1}
 
-Anything in this field will be tracked in the key with a count of all matching entries. The 2 letter country code repeated, followed by the Autonomous System Number for the IP address. Although country code and ASN do not have a direct relationship to each other, people do seem to find it useful to get a handle on both pieces of info with a count.  Mal4s is now capable of parsing an unlimited number of non-branching fields after the plotter image name.  Each field is separated by a `|` symbol.
+Here we usually use the Autonomous System Number for the IP address. Although country code and ASN do not have a direct relationship to each other, people do seem to find it useful to get a handle on both pieces of info with a count.  
 
-See [formatting hover text](Hover-box-text-formatting) to display any data you wish to see in the hover text.
+Mal4s is now capable of parsing an unlimited number of non-branching fields after the plotter image name.  Each field must be separated by a `|` pipe symbol.
+
+***
+
+See [formatting hover text](Hover-box-text-formatting) to display the data you wish to see when hovering your mouse cursor over each ball.
+
+***
 
 ####Obtaining RIR, Country Code and ASN
 
@@ -141,16 +173,16 @@ cpanm AutoLoader
 
 (This doc is in progress, need to add the simplified script here to gather info from Net::Abuse::Utils for mal4s)
 
+***
+
 ####Captions on timeline
 
 Format caption files with an epoch timestamp as the first field and the desired caption as the second. The delimiter must be a pipe symbol `|`. The epoch timestamp determines when the caption will appear. Captions will build up on the screen unless the caption time to display expires prior to the appearance of the next caption.
 
-A simple way to try out captions is to copy the first 2 fields of a *.mal4s file to a *.captions file:
+A simple way to try out captions is to copy the first 2 fields of a *.mal4s file to a *.captions file. Here we save only the first appearance of each item to the captions file:
 
-`cut -d"|" -f1,2 sample--newns.mal4s > test.captions`
+`cut -d"|" -f1,2 sample--newns.mal4s|sort -u -k2 --field-separator="|"|sort -n > sample--newns.captions`
 
-`mal4s --caption-file test.captions`
+`mal4s --caption-file sample--newns.captions`
 
-Caption configuration settings are detailed in the [Mal4s configuration file wiki page here](Mal4s-Configuration-Files).
-
-http://code.google.com/p/gource/wiki/Captions
+Caption configuration settings are detailed in the [Mal4s configuration file wiki page here](https://github.com/secure411dotorg/mal4s/wiki/Mal4s-Configuration-Files#timeline-captions).
