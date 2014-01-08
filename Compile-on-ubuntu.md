@@ -2,7 +2,7 @@
 Tested with Ubuntu 12.04
 ***
 
-sudo may be required for the `sudo make install`
+sudo may be required for the `sudo make install` step
 
 ```
 sudo apt-get update # Update package lists
