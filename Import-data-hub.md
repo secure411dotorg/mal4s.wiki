@@ -141,6 +141,16 @@ cpanm AutoLoader
 
 (This doc is in progress, need to add the simplified script here to gather info from Net::Abuse::Utils for mal4s)
 
-####As-yet unused feature - captions on timeline
+####Captions on timeline
+
+Format caption files with an epoch timestamp as the first field and the desired caption as the second. The delimiter must be a pipe symbol `|`. The epoch timestamp determines when the caption will appear. Captions will build up on the screen unless the caption time to display expires prior to the appearance of the next caption.
+
+A simple way to try out captions is to copy the first 2 fields of a *.mal4s file to a *.captions file:
+
+`cut -d"|" -f1,2 sample--newns.mal4s > test.captions`
+
+`mal4s --caption-file test.captions`
+
+Caption configuration settings are detailed in the [Mal4s configuration file wiki page here](Mal4s-Configuration-Files).
 
 http://code.google.com/p/gource/wiki/Captions
