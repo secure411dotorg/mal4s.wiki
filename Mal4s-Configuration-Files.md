@@ -191,8 +191,8 @@ caption - The caption to appear.
 
 **Example:**
 ```
-1275543595|John joins the project
-1327553595|Version 1.0 released
+1275543595|GODADDY
+1327553595|TUCOWS
 ```
 
 **Main configuration file options:**
