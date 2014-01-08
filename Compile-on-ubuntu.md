@@ -40,13 +40,10 @@ make&&make install
 
 sudo may be required for the sudo make install step
 
-####Next to read: 
-
- - [Cheat Sheet - keyboard and mouse controls](Cheat-Sheet)
-
- - [how to import data](Import-Data-Hub).
-
 ***
+**NEXT** - [Quick Start](Quick-Start) ( [minimum configuration](Configuration-Hub), [importing data](Import-data-hub), [cheat sheet](mal4s-Cheat-Sheet) )
+***
+
 The above guide was simplified from:
 
 https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/How-to-Install
