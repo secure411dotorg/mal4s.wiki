@@ -38,6 +38,8 @@ git pull
 make&&make install
 ```
 
+sudo may be required for the sudo make install step
+
 ####Next to read: 
 
  - [Cheat Sheet - keyboard and mouse controls](Cheat-Sheet)
