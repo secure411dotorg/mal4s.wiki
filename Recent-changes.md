@@ -3,19 +3,21 @@
 ###Wiki pages changed in the last 30 days
 ---
 
-January 6: [Quick start](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Quick-start)
+January 8: [Mal4s Configuration Files](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Mal4s-Configuration-Files)
 
-January 6: [Mal4s Configuration Files](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Mal4s-Configuration-Files)
+January 8: [Import data hub](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Import-data-hub)
+
+January 8: [Compile on windows](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Compile-on-windows)
+
+January 8: [Compile on ubuntu](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Compile-on-ubuntu)
+
+January 6: [Quick start](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Quick-start)
 
 January 6: [mal4s Cheat Sheet](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/mal4s-Cheat-Sheet)
 
 January 6: [Key Formatting](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Key-Formatting)
 
-January 6: [Import data hub](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Import-data-hub)
-
 January 6: [Configuration hub](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Configuration-hub)
-
-January 6: [Compile on ubuntu](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Compile-on-ubuntu)
 
 January 5: [Share selected data hub](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Share-selected-data-hub)
 
