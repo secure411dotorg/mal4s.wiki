@@ -53,6 +53,11 @@ auto-skip-seconds=1
 key=true
 background-image=/opt/mal4s/dissectcyber.png
 title=Get tools and data at https://DissectCyber.com
+#caption-size SIZE - Font size of captions.
+#caption-colour FFFFFF - Caption colours in hex (eg FF0000).
+#caption-duration SECONDS - How long each captions appears for in seconds.
+caption-duration 5
+#caption-offset PIXELS - Horizontal offset of captions (0=centered)
 ```
 
 Some additional esoteric settings probably not needed by most Mal4s users can be found by reading about "[gource](https://code.google.com/p/gource/wiki/Controls)", the program for data visualization of version control logs.
@@ -172,3 +177,29 @@ With the above settings the legend will display the 2nd branching field (such as
 You can adjust the width of the key with `key-width`.  Key width should be an integer representing the desired width in pixels for the left hand legend display.
 
 ![mal4s-sample](https://f.cloud.github.com/assets/655557/1850188/621dfef8-76c8-11e3-8050-2b1c7b59a801.png)
+
+***
+####Timeline Captions
+---
+
+Mal4s can display captions along the timeline by specifying a caption file (using --caption-file) in the pipe ('|') delimited format below:
+
+timestamp - A unix timestamp of when to display the caption.
+
+caption - The caption to appear.
+
+
+**Example:**
+```
+1275543595|John joins the project
+1327553595|Version 1.0 released
+```
+
+**Main configuration file options:**
+```
+caption-size SIZE - Font size of captions.
+caption-colour FFFFFF - Caption colours in hex (eg FF0000).
+caption-duration SECONDS - How long each captions appears for in seconds.
+caption-offset PIXELS - Horizontal offset of captions (0=centered).
+```
+
