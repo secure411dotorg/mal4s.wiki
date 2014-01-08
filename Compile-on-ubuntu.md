@@ -25,11 +25,19 @@ make
 make install
 ```
 
+####Test that it works:
+
 To check that the program is installed, type in your terminal window:
 
 `mal4s`
 
-and press the enter key.
+and press the enter key. You should see a black window with colored moving objects. 
+
+
+***
+**NEXT** - [Quick Start](Quick-Start) ( [minimum configuration](Configuration-Hub), [importing data](Import-data-hub), [cheat sheet](mal4s-Cheat-Sheet) )
+***
+
 
 ####How to Update
 
@@ -38,10 +46,8 @@ git pull
 make&&make install
 ```
 
-sudo may be required for the sudo make install step
+sudo may be required for the `sudo make install` step
 
-***
-**NEXT** - [Quick Start](Quick-Start) ( [minimum configuration](Configuration-Hub), [importing data](Import-data-hub), [cheat sheet](mal4s-Cheat-Sheet) )
 ***
 
 The above guide was simplified from:
