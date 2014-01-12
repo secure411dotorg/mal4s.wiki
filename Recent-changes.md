@@ -32,5 +32,3 @@ January 5: [Compile on mac](https://github.com/secure411dotorg/OpenGL-Malicious-
 January 3: [Links](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Links)
 
 January 3: [Function key setting on mac](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Function-key-setting-on-mac)
-
-December 13: [Open .mal4s files automatically: Ubuntu](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Open-.mal4s-files-automatically:-Ubuntu)
