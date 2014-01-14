@@ -3,6 +3,8 @@
 ###Wiki pages changed in the last 30 days
 ---
 
+January 14: [Quick start](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Quick-start)
+
 January 8: [Mal4s Configuration Files](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Mal4s-Configuration-Files)
 
 January 8: [Import data hub](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Import-data-hub)
@@ -10,8 +12,6 @@ January 8: [Import data hub](https://github.com/secure411dotorg/OpenGL-Malicious
 January 8: [Compile on windows](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Compile-on-windows)
 
 January 8: [Compile on ubuntu](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Compile-on-ubuntu)
-
-January 6: [Quick start](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Quick-start)
 
 January 6: [mal4s Cheat Sheet](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/mal4s-Cheat-Sheet)
 
