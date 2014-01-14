@@ -9,7 +9,8 @@ should cause a black background window to come up and display sample data which 
 
 ####How-to Video
 
-You may wish to watch the "How to Use Mal4s" video (FIXME add link here) to see an overview of features.
+You may wish to watch the <a href="https://vimeo.com/84083759" target="vim84">Intro to Mal4s video</a>
+ to see an overview of features.
 
 Below are links to resources for customizing your installation and dealing with special situations.
 
