@@ -3,6 +3,8 @@
 ###Wiki pages changed in the last 30 days
 ---
 
+January 15: [Which of my configuration files is Mal4s using now?](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Which-of-my-configuration-files-is-Mal4s-using-now?)
+
 January 14: [Quick start](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Quick-start)
 
 January 8: [Mal4s Configuration Files](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Mal4s-Configuration-Files)
