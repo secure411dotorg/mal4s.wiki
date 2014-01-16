@@ -9,9 +9,6 @@ Text config files (only the [text] section is used from this file) are matched t
 `--load-text-config PATH2CONFIG` bypasses the search paths and attempts to load the configuration only from the path specified.  This is required when using STDIN for the input data as the file name can not read from STDIN.
 
 ###Built in defaults
-
-NOTE: Temporarily using the section of the source code with the defaults.  I will clear this up with command line/config options shortly.
-
 ####Text defaults
 `hover-replace-unset=` defaults to blank.
 
