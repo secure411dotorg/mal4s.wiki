@@ -13,124 +13,110 @@ Text config files (only the [text] section is used from this file) are matched t
 NOTE: Temporarily using the section of the source code with the defaults.  I will clear this up with command line/config options shortly.
 
 ####Text defaults
-    //hoverUnsetField is the field replacement in hover lines where a non-existent field is addressed.
-    //blank fields are not "empty", this would be considered a replacement for unset and not blank.
-    hoverUnsetField = "";
-    keyFormat = "${n1}";
-    keyWidth = 90.0f;
-    show_key = true;
-    hide_date = false;
+`hover-replace-unset=` defaults to blank.
+
+`key-format=${n1}`
+
+`key-width=90.0`
+
+`key-off=false`
 
 ####[gource] defaults (main section)
-    path = "-";
-    default_path = true;
+`path=-`
 
-    ffp = false;
+`browser-command=` default empty
 
-    hide_users = false;
-    hide_tree = false;
-    hide_files = false;
-    hide_usernames = false;
-    hide_filenames = true;
-    hide_dirnames = true;
-    hide_progress = true;
-    hide_bloom = false;
-    hide_mouse = false;
-    hide_root = false;
+`ffp=false`
 
-    disable_exec = false;
-    disable_browser = false;
+`hide=hosts,branchnames,progress`
 
-    start_timestamp = 0;
-    start_position = 0.0f;
-    stop_position = 0.0f;
-    stop_at_time = -1.0f;
-    stop_on_idle = false;
-    screenshot_at_end = false;
-    stop_at_end = false;
-    dont_stop = false;
+`disable-exec=false`
 
+`disable-browser=false`
 
-    disable_auto_rotate = false;
+`stop-on-idle=false`
 
-    auto_skip_seconds = 1.0f;
-    days_per_second = 0.1f; // TODO: check this is right
-    file_idle_time = 0.0f;
-    time_scale = 1.0f;
+`screenshot-at-end=false` (true also sets `stop-at-end=true`)
 
-    loop = false;
+`stop-at-end=false`
 
-    logo = "";
-    logo_offset = vec2(20.0f,20.0f);
+`dont-stop=false`
 
-    colour_user_images = false;
-    default_user_image = "";
-    user_image_dir = "";
-    user_image_map.clear();
+`disable-auto-rotate=false`
 
-    camera_zoom_min = 50.0f;
-    camera_zoom_default = 100.0f;
-    camera_zoom_max = 10000.0f;
+`auto_skip_seconds=1.0`
 
-    camera_mode = "overview";
-    padding = 1.1f;
+`host-idle-time=0.0`
 
-    crop_vertical = false;
-    crop_horizontal = false;
+`time-scale=1.0`
 
-    bloom_multiplier = 1.0f;
-    bloom_intensity = 0.025f;
+`loop=false`
 
-    background_colour = vec3(0.1f, 0.1f, 0.1f);
-    background_image = texturemanager.getDir() + "dissectcyber.png";
+`logo=` empty by default
 
-    title = "";
+`logo-offset=20.0x20.0`
 
-    font_size = 16;
-    dir_colour = vec3(1.0f);
-    font_colour = vec3(1.0f);
-    highlight_colour = vec3(1.0f);
-    selection_colour = vec3(1.0, 1.0, 0.3f);
+`colour-images=false`
 
-    elasticity = 0.0f;
+`default-plotter-image=` empty by default
+`plotter-image-dir=` empty by default
 
-    git_branch = "";
+`camera-mode=overview`
 
-    log_format = "mal4s";
-    date_format = "";
+`padding=1.1`
 
-    max_files = 0;
-    max_user_speed = 500.0f;
-    max_file_lag = 5.0f;
+`bloom-multiplier=1.0`
 
-    user_idle_time = 3.0f;
-    user_friction = 1.0f;
-    user_scale = 1.0f;
+`bloom-intensity=0.025`
 
-    follow_users.clear();
-    highlight_users.clear();
-    highlight_all_users = false;
-    highlight_dirs = false;
+`background_colour=000000`
 
-    caption_file = "";
-    caption_duration = 10.0f;
-    caption_size = 16;
-    caption_offset = 0;
-    caption_colour = vec3(1.0f, 1.0f, 1.0f);
+`background-image=PATH_TO/dissectcyber.png`
 
-    gStringHashSeed = 31;
+`title=` empty by default.
 
-    //delete file filters
-    for(std::vector<Regex*>::iterator it = file_filters.begin(); it != file_filters.end(); it++) {
-        delete (*it);
-    }
-    file_filters.clear();
-    file_extensions = false;
+`font-size=16`
 
-    //delete user filters
-    for(std::vector<Regex*>::iterator it = user_filters.begin(); it != user_filters.end(); it++) {
-        delete (*it);
-    }
-    user_filters.clear();
+`branch-colour=FFFFFF`
+
+`font-colour=FFFFFF`
+
+`highlight-colour=FFFFFF`
+
+`selection-colour=FFFFFF` default is `vec3(1.0, 1.0, 0.3f)` unknown HEX translation. 
+
+`elasticity=0.0`
+
+`log-format=mal4s`
+
+`date-format=` default is blank.  Using `hide=date` instead changes animation.
+
+`max-hosts=0` no max by default.
+
+`max-plotter-speed=500.0`
+
+`max-host-lag=5.0`
+
+`plotter-idle-time=3.0`
+
+`plotter-friction=1.0`
+
+`plotter-scale=1.0`
+
+`highlight-all-plotters=false`
+
+`highlight-branches=false`
+
+`caption-file=` blank by default
+
+`caption-duration=10.0`
+
+`caption-size=16`
+
+`caption-offset=0`
+
+`caption-colour=FFFFFF`
+
+`hash-seed=31`
 
 ####[display] defaults
