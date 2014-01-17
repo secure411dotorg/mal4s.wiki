@@ -1,9 +1,4 @@
 ---
-[Having trouble compiling on Mac?](https://github.com/secure411dotorg/mal4s/wiki/Mac-Compile-Troubleshooting)
-
-Early beta users [click here for how to remove early beta versions](Mac-remove-early-beta)
-
-***
 
 ####Prepare your Mac
 
@@ -39,4 +34,10 @@ brew install -v --fresh mal4s --HEAD
 
 ***
 **NEXT** - [Quick Start](Quick-Start) ( [minimum configuration](Configuration-Hub), [importing data](Import-data-hub), [cheat sheet](mal4s-Cheat-Sheet) )
+***
+
+[Having trouble compiling on Mac?](https://github.com/secure411dotorg/mal4s/wiki/Mac-Compile-Troubleshooting)
+
+Early beta users [click here for how to remove early beta versions](Mac-remove-early-beta)
+
 ***
