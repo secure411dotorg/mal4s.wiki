@@ -8,7 +8,7 @@ Be sure [xcode is installed and update it](https://developer.apple.com/xcode/).
 
 Start Xcode and agree to all the agreements.
 
-Install the xcode command line tools. ( Much easier than searching for this option in xcode GUI, just initiate the install from Terminal like this: `xcode-select --install` )
+Install the xcode command line tools. ( Much easier than searching for this option in xcode GUI, just initiate the install from Terminal like this: `xcode-select --install` ) If you get an error [try the Separate Download method explained here](http://stackoverflow.com/questions/9329243/xcode-4-4-and-later-install-command-line-tools/9329325#9329325).
 
 Get [brew](http://brew.sh) . We found brew incredibly easy to install:
 
