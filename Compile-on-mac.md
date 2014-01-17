@@ -12,7 +12,7 @@ Install the xcode command line tools. ( Much easier than searching for this opti
 
 Get [brew](http://brew.sh) . We found brew incredibly easy to install:
 
-`ruby -e "$(curl -fsSL https://raw.github.com/mxcl/homebrew/go)"`
+`ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"`
 
 ####Install Mal4s:
 
