@@ -18,7 +18,15 @@ Text config files (only the [text] section is used from this file) are matched t
 
 `key-off=false`
 
+`hover-line-1=hover-line-1 not configured`
+
 ####[gource] defaults (main section)
+`wrap-hover-lines=true` 
+
+`truncate-hover-lines=false`
+
+`wrap-max-lines=3`
+
 `path=-`
 
 `browser-command=` default empty
