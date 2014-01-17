@@ -6,6 +6,8 @@ Have your [Mac OS at Mavericks](http://www.apple.com/osx/) or beyond. (For older
 
 Be sure [xcode is installed and update it](https://developer.apple.com/xcode/).
 
+Start Xcode and agree to all the agreements.
+
 Install the xcode command line tools. ( Much easier than searching for this option in xcode GUI, just initiate the install from Terminal like this: `xcode-select --install` )
 
 Get [brew](http://brew.sh) . We found brew incredibly easy to install:
