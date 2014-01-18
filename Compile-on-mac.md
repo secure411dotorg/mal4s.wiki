@@ -42,6 +42,12 @@ Instead of the above brew install command substitute this one:
 brew install -v --fresh mal4s --HEAD
 ```
 
+####To remove and reinstall mal4s:
+
+```
+brew remove --force mal4s;brew install -v --fresh mal4s --HEAD
+```
+
 ***
 **NEXT** - [Quick Start](Quick-Start) ( [minimum configuration](Configuration-Hub), [importing data](Import-data-hub), [cheat sheet](mal4s-Cheat-Sheet) )
 ***
