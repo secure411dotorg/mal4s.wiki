@@ -14,15 +14,23 @@ Get [brew](http://brew.sh) . We found brew incredibly easy to install:
 
 `ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"`
 
-####Install Mal4s:
-
 After brew finishes installing issue `brew doctor` and `brew update`.
 
 ```
 brew update
 
 brew doctor
+```
 
+Verify that you can successfully build sdl2:
+
+`brew -v install sdl2`
+
+If successful, continue, otherwise [go here](wiki/Mac-Compile-Troubleshooting) and get sdl2 installed from a bottle first.
+
+####Install Mal4s:
+
+```
 brew install -v mal4s
 ```
 
