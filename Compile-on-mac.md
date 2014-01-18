@@ -26,7 +26,7 @@ brew doctor
 
 `brew -v install sdl2`
 
-If successful, continue, otherwise [go here](Mac-Compile-Troubleshooting) and get sdl2 installed from a bottle first.
+If successful, continue, otherwise [go here](https://github.com/secure411dotorg/mal4s/wiki/Mac-Compile-Troubleshooting#error-about-sdl2) and get sdl2 installed from a bottle first.
 
 ####Install Mal4s:
 
