@@ -3,9 +3,11 @@
 ###Wiki pages changed in the last 30 days
 ---
 
-January 17: [Which of my configuration files is Mal4s using now?](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Which-of-my-configuration-files-is-Mal4s-using-now?)
+January 18: [Mac Compile Troubleshooting](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Mac-Compile-Troubleshooting)
 
-January 17: [Compile on mac](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Compile-on-mac)
+January 18: [Compile on mac](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Compile-on-mac)
+
+January 17: [Which of my configuration files is Mal4s using now?](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Which-of-my-configuration-files-is-Mal4s-using-now?)
 
 January 14: [Quick start](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Quick-start)
 
@@ -26,8 +28,6 @@ January 6: [Configuration hub](https://github.com/secure411dotorg/OpenGL-Malicio
 January 5: [Share selected data hub](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Share-selected-data-hub)
 
 January 5: [Mac remove early beta](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Mac-remove-early-beta)
-
-January 5: [Mac Compile Troubleshooting](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Mac-Compile-Troubleshooting)
 
 January 5: [Customizing Actions](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Customizing-Actions)
 
