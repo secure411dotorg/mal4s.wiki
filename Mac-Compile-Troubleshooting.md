@@ -1,4 +1,15 @@
 ---
+####Error about SDL2
+
+Get the sdl2 "bottle" [here](http://sourceforge.net/projects/machomebrew/files/Bottles/sdl2-2.0.1.mavericks.bottle.tar.gz/download), noticing what directory you save it to. 
+
+Let's say it winds up in your Downloads directory:
+
+`brew install ~/Downloads/sdl2-2.0.1.mavericks.bottle.tar.gz`
+
+A successful brew shows a glass of beer at the end. Now you can continue with a regular build of mal4s such as `brew -v install mal4s`
+
+---
 ####Pre-Mavericks
 
 Advanced users may succeed with versions of Mac OS older than Mavericks but if you want it to be easy and definitely work, have Mavericks. We did compile on older versions in the past but haven't tried with recent versions of Mal4s due to a variety of challenges.
@@ -69,4 +80,3 @@ There are a few dependencies for mal4s that do not build well with --cc=gcc-4.8 
 `brew install --cc=gcc-4.8 mal4s`
 
 The above is not well tested because I upgraded to Mavericks after successfully compiling using gcc-4.8 on a lesser Mac OS / xcode version. I believe I also set the compiler to gcc-4.8 in the `def install` section of the brew formula the time that I successfully compiled with gcc-4.8.
-
