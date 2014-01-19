@@ -4,6 +4,8 @@ Compile on [Mac](wiki/Compile-on-Mac), [Ubuntu](wiki/Compile-on-Ubuntu), [Window
 
 [Share selected data](wiki/Share-Selected-Data-Hub) out to other programs
 
+[Drilling Down](wiki/Drilling-Down)
+
 [Cheat Sheet](wiki/mal4s-Cheat-Sheet)
 
 <a href="https://vimeo.com/84083759" target="vim84">Intro to Mal4s video</a>
