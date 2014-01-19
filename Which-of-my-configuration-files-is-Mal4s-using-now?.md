@@ -27,6 +27,8 @@ Text config files (only the [text] section is used from this file) are matched t
 
 `wrap-max-lines=3`
 
+`hover-line-length=50`
+
 `path=-`
 
 `browser-command=` default empty
