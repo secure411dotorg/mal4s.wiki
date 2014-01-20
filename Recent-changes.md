@@ -3,6 +3,8 @@
 ###Wiki pages changed in the last 30 days
 ---
 
+January 20: [Drilling down](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Drilling-down)
+
 January 19: [Which of my configuration files is Mal4s using now?](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Which-of-my-configuration-files-is-Mal4s-using-now?)
 
 January 18: [Mac Compile Troubleshooting](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Mac-Compile-Troubleshooting)
