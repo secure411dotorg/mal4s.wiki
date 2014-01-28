@@ -16,7 +16,7 @@ sudo apt-get install git
 
 mkdir /opt;cd /opt
 
-git clone git@github.com:secure411dotorg/mal4s.git
+git clone https://github.com/secure411dotorg/mal4s.git
 
 cd /opt/mal4s
 ./autogen.sh
