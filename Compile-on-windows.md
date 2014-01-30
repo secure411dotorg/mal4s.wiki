@@ -1,3 +1,7 @@
+###We now have a working Windows binary - no need to compile
+
+If you want it, open an issue or contact us by those other means you know us by - meanwhile we are working on seeing if we can put it into an installer with signing etc or at least won't link to the binary until we provide a hash for you to verify it with.
+
 ####This page needs a complete, tested walk through
 
 We may in the future also be producing a pre-compiled binary for Windows.
