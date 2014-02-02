@@ -32,7 +32,3 @@ January 5: [Share selected data hub](https://github.com/secure411dotorg/OpenGL-M
 January 5: [Mac remove early beta](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Mac-remove-early-beta)
 
 January 5: [Customizing Actions](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Customizing-Actions)
-
-January 3: [Links](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Links)
-
-January 3: [Function key setting on mac](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Function-key-setting-on-mac)
