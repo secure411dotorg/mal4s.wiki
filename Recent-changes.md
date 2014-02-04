@@ -26,9 +26,3 @@ January 6: [mal4s Cheat Sheet](https://github.com/secure411dotorg/OpenGL-Malicio
 January 6: [Key Formatting](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Key-Formatting)
 
 January 6: [Configuration hub](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Configuration-hub)
-
-January 5: [Share selected data hub](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Share-selected-data-hub)
-
-January 5: [Mac remove early beta](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Mac-remove-early-beta)
-
-January 5: [Customizing Actions](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Customizing-Actions)
