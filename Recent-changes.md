@@ -20,9 +20,3 @@ January 14: [Quick start](https://github.com/secure411dotorg/OpenGL-Malicious-Ho
 January 8: [Mal4s Configuration Files](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Mal4s-Configuration-Files)
 
 January 8: [Import data hub](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Import-data-hub)
-
-January 6: [mal4s Cheat Sheet](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/mal4s-Cheat-Sheet)
-
-January 6: [Key Formatting](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Key-Formatting)
-
-January 6: [Configuration hub](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Configuration-hub)
