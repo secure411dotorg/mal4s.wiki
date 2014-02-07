@@ -16,7 +16,3 @@ January 18: [Mac Compile Troubleshooting](https://github.com/secure411dotorg/Ope
 January 18: [Compile on mac](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Compile-on-mac)
 
 January 14: [Quick start](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Quick-start)
-
-January 8: [Mal4s Configuration Files](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Mal4s-Configuration-Files)
-
-January 8: [Import data hub](https://github.com/secure411dotorg/OpenGL-Malicious-Host-Finder/wiki/Import-data-hub)
