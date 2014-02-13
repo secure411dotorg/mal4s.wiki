@@ -203,3 +203,8 @@ caption-duration SECONDS - How long each captions appears for in seconds.
 caption-offset PIXELS - Horizontal offset of captions (0=centered).
 ```
 
+#####Gource Controls Documentation
+
+FIXME make sure we are documenting every possible option including those mentioned in the gource docs:
+
+https://code.google.com/p/gource/wiki/Controls
