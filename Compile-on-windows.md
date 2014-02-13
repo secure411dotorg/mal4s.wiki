@@ -82,7 +82,7 @@ Click browse.  Double click Local Drive (C:) and Mal4s, then select mal4s.exe an
 
 FIXME Link to file needed here.
 
-It should ask if you want to open the file or save it.  You can click open to load the file right from Firefox.
+It should ask if you want to open the file or save it.  You can check the box `Do this automatically for files like this from now on.` to make Firefox open .mal4s files when you click on their links.
 
 ![](FirefoxOpenWith.png)
 
