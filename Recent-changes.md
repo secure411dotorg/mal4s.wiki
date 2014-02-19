@@ -12,5 +12,3 @@ February 13: [Compile on windows](https://github.com/secure411dotorg/mal4s/wiki/
 January 30: [Compile on windows](https://github.com/secure411dotorg/mal4s/wiki/OpenGL-Malicious-Host-Finder)
 
 January 28: [Compile on ubuntu](https://github.com/secure411dotorg/mal4s/wiki/OpenGL-Malicious-Host-Finder)
-
-January 20: [Drilling down](https://github.com/secure411dotorg/mal4s/wiki/OpenGL-Malicious-Host-Finder)
