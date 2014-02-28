@@ -4,4 +4,4 @@
 
 ###[Verify the md5 checksum](Verify-Windows-zip-file-MD5) (optional)
 
-****Installer now handles file association.****
+****Installer now handles file association.
