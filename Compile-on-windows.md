@@ -5,9 +5,9 @@
 Instructions are written for Mozilla Firefox, other browsers will be slightly different.
 ###Download Mal4s
 
-[Mal4s Windows Installer - easier](Current-Windows-Install)
+[Mal4s Windows Installer - Automatic File Type Association](Current-Windows-Install)
 
-[Mal4s Download](https://service.dissectcyber.com/mal4s/Mal4s-1.2.1.zip)
+[Mal4s Zip Download - No installer - Follow instructions below](https://service.dissectcyber.com/mal4s/Mal4s-1.2.1.zip)
 
 Save it in Downloads.
 
