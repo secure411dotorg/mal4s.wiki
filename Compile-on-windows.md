@@ -31,15 +31,6 @@ Add the compiler and tools to the path.  This is done from the system properties
 
 ###Libraries
 
-[Boost Libraries](http://www.boost.org/users/history/version_1_55_0.html) Extract the whole archive in C:\.
-```
-cd c:\boost
-bootstrap.bat gcc
-b2 --prefix="C:\MinGW" toolset=gcc variant=debug,release link=static,shared threading=multi install
-
-#FIXME Need working instructions for installing boost libraries
-```
-
 [SDL2 - Development Library for mingw](http://www.libsdl.org/download-2.0.php) Extract the include, bin, and lib directories from i686-w62-mingw32 to `C:\MinGW\`.
 
 [SDL2_image - Development Library for mingw](https://www.libsdl.org/projects/SDL_image/)  Extract the include, bin, and lib directories from i686-w62-mingw32 to `C:\MinGW\`.
@@ -54,3 +45,13 @@ b2 --prefix="C:\MinGW" toolset=gcc variant=debug,release link=static,shared thre
 [GLM header only library](http://sourceforge.net/projects/ogl-math/files/glm-0.9.5.2/glm-0.9.5.2.zip/download) Open the archive and place the whole glm subdirectory (glm under glm) in `C:\MinGW\include` 
 
 [GLEW](http://sourceforge.net/projects/glew/files/glew/1.10.0/glew-1.10.0-win32.zip/download)  Extract the bin, include, and lib directories to `C:\MinGW\`
+
+[Boost Libraries](http://www.boost.org/users/history/version_1_55_0.html) Extract the whole archive in `C:\`.
+
+```
+cd c:\boost
+bootstrap.bat gcc
+b2 --prefix="C:\MinGW" toolset=gcc variant=debug,release link=static,shared threading=multi install
+
+#FIXME Need working instructions for installing boost libraries
+```
