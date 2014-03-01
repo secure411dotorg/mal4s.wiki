@@ -6,6 +6,8 @@
 
 Save it in Downloads.
 
+###[Verify the md5 checksum](Verify-Windows-zip-file-MD5) (optional)
+
 ###Install Mal4s from Zip file
 
 Open the start menu and click Computer.  Double click Downloads.  Double click Mal4s-1.2.1.zip.  Then Drag and drop Mal4s to `Local Drive (C:)`
