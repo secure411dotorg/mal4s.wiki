@@ -21,7 +21,7 @@ Contributions to a walk through for Windows compiling would be appreciated.
 
 [Python](http://www.python.org/downloads/) Get the latest stable version (2.7.6 Presently)
 
-[MINGW/MSYS](http://sourceforge.net/projects/mingw/files/latest/download) It allows the use of unix commands in a Windows shell.  It is not the same as a Linux environment, but takes the Windows command prompt closer to POSIX environment.
+[MINGW/MSYS](http://sourceforge.net/projects/mingw/files/latest/download) It allows the use of unix commands in a Windows shell.  It is not the same as a Linux environment, but takes the Windows command prompt closer to POSIX environment.  From the basic setup, install everything.
 
 The recommended IDE can be downloaded from [Code Blocks project](http://www.codeblocks.org/downloads/26#windows).  [Version 13.12 direct](http://sourceforge.net/projects/codeblocks/files/Binaries/13.12/Windows/codeblocks-13.12-setup.exe/download)  Do not get the version with MinGW bundled.
 
