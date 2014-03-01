@@ -60,7 +60,7 @@ Contributions to a walk through for Windows compiling would be appreciated.
 
 ###Libraries
 
-[Boost Libraries](http://www.boost.org/users/history/version_1_55_0.html)
+[Boost Libraries](http://www.boost.org/users/history/version_1_55_0.html)  Place a copy of the boost directory in C:\Libraries\include and extract the whole archive into C:\Boost
 
 [SDL2 - Development Library for mingw](http://www.libsdl.org/download-2.0.php) Extract the include, bin, and lib directories from i686-w62-mingw32 to C:\Library.
 
