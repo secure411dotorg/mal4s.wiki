@@ -17,13 +17,16 @@ Contributions to a walk through for Windows compiling would be appreciated.
 
 [Winzip](http://www.winzip.com/win/en/index.htm)
 
-##Compilers:
+##Compilers and tools:
 
 [Python](http://www.python.org/downloads/) Get the latest stable version (2.7.6 Presently)
 
-The recommended IDE can be downloaded from [Code Blocks project](http://www.codeblocks.org/downloads/26#windows).  Optionally you can install the IDE with mingw32 or you can get mingw32 here FIXME
+[MINGW/MSYS](http://sourceforge.net/projects/mingw/files/latest/download) It allows the use of unix commands in a Windows shell.  It is not the same as a Linux environment, but takes the Windows command prompt closer to POSIX environment.
+
+The recommended IDE can be downloaded from [Code Blocks project](http://www.codeblocks.org/downloads/26#windows).  [Version 13.12 direct](http://sourceforge.net/projects/codeblocks/files/Binaries/13.12/Windows/codeblocks-13.12-setup.exe/download)  Do not get the version with MinGW bundled.
 
 Add the compiler tools to the path.  This is done from the system properties->Advanced system settings->Environment Variables in the system variables section.  If you downloaded Code::Blocks with MinGW then the path is likely: `C:\Program Files (x86)\CodeBlocks\MinGW\bin` if not, it is more likely `C:\MinGW\bin`.
+
 
 
 ###Libraries
