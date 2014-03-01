@@ -33,6 +33,8 @@ Add the compiler tools to the path.  This is done from the system properties->Ad
 cd c:\boost
 bootstrap.bat gcc
 b2 --prefix="C:\Program Files (x86)\CodeBlocks\MinGW" toolset=gcc variant=debug,release link=static,shared threading=multi install
+
+#FIXME Need working instructions for installing boost libraries
 ```
 
 [SDL2 - Development Library for mingw](http://www.libsdl.org/download-2.0.php) Extract the include, bin, and lib directories from i686-w62-mingw32 to `C:\Program Files (x86)\CodeBlocks\MinGW\`.
