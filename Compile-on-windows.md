@@ -31,6 +31,8 @@ Add the compiler and tools to the path.  This is done from the system properties
 
 ###Libraries
 
+[zlib](http://zlib.net/zlib128-dll.zip) Extract the include and lib directories into `C:\MinGW`
+
 [SDL2 - Development Library for mingw](http://www.libsdl.org/download-2.0.php), [SDL2_image - Development Library for mingw](https://www.libsdl.org/projects/SDL_image/), [SDL2_mixer - Development Library for mingw](https://www.libsdl.org/projects/SDL_mixer/)  Extract the include, and lib directories and the contents of bin from i686-w64-mingw32 to `C:\MinGW\`.
 
 
@@ -42,12 +44,12 @@ Add the compiler and tools to the path.  This is done from the system properties
 
 [GLEW](http://sourceforge.net/projects/glew/files/glew/1.10.0/glew-1.10.0-win32.zip/download)  Extract the include, and lib directories to `C:\MinGW\` and place glew32.dll from bin\Release\Win32 in `C:\MinGW\`
 
-[Boost Libraries](http://www.boost.org/users/history/version_1_55_0.html) Extract the whole archive in `C:\`.
+[Boost Libraries](http://www.boost.org/users/history/version_1_55_0.html) Extract the whole archive in `C:\`.  Open a Windows command prompt
 
 ```
-cd c:\boost
+cd C:\boost_1_55_0
 bootstrap.bat gcc
-b2 --prefix="C:\MinGW" toolset=gcc variant=debug,release link=static,shared threading=multi install
-
-#FIXME Need working instructions for installing boost libraries
+b2 toolset=gcc variant=debug,release link=static,shared threading=multi --with-filesystem # Note "install" is supposed to be the target, but for some reason it will not build that way
 ```
+
+The filesystem lib required to build mal4s must be moved from C:\boost_1_55_0\bin.v2\libs\filesystem\build\gcc-mingw-4.8.1\release\link-static\threading-multi\ to C:\MinGW\lib and C:\boost_1_55_0\boost must be moved into C:\MinGW\include.  NOTE: If you try to follow the intructions from the boost web site, many of the steps fail.  Do this minimal build to save yourself the frustration.
