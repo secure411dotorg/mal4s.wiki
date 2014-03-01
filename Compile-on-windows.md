@@ -57,7 +57,7 @@ git submodule update
 
 Copy/move all the dll files in `C:\MinGW` to `C:\mal4s`.
 
-###Configure the IDE
+###Configure the Code::Blocks IDE
 
 From the Settings->Compiler... Under Global compiler settings, select the Search directories tab, the compiler search directories should be:
 ```
@@ -67,4 +67,7 @@ C:\MinGW\include\freetype2
 ```
 The linker search directory should be `c:\MinGW\lib`
 
+###Compile
+
+Open the mal4s Code::Blocks project file included in the repository and click build.  If you used a different version of one of the libraries, there may be additional modifications needed to the project, such as a different version of boost.  To edit the linked libraries: Project->Build options, make sure the Mal4s is selected and not default, then select the Linker settings tab, that is where the libraries are.  The name of the library files for boost will change depending on the build of MinGW and boost version.
 
