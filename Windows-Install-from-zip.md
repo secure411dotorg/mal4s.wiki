@@ -1,5 +1,7 @@
 ---
 
+A more convenient Windows installer is now available here: [Current Windows Install](Current-windows-install)
+
 ###Download Mal4s
 
 [Mal4s Zip Download - No installer - Follow instructions below](https://service.dissectcyber.com/mal4s/Mal4s-1.2.1.zip)
