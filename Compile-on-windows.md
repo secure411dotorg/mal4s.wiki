@@ -23,9 +23,9 @@ Contributions to a walk through for Windows compiling would be appreciated.
 
 [MINGW/MSYS](http://sourceforge.net/projects/mingw/files/latest/download) It allows the use of unix commands in a Windows shell.  It is not the same as a Linux environment, but takes the Windows command prompt closer to POSIX environment.  From the basic setup, install everything.
 
-The recommended IDE can be downloaded from [Code Blocks project](http://www.codeblocks.org/downloads/26#windows).  [Version 13.12 direct](http://sourceforge.net/projects/codeblocks/files/Binaries/13.12/Windows/codeblocks-13.12-setup.exe/download)  Do not get the version with MinGW bundled.
+The recommended IDE can be downloaded from [Code Blocks project](http://www.codeblocks.org/downloads/26#windows).  [Version 13.12 direct](http://sourceforge.net/projects/codeblocks/files/Binaries/13.12/Windows/codeblocks-13.12-setup.exe/download)  Do not get the version with MinGW bundled.  The IDE only version will be able to search for MinGW after installation.
 
-Add the compiler tools to the path.  This is done from the system properties->Advanced system settings->Environment Variables in the system variables section.  If you downloaded Code::Blocks with MinGW then the path is likely: `C:\Program Files (x86)\CodeBlocks\MinGW\bin` if not, it is more likely `C:\MinGW\bin`.
+Add the compiler and tools to the path.  This is done from the system properties->Advanced system settings->Environment Variables in the system variables section.`C:\MinGW\bin;C:\MinGW\msys\1.0\bin`.  Adding those two paths to the end of the PATH variable should make compiling much easier.  Adding msys tools to the path is optional will allow the use of many of the unix tools from the Windows shell as well.  It is my preference to add it to the path, but it is not a must.
 
 
 
