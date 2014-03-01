@@ -31,26 +31,26 @@ Add the compiler and tools to the path.  This is done from the system properties
 
 ###Libraries
 
-[Boost Libraries](http://www.boost.org/users/history/version_1_55_0.html)  Place a copy of the boost directory in C:\Libraries\include and extract the whole archive into C:\Boost.  Build Boost Jam first, then build boost.
+[Boost Libraries](http://www.boost.org/users/history/version_1_55_0.html) Extract the whole archive in C:\.
 ```
 cd c:\boost
 bootstrap.bat gcc
-b2 --prefix="C:\Program Files (x86)\CodeBlocks\MinGW" toolset=gcc variant=debug,release link=static,shared threading=multi install
+b2 --prefix="C:\MinGW" toolset=gcc variant=debug,release link=static,shared threading=multi install
 
 #FIXME Need working instructions for installing boost libraries
 ```
 
-[SDL2 - Development Library for mingw](http://www.libsdl.org/download-2.0.php) Extract the include, bin, and lib directories from i686-w62-mingw32 to `C:\Program Files (x86)\CodeBlocks\MinGW\`.
+[SDL2 - Development Library for mingw](http://www.libsdl.org/download-2.0.php) Extract the include, bin, and lib directories from i686-w62-mingw32 to `C:\MinGW\`.
 
-[SDL2_image - Development Library for mingw](https://www.libsdl.org/projects/SDL_image/)  Extract the include, bin, and lib directories from i686-w62-mingw32 to `C:\Program Files (x86)\CodeBlocks\MinGW\`.
+[SDL2_image - Development Library for mingw](https://www.libsdl.org/projects/SDL_image/)  Extract the include, bin, and lib directories from i686-w62-mingw32 to `C:\MinGW\`.
 
-[SDL2_mixer - Development Library for mingw](https://www.libsdl.org/projects/SDL_mixer/)  Extract the include, bin, and lib directories from i686-w62-mingw32 to `C:\Program Files (x86)\CodeBlocks\MinGW\`.
+[SDL2_mixer - Development Library for mingw](https://www.libsdl.org/projects/SDL_mixer/)  Extract the include, bin, and lib directories from i686-w62-mingw32 to `C:\MinGW\`.
 
 
-[PCRE - Developer Files and Binary](http://gnuwin32.sourceforge.net/packages/pcre.htm)  From the developer files archive, extract lib and include directories into `C:\Program Files (x86)\CodeBlocks\MinGW\`.  Only the dll files will be needed from the binary archive, place them in `C:\Program Files (x86)\CodeBlocks\MinGW\bin`.
+[PCRE - Developer Files and Binary](http://gnuwin32.sourceforge.net/packages/pcre.htm)  From the developer files archive, extract lib and include directories into `C:\MinGW\`.  Only the dll files will be needed from the binary archive, place them in `C:\MinGW\bin`.
 
-[Freetype2 Binary](http://sourceforge.net/projects/gnuwin32/files/freetype/2.3.5-1/freetype-2.3.5-1-bin.zip/download)  Place the dll from bin in C:\Libraries\bin, and extract lib and include to `C:\Program Files (x86)\CodeBlocks\MinGW\`.
+[Freetype2 Binary](http://sourceforge.net/projects/gnuwin32/files/freetype/2.3.5-1/freetype-2.3.5-1-bin.zip/download)  Place the dll from bin in C:\Libraries\bin, and extract lib and include to `C:\MinGW\`.
 
-[GLM header only library](http://sourceforge.net/projects/ogl-math/files/glm-0.9.5.2/glm-0.9.5.2.zip/download) Open the archive and place the whole glm subdirectory (glm under glm) in `C:\Program Files (x86)\CodeBlocks\MinGW\include` 
+[GLM header only library](http://sourceforge.net/projects/ogl-math/files/glm-0.9.5.2/glm-0.9.5.2.zip/download) Open the archive and place the whole glm subdirectory (glm under glm) in `C:\MinGW\include` 
 
-[GLEW](http://sourceforge.net/projects/glew/files/glew/1.10.0/glew-1.10.0-win32.zip/download)  Extract the bin, include, and lib directories to `C:\Program Files (x86)\CodeBlocks\MinGW\`
+[GLEW](http://sourceforge.net/projects/glew/files/glew/1.10.0/glew-1.10.0-win32.zip/download)  Extract the bin, include, and lib directories to `C:\MinGW\`
