@@ -31,8 +31,6 @@ Add the compiler and tools to the path.  This is done from the system properties
 
 ###Libraries
 
-[zlib](http://zlib.net/zlib128-dll.zip) Extract the include and lib directories into `C:\MinGW`
-
 [SDL2 - Development Library for mingw](http://www.libsdl.org/download-2.0.php), [SDL2_image - Development Library for mingw](https://www.libsdl.org/projects/SDL_image/), [SDL2_mixer - Development Library for mingw](https://www.libsdl.org/projects/SDL_mixer/)  Extract the include, and lib directories and the contents of bin from i686-w64-mingw32 to `C:\MinGW\`.
 
 
@@ -42,14 +40,38 @@ Add the compiler and tools to the path.  This is done from the system properties
 
 [GLM header only library](http://sourceforge.net/projects/ogl-math/files/glm-0.9.5.2/glm-0.9.5.2.zip/download) Open the archive and place the whole glm subdirectory (glm under glm) in `C:\MinGW\include` 
 
-[GLEW](http://sourceforge.net/projects/glew/files/glew/1.10.0/glew-1.10.0-win32.zip/download)  Extract the include, and lib directories to `C:\MinGW\` and place glew32.dll from bin\Release\Win32 in `C:\MinGW\`
+[GLEW](http://sourceforge.net/projects/glew/files/glew/1.10.0/glew-1.10.0-win32.zip/download)  Extract the include directory to `C:\MinGW\`, put the files from lib\Release\Win32 in `C:\MinGW\lib`, and place glew32.dll from bin\Release\Win32 in `C:\MinGW\`
 
 [Boost Libraries](http://www.boost.org/users/history/version_1_55_0.html) Extract the whole archive in `C:\`.  Open a Windows command prompt
 
 ```
 cd C:\boost_1_55_0
 bootstrap.bat gcc
-b2 toolset=gcc variant=debug,release link=static,shared threading=multi --with-filesystem # Note "install" is supposed to be the target, but for some reason it will not build that way
+b2 toolset=gcc variant=debug,release link=static,shared threading=multi --with-filesystem --with-system # Note "install" is supposed to be the target, but for some reason it will not build that way
 ```
 
-The filesystem lib required to build mal4s must be moved from C:\boost_1_55_0\bin.v2\libs\filesystem\build\gcc-mingw-4.8.1\release\link-static\threading-multi\ to C:\MinGW\lib and C:\boost_1_55_0\boost must be moved into C:\MinGW\include.  NOTE: If you try to follow the intructions from the boost web site, many of the steps fail.  Do this minimal build to save yourself the frustration.
+The filesystem lib and system lib are required to build mal4s must be moved from C:\boost_1_55_0\bin.v2\libs\filesystem\build\gcc-mingw-4.8.1\release\link-static\threading-multi\ C:\boost_1_55_0\bin.v2\libs\system\build\gcc-mingw-4.8.1\release\link-static\threading-multi\ to C:\MinGW\lib and C:\boost_1_55_0\boost must be moved into C:\MinGW\include.  NOTE: If you try to follow the intructions from the boost web site, many of the steps fail.  Do this minimal build to save yourself the frustration.
+
+###Clone the mal4s repository
+
+Open a git bash prompt in `C:\`, then 
+```
+git clone https://github.com/secure411dotorg/mal4s.git
+cd mal4s
+git submodule init
+git submodule update
+```
+
+Copy/move all the dll files in `C:\MinGW` to `C:\mal4s`.
+
+###Configure the IDE
+
+From the Settings->Compiler... Under Global compiler settings, select the Search directories tab, the compiler search directories should be:
+```
+C:\MinGW\include
+C:\MinGW\include\SDL2
+C:\MinGW\include\freetype2
+```
+The linker search directory should be `c:\MinGW\lib`
+
+
