@@ -1,23 +1,16 @@
 ***
 ===
+###Mal4s is now available as a Windows binary
 
 [Mal4s Windows Installer - Automatic File Type Association](Current-Windows-Install)
 
 ***
 
-####This page needs a complete, tested walk through
-
-FIXME document how we compiled on Windows
-
-If you have the required libraries and compiler and know how to do it on Windows, clone our repo for the additional features.
-
-Contributions to a walk through for Windows compiling would be appreciated.
+##Compilers and tools:
 
 [Git for Windows](http://git-scm.com/download/win)
 
 [Winzip](http://www.winzip.com/win/en/index.htm)
-
-##Compilers and tools:
 
 [Python](http://www.python.org/downloads/) Get the latest stable version (2.7.6 Presently)
 
