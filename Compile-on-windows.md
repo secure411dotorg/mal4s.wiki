@@ -58,6 +58,8 @@ Contributions to a walk through for Windows compiling would be appreciated.
 
 [Winzip](http://www.winzip.com/win/en/index.htm)
 
+###Libraries
+
 [Boost Libraries](http://www.boost.org/users/history/version_1_55_0.html)
 
 [SDL2 - Development Library for mingw](http://www.libsdl.org/download-2.0.php)
@@ -65,8 +67,17 @@ Contributions to a walk through for Windows compiling would be appreciated.
 [SDL2_image - Development Library for mingw](https://www.libsdl.org/projects/SDL_image/)
 
 [SDL2_mixer - Development Library for mingw](https://www.libsdl.org/projects/SDL_mixer/)
+
+[zlib - compiled dll](http://www.zlib.net/) Also contains headers.
+
+[PCRE - Developer Files and Binary](http://gnuwin32.sourceforge.net/packages/pcre.htm)
+
+[Freetype2 Binary](http://sourceforge.net/projects/gnuwin32/files/freetype/2.3.5-1/freetype-2.3.5-1-bin.zip/download)
+
+[GLM header only library](http://sourceforge.net/projects/ogl-math/files/glm-0.9.5.2/glm-0.9.5.2.zip/download)
+
+
+
 ##Windows C++ compiler
 
 The recommended IDE can be downloaded from [Code Blocks project](http://www.codeblocks.org/downloads/26#windows).
-
-[SDL 2.0 Library](http://www.libsdl.org/download-2.0.php)
