@@ -54,8 +54,19 @@ If you have the required libraries and compiler and know how to do it on Windows
 
 Contributions to a walk through for Windows compiling would be appreciated.
 
+[Git for Windows](http://git-scm.com/download/win)
+
+[Winzip](http://www.winzip.com/win/en/index.htm)
+
+[Boost Libraries](http://www.boost.org/users/history/version_1_55_0.html)
+
+[SDL2 - Development Library for mingw](http://www.libsdl.org/download-2.0.php)
+
+[SDL2_image - Development Library for mingw](https://www.libsdl.org/projects/SDL_image/)
+
+[SDL2_mixer - Development Library for mingw](https://www.libsdl.org/projects/SDL_mixer/)
 ##Windows C++ compiler
 
-The recommended compiler can be downloaded from the [Code Blocks project](http://www.codeblocks.org/downloads/26).
+The recommended IDE can be downloaded from [Code Blocks project](http://www.codeblocks.org/downloads/26#windows).
 
 [SDL 2.0 Library](http://www.libsdl.org/download-2.0.php)
