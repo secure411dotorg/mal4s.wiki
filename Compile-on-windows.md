@@ -38,13 +38,13 @@ Add the compiler and tools to the path.  This is done from the system properties
 [SDL2_mixer - Development Library for mingw](https://www.libsdl.org/projects/SDL_mixer/)  Extract the include, bin, and lib directories from i686-w62-mingw32 to `C:\MinGW\`.
 
 
-[PCRE - Developer Files and Binary](http://gnuwin32.sourceforge.net/packages/pcre.htm)  From the developer files archive, extract lib and include directories into `C:\MinGW\`.  Only the dll files will be needed from the binary archive, place them in `C:\MinGW\bin`.
+[PCRE - Developer Files and Binary](http://gnuwin32.sourceforge.net/packages/pcre.htm)  From the developer files archive, extract lib and include directories into `C:\MinGW\`.  Only the pcre3.dll and pcreposix3.dll files will be needed from the binary archive, place them in `C:\MinGW\`.
 
-[Freetype2 Binary](http://sourceforge.net/projects/gnuwin32/files/freetype/2.3.5-1/freetype-2.3.5-1-bin.zip/download)  Place the dll from bin in C:\Libraries\bin, and extract lib and include to `C:\MinGW\`.
+[Freetype2 Binary](http://sourceforge.net/projects/gnuwin32/files/freetype/2.3.5-1/freetype-2.3.5-1-bin.zip/download)  Place the freetype6.dll from bin in `C:\MinGW\`, and extract lib and include to `C:\MinGW\`.
 
 [GLM header only library](http://sourceforge.net/projects/ogl-math/files/glm-0.9.5.2/glm-0.9.5.2.zip/download) Open the archive and place the whole glm subdirectory (glm under glm) in `C:\MinGW\include` 
 
-[GLEW](http://sourceforge.net/projects/glew/files/glew/1.10.0/glew-1.10.0-win32.zip/download)  Extract the bin, include, and lib directories to `C:\MinGW\`
+[GLEW](http://sourceforge.net/projects/glew/files/glew/1.10.0/glew-1.10.0-win32.zip/download)  Extract the include, and lib directories to `C:\MinGW\` and place glew32.dll from bin\Release\Win32 in `C:\MinGW\`
 
 [Boost Libraries](http://www.boost.org/users/history/version_1_55_0.html) Extract the whole archive in `C:\`.
 
