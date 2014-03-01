@@ -17,7 +17,9 @@ Contributions to a walk through for Windows compiling would be appreciated.
 
 [Winzip](http://www.winzip.com/win/en/index.htm)
 
-##Windows C++ compiler
+##Compilers:
+
+[Python](http://www.python.org/downloads/) Get the latest stable version (2.7.6 Presently)
 
 The recommended IDE can be downloaded from [Code Blocks project](http://www.codeblocks.org/downloads/26#windows).  Optionally you can install the IDE with mingw32 or you can get mingw32 here FIXME
 
