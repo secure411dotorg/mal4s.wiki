@@ -31,11 +31,7 @@ Add the compiler and tools to the path.  This is done from the system properties
 
 ###Libraries
 
-[SDL2 - Development Library for mingw](http://www.libsdl.org/download-2.0.php) Extract the include, bin, and lib directories from i686-w62-mingw32 to `C:\MinGW\`.
-
-[SDL2_image - Development Library for mingw](https://www.libsdl.org/projects/SDL_image/)  Extract the include, bin, and lib directories from i686-w62-mingw32 to `C:\MinGW\`.
-
-[SDL2_mixer - Development Library for mingw](https://www.libsdl.org/projects/SDL_mixer/)  Extract the include, bin, and lib directories from i686-w62-mingw32 to `C:\MinGW\`.
+[SDL2 - Development Library for mingw](http://www.libsdl.org/download-2.0.php), [SDL2_image - Development Library for mingw](https://www.libsdl.org/projects/SDL_image/), [SDL2_mixer - Development Library for mingw](https://www.libsdl.org/projects/SDL_mixer/)  Extract the include, and lib directories and the contents of bin from i686-w64-mingw32 to `C:\MinGW\`.
 
 
 [PCRE - Developer Files and Binary](http://gnuwin32.sourceforge.net/packages/pcre.htm)  From the developer files archive, extract lib and include directories into `C:\MinGW\`.  Only the pcre3.dll and pcreposix3.dll files will be needed from the binary archive, place them in `C:\MinGW\`.
