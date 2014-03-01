@@ -62,19 +62,19 @@ Contributions to a walk through for Windows compiling would be appreciated.
 
 [Boost Libraries](http://www.boost.org/users/history/version_1_55_0.html)
 
-[SDL2 - Development Library for mingw](http://www.libsdl.org/download-2.0.php)
+[SDL2 - Development Library for mingw](http://www.libsdl.org/download-2.0.php) Extract the include, bin, and lib directories from i686-w62-mingw32 to C:\Library.
 
-[SDL2_image - Development Library for mingw](https://www.libsdl.org/projects/SDL_image/)
+[SDL2_image - Development Library for mingw](https://www.libsdl.org/projects/SDL_image/)  Extract the include, bin, and lib directories from i686-w62-mingw32 to C:\Library.
 
 [SDL2_mixer - Development Library for mingw](https://www.libsdl.org/projects/SDL_mixer/)
 
-[zlib - compiled dll](http://www.zlib.net/) Also contains headers.
+[PCRE - Developer Files and Binary](http://gnuwin32.sourceforge.net/packages/pcre.htm)  From the developer files archive, extract lib and include directories into C:\Libraries\.  Only the dll files will be needed from the binary archive, place them in C:\Libraries\bin.
 
-[PCRE - Developer Files and Binary](http://gnuwin32.sourceforge.net/packages/pcre.htm)
+[Freetype2 Binary](http://sourceforge.net/projects/gnuwin32/files/freetype/2.3.5-1/freetype-2.3.5-1-bin.zip/download)  Place the dll from bin in C:\Libraries\bin, and extract lib and include to C:\Libraries.
 
-[Freetype2 Binary](http://sourceforge.net/projects/gnuwin32/files/freetype/2.3.5-1/freetype-2.3.5-1-bin.zip/download)
+[GLM header only library](http://sourceforge.net/projects/ogl-math/files/glm-0.9.5.2/glm-0.9.5.2.zip/download) Open the archive and place the whole glm subdirectory (glm under glm) in C:\Libraries\include 
 
-[GLM header only library](http://sourceforge.net/projects/ogl-math/files/glm-0.9.5.2/glm-0.9.5.2.zip/download)
+[GLEW](http://sourceforge.net/projects/glew/files/glew/1.10.0/glew-1.10.0-win32.zip/download)  Extract the bin, include, and lib directories to C:\Libraries\
 
 
 
