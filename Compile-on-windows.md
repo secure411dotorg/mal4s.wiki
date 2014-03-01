@@ -28,8 +28,6 @@ Add the compiler tools to the path.  This is done from the system properties->Ad
 
 ###Libraries
 
-[Boost Jam](http://sourceforge.net/projects/boost/files/boost-jam/3.1.18/boost-jam-3.1.18.zip/download)  This is required to build boost.  Open a command prompt in the directory you extract it to, and type `build.bat gcc`  Note that the compiler must be in the path.  It will create an executable in bin.ntx86.  Move it to the MinGW\bin directory or use the full path when executing bjam.exe.
-
 [Boost Libraries](http://www.boost.org/users/history/version_1_55_0.html)  Place a copy of the boost directory in C:\Libraries\include and extract the whole archive into C:\Boost.  Build Boost Jam first, then build boost.
 ```
 cd c:\boost
