@@ -1,7 +1,9 @@
 Compile on [Mac](wiki/Compile-on-Mac), [Ubuntu](wiki/Compile-on-Ubuntu), [Windows](wiki/Compile-on-Windows)
 
 [Import data](wiki/Import-Data-Hub)
+
 [Share selected data](wiki/Share-Selected-Data-Hub) out to other programs
+
 [Drilling Down](wiki/Drilling-Down)
 
 [Cheat Sheet](wiki/mal4s-Cheat-Sheet)
