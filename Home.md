@@ -6,6 +6,8 @@ Compile on [Mac](wiki/Compile-on-Mac), [Ubuntu](wiki/Compile-on-Ubuntu), [Window
 
 [Drilling Down](wiki/Drilling-Down)
 
+[Configuration Hub](wiki/Configuration-Hub)
+
 [Cheat Sheet](wiki/mal4s-Cheat-Sheet)
 
 <a href="https://vimeo.com/84083759" target="vim84">Intro to Mal4s video</a>
