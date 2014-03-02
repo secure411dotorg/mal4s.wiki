@@ -3,6 +3,10 @@
 ###Wiki pages changed in the last 30 days
 ---
 
+March 2: [Mac recommended directory structure](https://github.com/secure411dotorg/mal4s/wiki/Mac---recommended-directory-structure)
+
+March 2: [Mac allow unidentified developer](https://github.com/secure411dotorg/mal4s/wiki/Mac---allow-unidentified-developer)
+
 March 1: [Windows Install from zip](https://github.com/secure411dotorg/mal4s/wiki/Windows-Install-from-zip)
 
 March 1: [Current Windows Install](https://github.com/secure411dotorg/mal4s/wiki/Current-Windows-Install)
