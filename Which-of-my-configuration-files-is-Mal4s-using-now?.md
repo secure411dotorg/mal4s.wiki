@@ -37,9 +37,13 @@ Text config files (only the [text] section is used from this file) are matched t
 
 `hide=hosts,branchnames,progress`
 
-`disable-exec=false`
+`enable-exec=false` Version 1.2.2+
 
-`disable-browser=false`
+`enable-browser=false` Version 1.2.2+
+
+`disable-exec=true` Version 1.2.2+
+
+`disable-browser=true` Version 1.2.2+
 
 `stop-on-idle=false`
 
