@@ -2,9 +2,9 @@
 
 ###Automatic selection of configuration files
 
-`dissect.conf` is automatically read from the current working directory unless `--load-config PATH2CONFIG` is specified at the command line.  The [text] section of this file is used only when no text config is loaded.
+`mal4s.conf` is automatically read from `/usr/local/share/mal4s/` (Linux/Mac) or the under the `INSTALLDIR\data\` directory (Windows) directory unless `--load-config PATH2CONFIG` is specified at the command line.  The [text] section of this file is used only when no text config is loaded.
 
-Text config files (only the [text] section is used from this file) are matched to the file name by default.  For example, `mal4s --text-config-dir /opt/mal4s/data/ /opt/mal4s/data/sample--newns.mal4s` will search for `newns.conf` in three directories in this order: working directory, text-config-dir (/opt/mal4s/data/ in this example), and the share directory.  The share directory is defined internally at compile time, and may be different depending on installation.  On Mac using homebrew, this location is `/usr/local/Cellar/mal4s/version/share/mal4s/` and on Ubuntu it is `/usr/local/share/mal4s/`.
+Text config files (only the [text] section is used from this file) are matched to the file name by default.  For example, `mal4s --text-config-dir /opt/mal4s/data/ /opt/mal4s/data/sample--newns.mal4s` will search for `newns.conf` in three directories in this order: working directory, text-config-dir (/opt/mal4s/data/ in this example), and the share directory (data dir in Windows).  The share directory is defined internally at compile time, and may be different depending on installation.  On Mac using homebrew, this location is `/usr/local/Cellar/mal4s/version/share/mal4s/` (symlinked to match Ubuntu) and on Ubuntu it is `/usr/local/share/mal4s/`.
 
 `--load-text-config PATH2CONFIG` bypasses the search paths and attempts to load the configuration only from the path specified.  This is required when using STDIN for the input data as the file name can not read from STDIN.
 
