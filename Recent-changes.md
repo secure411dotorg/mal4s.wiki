@@ -16,5 +16,3 @@ March 1: [Windows Install from zip](https://github.com/secure411dotorg/mal4s/wik
 March 1: [Current Windows Install](https://github.com/secure411dotorg/mal4s/wiki/Current-Windows-Install)
 
 March 1: [Compile on windows](https://github.com/secure411dotorg/mal4s/wiki/Compile-on-windows)
-
-February 13: [Verify Windows zip file MD5](https://github.com/secure411dotorg/mal4s/wiki/Verify-Windows-zip-file-MD5)
