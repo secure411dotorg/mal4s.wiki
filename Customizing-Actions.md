@@ -30,7 +30,7 @@ f5-action=#>mal4s-out.html <a href="example.com/?d=${host}">${plotter}</a>
 f7-action=#>/home/ubuntu/hostlist.txt ${host}
 f9-action=#!echo 'The possibilities are endless!'
 ```
-NOTE: The command in f9-action, "echo" will be executed, but not display the output "The possibilities are endless!" to the screen as it logically should.  The output is displayed in a subshell that is not attached to your terminal.  This can be fixed by redirecting the output to file or another program.  If you are using MacOSX, try `#!echo 'The possibilities are endless!' | open -fFn`  The standard output of any command must be redirected to see it.
+NOTE: The command in f9-action, "echo", will be executed, but not display the output, "The possibilities are endless!", to the screen as it logically should.  The output is displayed in a subshell that is not attached to your terminal.  This can be fixed by redirecting the output to file or another program.  If you are using MacOSX, try `#!echo 'The possibilities are endless!' | open -fFn`  The standard output of any command must be redirected to see it.
 
 `[gource]` section settings are expected to be found in the main config file such as mal4s.conf, normally referenced on the command line like `--load-config mal4s.conf`. `[gource]` section settings will be ignored if they are placed in the text config file which is normally referenced on the command line like `--load-text-config newns.conf`
  
