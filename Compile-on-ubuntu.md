@@ -8,8 +8,9 @@ Tested with Ubuntu 12.04 and 14.04 LTS
 ```
 sudo apt-get update # Update package lists
 
-sudo apt-get install git build-essential autoconf libtool libsdl1.2-dev libsdl-image1.2-dev libpcre3-dev \
-libfreetype6-dev libglew-dev libglm-dev libboost-filesystem-dev libtinyxml-dev libsdl-mixer1.2-dev
+sudo apt-get install git build-essential autoconf libtool libsdl1.2-dev \
+libsdl-image1.2-dev libpcre3-dev libfreetype6-dev libglew-dev libglm-dev \
+libboost-filesystem-dev libtinyxml-dev libsdl-mixer1.2-dev
 
 sudo mkdir -p /opt/mal4s; sudo chown `whoami` /opt/mal4s
 
