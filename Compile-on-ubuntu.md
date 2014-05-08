@@ -5,12 +5,10 @@ UPDATE: SDL2 bug in Ubuntu 14.04 LTS causes build failure.  Use SDL1.2 while the
 Tested with Ubuntu 12.04
 ***
 
-sudo may be required for the `sudo make install` step
-
 ```
 sudo apt-get update # Update package lists
 
-sudo apt-get install git build-essential libtool libsdl1.2-dev libsdl-image1.2-dev libpcre3-dev \
+sudo apt-get install git build-essential autoconf libtool libsdl1.2-dev libsdl-image1.2-dev libpcre3-dev \
 libfreetype6-dev libglew-dev libglm-dev libboost-filesystem-dev libtinyxml-dev libsdl-mixer1.2-dev
 
 sudo mkdir -p /opt/mal4s; sudo chown `whoami` /opt/mal4s
@@ -23,7 +21,7 @@ cd /opt/mal4s
 ./autogen.sh
 ./configure
 make
-make install
+sudo make install
 ```
 
 ####Test that it works:
