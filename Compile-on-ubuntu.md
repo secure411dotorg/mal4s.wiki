@@ -13,7 +13,9 @@ sudo apt-get update # Update package lists
 sudo apt-get install git build-essential libtool libsdl1.2-dev libsdl-image1.2-dev libpcre3-dev \
 libfreetype6-dev libglew-dev libglm-dev libboost-filesystem-dev libtinyxml-dev libsdl-mixer1.2-dev
 
-mkdir /opt;cd /opt
+sudo mkdir -p /opt/mal4s; sudo chown `whoami` /opt/mal4s
+
+cd /opt
 
 git clone https://github.com/secure411dotorg/mal4s.git
 
