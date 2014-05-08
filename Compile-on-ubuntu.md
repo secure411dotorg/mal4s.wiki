@@ -1,5 +1,5 @@
 ***
-UPDATE: SDL2 bug in Ubuntu 14.04 LTS causes build failure.
+UPDATE: SDL2 bug in Ubuntu 14.04 LTS causes build failure.  Use SDL1.2 while the bug is being fixed.
 
 ***
 Tested with Ubuntu 12.04
