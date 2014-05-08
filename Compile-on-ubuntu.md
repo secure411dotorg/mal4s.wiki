@@ -1,4 +1,7 @@
 ***
+UPDATE: SDL2 bug in Ubuntu 14.04 LTS causes build failure.
+
+***
 Tested with Ubuntu 12.04
 ***
 
@@ -7,12 +10,8 @@ sudo may be required for the `sudo make install` step
 ```
 sudo apt-get update # Update package lists
 
-sudo apt-get install g++ g++-multilib  autoconf libtool
-
-sudo apt-get install libsdl1.2-dev libsdl-image1.2-dev libpcre3-dev libfreetype6-dev \
-libglew-dev libglm-dev libboost-filesystem-dev libtinyxml-dev libsdl-mixer1.2-dev
-
-sudo apt-get install git
+sudo apt-get install git build-essential libtool libsdl1.2-dev libsdl-image1.2-dev libpcre3-dev \
+libfreetype6-dev libglew-dev libglm-dev libboost-filesystem-dev libtinyxml-dev libsdl-mixer1.2-dev
 
 mkdir /opt;cd /opt
 
