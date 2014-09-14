@@ -1,3 +1,5 @@
+***New beta features*** -- [image on hover](wiki/Image-on-hover)
+
 Compile on [Mac](wiki/Compile-on-Mac), [Ubuntu](wiki/Compile-on-Ubuntu), [Windows](wiki/Compile-on-Windows)
 
 [Import data](wiki/Import-Data-Hub)
