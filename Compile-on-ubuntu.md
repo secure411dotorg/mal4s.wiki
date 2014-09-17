@@ -5,7 +5,7 @@ UPDATE: Mal4s now successfully compiles on with SDL2 on 14.04
 Tested with Ubuntu 12.04 and 14.04 LTS
 ***
 
-```
+```bash
 sudo apt-get update # Update package lists
 # Ubuntu 12.04
 sudo apt-get install git build-essential autoconf libtool libsdl1.2-dev \
@@ -33,9 +33,9 @@ sudo make install
 ####Test that it works:
 
 To check that the program is installed, type in your terminal window:
-
-`mal4s`
-
+```bash
+mal4s
+```
 and press the enter key. You should see a black window with colored moving objects. 
 
 
@@ -46,7 +46,7 @@ and press the enter key. You should see a black window with colored moving objec
 
 ####How to Update
 
-```
+```bash
 git pull
 make && sudo make install
 ```
