@@ -48,10 +48,8 @@ and press the enter key. You should see a black window with colored moving objec
 
 ```
 git pull
-make&&make install
+make && sudo make install
 ```
-
-sudo may be required for the `sudo make install` step
 
 ***
 
