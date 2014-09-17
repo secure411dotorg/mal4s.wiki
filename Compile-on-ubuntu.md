@@ -1,5 +1,5 @@
 ***
-UPDATE: Mal4s now successfully compiles on with SDL2 on 14.04
+UPDATE: Mal4s now successfully compiles with SDL2 on 14.04
 
 ***
 Tested with Ubuntu 12.04 and 14.04 LTS
