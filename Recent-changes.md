@@ -3,4 +3,4 @@
 ###Wiki pages changed in the last 30 days
 ---
 
-No recent changes.
+November 3: [Configuration hub](https://github.com/secure411dotorg/mal4s/wiki/Configuration-hub)
