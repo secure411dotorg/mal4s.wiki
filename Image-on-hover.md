@@ -27,7 +27,7 @@ Where b8 is the field could be n3 or any other field name for which a matching i
 
 ---
 
-####Details about Image on Hover
+###Details about Image on Hover
 
 There is an experimental feature available since version 1.2.5 allowing the user to display an image in addition to the hover text when hovering over a host (the round orb or leaf if you prefer).
 
@@ -46,6 +46,7 @@ host-image-field=plotter-image
 #host-image-field=b4
 #host-image-field=tld
 ```
+####Position of image and text
 The hover-position and host-image-position are also configureable in the text section.  Specifying the option at the command line will override the text config.
 
 `hover-position` changes the default location for the host-image-position.  The default for `host-image-position` is upper-right.
@@ -71,7 +72,7 @@ host-image-position=upper-right
 #host-image-position=upper-left
 #host-image-position=lower-right
 ```
-
+####Image size
 Size may be specified in pixels or in percent of width or height (independently).  When one value is specified, the value applies to both widht and height.  x or X are used to separate width and height.  Values may be specified in the main config file or on the command line.  The percentage refers to the window size and not the original image size.
 ```
 #Percent of display width and height
