@@ -33,7 +33,9 @@ There is an experimental feature available since version 1.2.5 allowing the user
 
 To activate the feature, you need only specify `--host-image-dir DIR` on the command line or add `host-image-dir=DIR` in the main config file.
 
-The image name comes from the field specified by `host-image-field=FIELD` in the text config or may be specified at the command line with `--host-image-field FIELD`.  The command line argument will override the config file.  There is a default of plotter-image if this option is not specified.
+The image name comes from the field specified by `host-image-field=FIELD` in the text config or may be specified at the command line with `--host-image-field FIELD`.  The command line argument will override the config file.  There is a default of plotter-image if this option is not specified. Supported extensions are .png, .jpg, and .jpeg.
+
+*NOTE:* The image field must not contain the extension.  So for `example.png`, the field value would be `example`.  If the directory of images contains `example.png` and `example.jpg`, only one of the images will be used.
 
 ```
 [text]
@@ -58,7 +60,6 @@ The hover-position and host-image-position are also configureable in the text se
 
 *NOTE:* If you override hover-position at the command line, the option will also set the host-image-position as shown in the table above, even when the host-image-position is set in the text config.  The host-image-positon must also be set at the command line if that is not the desired result.
 
-The image name in the mals file must be the file name without the extension.  Supported extensions are .png, .jpg, and .jpeg.
 ```
 hover-position=mouse
 #hover-position=upper-right
