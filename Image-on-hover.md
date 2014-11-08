@@ -7,7 +7,7 @@ Add to your main config file such as mal4s-local.conf:
 host-image-dir=/path2/images/
 # The max size is configurable in pixels or percentage
 # use an integer for pixels or append % for percent
-# defaults to 25%
+# defaults to 25% of the window
 #host-image-max-size=25%
 #host-image-max-size=25%x150
 #host-image-max-size=25%x15%
@@ -72,7 +72,7 @@ host-image-position=upper-right
 #host-image-position=lower-right
 ```
 
-Size may be specified in pixels or in percent of width or height (independently).  When one value is specified, the value applies to both widht and height.  x or X are used to separate width and height.  Values may be specified in the main config file or on the command line.
+Size may be specified in pixels or in percent of width or height (independently).  When one value is specified, the value applies to both widht and height.  x or X are used to separate width and height.  Values may be specified in the main config file or on the command line.  The percentage refers to the window size and not the original image size.
 ```
 #Percent of display width and height
 host-image-max-size=25%
