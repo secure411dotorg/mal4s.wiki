@@ -17,6 +17,8 @@ where b8 is the field could be n3 or any other field name for which a matching i
 
 ---
 
+####Details about Image on Hover
+
 There is a new feature available in version 1.2.5 allowing the user to display an image in addition to the hover text when hovering over a host.
 
 The images will not be displayed unless the directory is specified with `--host-image-dir DIR` or in the main config file `host-image-dir=DIR`
