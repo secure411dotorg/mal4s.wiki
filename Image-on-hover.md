@@ -3,27 +3,37 @@
 Add to your main config file such as mal4s-local.conf:
 
 ```
-host-image-dir=/path/example/your.png
-host-image-position=upper-right
-host-image-max-size=250px
+# host-image-dir activates the feature
+host-image-dir=/path2/images/
+# The max size is configurable in pixels or percentage
+# use an integer for pixels or append % for percent
+# defaults to 25%
+#host-image-max-size=25%
+#host-image-max-size=25%x150
+#host-image-max-size=25%x15%
 ```
 
 Add to your text config file such as newns.conf:
 
 ```
+# Hover text position, see notes on positioning below
+hover-position=lower-left
+# Image position
+host-image-position=upper-right
+# Default is plotter-image
 host-image-field=b8
 ```
-where b8 is the field could be n3 or any other field name for which a matching image file exists in the host-image-dir location. If the field contains "mx-flag" then the image name could be mx-flag.png, mx-flag.jpg, or mx-flag.jpeg.
+Where b8 is the field could be n3 or any other field name for which a matching image file exists in the host-image-dir location. If the field contains "mx-flag" then the image name could be mx-flag.png, mx-flag.jpg, or mx-flag.jpeg.
 
 ---
 
 ####Details about Image on Hover
 
-There is a new feature available in version 1.2.5 allowing the user to display an image in addition to the hover text when hovering over a host.
+There is an experimental feature available since version 1.2.5 allowing the user to display an image in addition to the hover text when hovering over a host (the round orb or leaf if you prefer).
 
-The images will not be displayed unless the directory is specified with `--host-image-dir DIR` or in the main config file `host-image-dir=DIR`
+To activate the feature, you need only specify `--host-image-dir DIR` on the command line or add `host-image-dir=DIR` in the main config file.
 
-The field the name of the image is selected from is configurable.  The field may be specified at the command line with `--host-image-field FIELD` or in the text config file with `host-image-field=FIELD`.  The command line argument will override the config file.
+The image name comes from the field specified by `host-image-field=FIELD` in the text config or may be specified at the command line with `--host-image-field FIELD`.  The command line argument will override the config file.  There is a default of plotter-image if this option is not specified.
 
 ```
 [text]
@@ -34,7 +44,19 @@ host-image-field=plotter-image
 #host-image-field=b4
 #host-image-field=tld
 ```
-The position and max size are also configurable at the command line or in the main config file.  The hover text position is also adjustable, and will automatically change the default position of the image.
+The hover-position and host-image-position are also configureable in the text section.  Specifying the option at the command line will override the text config.
+
+`hover-position` changes the default location for the host-image-position.  The default for `host-image-position` is upper-right.
+<TABLE>
+<TR><TD><B>Text position</B></TD><TD><B>Image postion</B></TD></TR>
+<TR><TD>mouse</TD><TD>(No change)</TD></TR>
+<TR><TD>upper-right</TD><TD>lower-right</TD></TR>
+<TR><TD>upper-left</TD><TD>lower-left</TD></TR>
+<TR><TD>lower-right</TD><TD>upper-right</TD></TR>
+<TR><TD>lower-left</TD><TD>upper-left</TD></TR>
+</TABLE>
+
+*NOTE:* If you override hover-position at the command line, the option will also set the host-image-position as shown in the table above, even when the host-image-position is set in the text config.  The host-image-positon must also be set at the command line if that is not the desired result.
 
 The image name in the mals file must be the file name without the extension.  Supported extensions are .png, .jpg, and .jpeg.
 ```
@@ -49,7 +71,7 @@ host-image-position=upper-right
 #host-image-position=lower-right
 ```
 
-Size may be specified in pixels or in percent of width or height (idependently).  When one value is specified, the value applies to both widht and height.  x or X are used to separate width and height.  Values may be specified in the main config file or on the command line.
+Size may be specified in pixels or in percent of width or height (independently).  When one value is specified, the value applies to both widht and height.  x or X are used to separate width and height.  Values may be specified in the main config file or on the command line.
 ```
 #Percent of display width and height
 host-image-max-size=25%
@@ -58,9 +80,3 @@ host-image-max-size=25%
 #120 pixels wide by 15% height
 #host-image-max-size=120x15%
 ```
-
-####Tips on combining text hover and image hover settings:
-
-If you specify the hover-position (text that shows when hovering over an orb) to the same position as the host-image-position, Mal4s will shift the host-image-position to a non-conflicting location.
-
-If you set a position in the text config and override it at the command line, then the hover-position will again do automatic positioning.  To avoid that, you would also want to specify host-image-position at the command line.
