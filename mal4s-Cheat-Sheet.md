@@ -23,6 +23,7 @@
 ####Legend and Labels:
 
 * `k`   Toggle display of the legend on left
+* `d`   Press twice to display labels along the branches; press again to turn off
 * (TAB) Cycle through the plotter labels
 * `u`   Toggle display of plotter labels
 * `m`   Toggle mouse visibility
