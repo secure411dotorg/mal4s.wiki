@@ -11,6 +11,18 @@ You can optionally specify one or both config file names on the command line whe
 `mal4s --load-config /opt/mal4s/mal4s.conf --load-text-config /opt/mal4s/httpm.conf 2014-01-01--httpm.conf`
 
 ***
+#####Automatic selection of configuration files
+
+`mal4s.conf` is automatically read from `/usr/local/share/mal4s/` (Linux/Mac) or the under the `INSTALLDIR\data\` directory (Windows) if the file exists, unless `--load-config PATH2CONFIG` is specified at the command line.
+
+Mal4s will attempt to locate a matching text config file based on the input file name unless reading from STDIN.  Text config files are searched for in the working directory first, then the text-config-dir, and then `/usr/local/share/mal4s/` (Linux/Mac) or `INSTALLDIR\data\` directory (Windows).  To take advantage of text config matching, name your file following this format:
+```
+somename--textconfname.mal4s
+sample--newns.mal4s
+```
+The textconfname portion of the file name will match textconfname.conf.  `sample--newns.mal4s` will load `newns.conf` which is included in the mal4s share directory.
+
+The text-config-dir may be specified in the main config with `text-config-dir=/path2/`, or at the command line with `--text-config-dir /path2/`.
 
 ####--load-config mal4s.conf
 ***
@@ -22,6 +34,8 @@ The main config file could be named anything - for ease of referring to it we'll
 #viewport=1024x768
 #viewport=1200x960
 viewport=1920x1280
+# OR
+#fullscreen=true
 ```
 
 I use # at the start of lines that I want to comment out for no effect. By leaving several common screen resolutions in place, I can quickly switch for situations where I attach to an external monitor such as a projector.
@@ -66,6 +80,8 @@ Some additional esoteric settings probably not needed by most Mal4s users can be
 
 ####--load-text-config newns.conf
 ***
+
+`--load-text-config PATH2CONFIG` bypasses the search paths and attempts to load the configuration only from the path specified.  This is required when using STDIN for the input data as the file name can not read from STDIN.
 
 Included in the data/ dir of mal4s is a sample text config file named newns.conf as well as more sample text config files such as httpm.conf and dnsm.conf.
 
@@ -207,7 +223,130 @@ caption-duration SECONDS - How long each captions appears for in seconds.
 caption-offset PIXELS - Horizontal offset of captions (0=centered).
 ```
 ---
-A more complete list of available options is located [here](Which-of-my-configuration-files-is-Mal4s-using-now)
+
+###Built in defaults
+####Text defaults
+`hover-replace-unset=` defaults to blank.
+
+`key-format=${n1}`
+
+`key-width=90.0`
+
+`key-off=false`
+
+`hover-line-1=hover-line-1 not configured`
+
+####[gource] defaults (main section)
+`wrap-hover-lines=true` 
+
+`truncate-hover-lines=false`
+
+`wrap-max-lines=3`
+
+`hover-line-length=50`
+
+`path=-`
+
+`browser-command=` default empty
+
+`ffp=false`
+
+`hide=hosts,branchnames,progress`
+
+`enable-exec=false` Version 1.2.2+
+
+`enable-browser=false` Version 1.2.2+
+
+`disable-exec=true` Version 1.2.2+
+
+`disable-browser=true` Version 1.2.2+
+
+`stop-on-idle=false`
+
+`screenshot-at-end=false` (true also sets `stop-at-end=true`)
+
+`stop-at-end=false`
+
+`dont-stop=false`
+
+`disable-auto-rotate=false`
+
+`auto_skip_seconds=1.0`
+
+`host-idle-time=0.0`
+
+`time-scale=1.0`
+
+`loop=false`
+
+`logo=` empty by default
+
+`logo-offset=20.0x20.0`
+
+`colour-images=false`
+
+`default-plotter-image=` empty by default
+`plotter-image-dir=` empty by default
+
+`camera-mode=overview`
+
+`padding=1.1`
+
+`bloom-multiplier=1.0`
+
+`bloom-intensity=0.025`
+
+`background_colour=000000`
+
+`background-image=PATH_TO/dissectcyber.png`
+
+`title=` empty by default.
+
+`font-size=16`
+
+`branch-colour=FFFFFF`
+
+`font-colour=FFFFFF`
+
+`highlight-colour=FFFFFF`
+
+`selection-colour=FFFFFF` default is `vec3(1.0, 1.0, 0.3f)` unknown HEX translation. 
+
+`elasticity=0.0`
+
+`log-format=mal4s`
+
+`date-format=` default is blank.  Using `hide=date` instead changes animation.
+
+`max-hosts=0` no max by default.
+
+`max-plotter-speed=500.0`
+
+`max-host-lag=5.0`
+
+`plotter-idle-time=3.0`
+
+`plotter-friction=1.0`
+
+`plotter-scale=1.0`
+
+`highlight-all-plotters=false`
+
+`highlight-branches=false`
+
+`caption-file=` blank by default
+
+`caption-duration=10.0`
+
+`caption-size=16`
+
+`caption-offset=0`
+
+`caption-colour=FFFFFF`
+
+`hash-seed=31`
+
+####[display] defaults
 
 #####Gource Controls Documentation
 
