@@ -89,9 +89,11 @@ Included in the data/ dir of mal4s is a sample text config file named newns.conf
 The main purpose of a text config file is to control how imported data fields display on screen when hovering the mouse over a particular ball.
 
 ---
+###Data fields and formatting
 ####Summary of fields:
 [Description of mal4s file fields](Description-of-mal4s-file-fields)
 
+---
 ######Non-displayable Fields:
 
 A few of the fields are required by the original gource platform that Mal4s is based on, such as:
@@ -226,7 +228,7 @@ caption-offset PIXELS - Horizontal offset of captions (0=centered).
 ---
 ###Action configuration settings
 
-The button actions may be configured to execute any command the user is able to run at the command prompt.  For this reason, command execution is disabled by default.  You must add `enable-exec` and/or `enable-browser` to the main config or `--enable-exec`/`--enable-browser` on the command line to enable this feature.
+The button actions for mouse click, f5, f7, f9, and O, for open, may be configured to execute any command the user is able to run at the command prompt.  For this reason, command execution and open browser are disabled by default.  You must add `enable-exec` and/or `enable-browser` to the main config or `--enable-exec`/`--enable-browser` on the command line to enable this feature.
 
 Main config
 ```
