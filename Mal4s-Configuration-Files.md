@@ -34,7 +34,8 @@ The main config file could be named anything - for ease of referring to it we'll
 #viewport=1024x768
 #viewport=1200x960
 viewport=1920x1280
-# OR
+
+# Or for full screen:
 #fullscreen=true
 ```
 
