@@ -224,7 +224,7 @@ caption-duration SECONDS - How long each captions appears for in seconds.
 caption-offset PIXELS - Horizontal offset of captions (0=centered).
 ```
 ---
-#####Action configuration settings
+###Action configuration settings
 
 The button actions may be configured to execute any command the user is able to run at the command prompt.  For this reason, command execution is disabled by default.  You must add `enable-exec` and/or `enable-browser` to the main config or `--enable-exec`/`--enable-browser` on the command line to enable this feature.
 
