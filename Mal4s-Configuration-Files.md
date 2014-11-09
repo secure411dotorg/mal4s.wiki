@@ -224,6 +224,46 @@ caption-duration SECONDS - How long each captions appears for in seconds.
 caption-offset PIXELS - Horizontal offset of captions (0=centered).
 ```
 ---
+#####Action configuration settings
+
+The button actions may be configured to execute any command the user is able to run at the command prompt.  For this reason, command execution is disabled by default.  You must add `enable-exec` and/or `enable-browser` to the main config or `--enable-exec`/`--enable-browser` on the command line to enable this feature.
+
+Main config
+```
+[gource]
+enable-exec=true
+enable-browser=true
+disable-exec=true
+disable-browser=true
+# Mac browsers
+browser-command=open -a Safari
+#browser-command=open -a Firefox
+#browser-command=open -a "Google Chrome"
+```
+Text config
+```
+[text]
+browser-url=http://example.com/?d=${n1}
+mouseclick-action=#!${browser} 'http://www.google.com/search?client=ubuntu&channel=fs&q=${plotter}&ie=utf-8&oe=utf-8'
+f5-action=#>mal4s-out.html <a href="example.com/?d=${host}">${plotter}</a>
+f7-action=#>/home/ubuntu/hostlist.txt ${host}
+f9-action=#!echo 'The possibilities are endless!'
+```
+NOTE: The command in f9-action, "echo", will be executed, but will not display the output, "The possibilities are endless!", to the screen as it logically should.  The output is displayed in a subshell that is not attached to your terminal.  This can be fixed by redirecting the output to file or another program.  If you are using MacOSX, try `#!echo 'The possibilities are endless!' | open -fFn`  The standard output of any command must be redirected to see it.
+
+####Action: Command execution
+
+To execute a command, begin the action with `#!COMMAND` where COMMAND is the command you wish to execute.  Using a complete path to the executable is the best (safest) practice.  Mal4s will perform field substitution using the field identifiers described in [displayable fields identifiers](#displayable-field-identifiers) above.  The `#!${browser}` command can be used to reference the browser set in main config file.
+
+If `browser-command` is not set or `disable-browser` is set, the action will not execute.  Commands other than `#!${browser}` will not execute if `disable-exec` is set. `disable-exec` does not disable the browser command.  The default settings for Mal4s are disable-exec and disable-browser.
+
+####Append text to file
+
+To append text to file, begin the action with `#>pathto/file.ext`.  If the file does not exist, it will be created, if it does, it will be appended to.  Spaces are not permitted in file names or path.
+
+Mal4s stops reading the file name at the first space after `#>`, so failure to follow the no spaces in path or filename rule will result in the file name being wrong.  `#>C:\Program Files\test.out Text` would result in a file being created (or appended to) name C:\Program with `Files\test.out Text` in it.  Note, even if you properly quoted the path and file name, it would still not have the intended result.
+
+---
 
 Image on hover is still experimental, so the options may change.  The feature and related configuration options are described in [Image-on-hover](Image-on-hover)
 
