@@ -155,3 +155,15 @@ Example line:
 		</TD>
 	</TR>
 </TABLE>
+
+####Usage of field addresses
+
+[Image on hover](Image-on-hover)
+
+[Customizing Actions for keys](Customizing-Actions)
+
+[Formatting the key](Mal4s-Configuration-Files#legend-aka-key-field-counts)
+
+[Hover text formatting](Mal4s-Configuration-Files#formatting-the-lines)
+
+
