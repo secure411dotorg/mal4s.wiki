@@ -48,4 +48,4 @@ To append text to file, begin the action with `#>pathto/file.ext`.  If the file 
 
 Mal4s stops reading the file name at the first space after `#>`, so failure to follow the no spaces in path or filename rule will result in the file name being wrong.  `#>C:\Program Files\test.out Text` would result in a file being created (or appended to) name C:\Program with `Files\test.out Text` in it.  Note, even if you properly quoted the path and file name, it would still not have the intended result.
 
-The output text is formatted with field substitution the same as key-format and hover text.
+The output text is formatted with field substitution the same as key-format and hover text.  See [Description of mal4s file fields](Description-of-mal4s-file-fields)
