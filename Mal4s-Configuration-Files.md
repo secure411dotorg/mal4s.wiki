@@ -225,6 +225,8 @@ caption-offset PIXELS - Horizontal offset of captions (0=centered).
 ```
 ---
 
+Image on hover is still experimental, so the options may change.  The feature and related configuration options are described in [Image-on-hover](Image-on-hover)
+
 ###Built in defaults
 ####Text defaults
 `hover-replace-unset=` defaults to blank.
