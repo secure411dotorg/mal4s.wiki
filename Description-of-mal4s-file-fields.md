@@ -2,7 +2,6 @@
 Example line:
 ---
 `1|Pink Elephants|A|alpha/beta/example.com|C638EE|pinkelephant|This is an example|Give me more`
-
 <TABLE>
 <TR><TD><SPAN title="This field controls the timing of new items appearing in the display. With date-format set, this displays as the date on screen and is converted as a unix time stamp"><B>INDEX</B></SPAN></TD><TD><SPAN title="This is the name of the host plotter which is optionally displayed above the plotter"><B>Plotter</B></SPAN></TD><TD><B>Action</B></TD><TD><B>Branching fields</B></TD><TD><B>Host(.tld)</B></TD><TD><B>Color(Hex)</B></TD>
 
