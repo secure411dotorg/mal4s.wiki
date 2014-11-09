@@ -37,6 +37,7 @@ The image name comes from the field specified by `host-image-field=FIELD` in the
 
 *NOTE:* The image field must not contain the extension.  So for `example.png`, the field value would be `example`.  If the directory of images contains `example.png` and `example.jpg`, only one of the images will be used.
 
+For a full explanation of the fields and their addresses, see [Description of mal4s file fields](Description-of-mal4s-file-fields)
 ```
 [text]
 host-image-field=plotter-image
