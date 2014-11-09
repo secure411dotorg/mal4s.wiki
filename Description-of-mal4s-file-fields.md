@@ -102,7 +102,7 @@ Example line:
 			<SPAN title="This HEX value sets the color of the orb representing host."><B>Color</B></SPAN>
 		</TD>
 		<TD>
-			<SPAN title="Matched to the image name, pinkelephant will match a file named pinkelephant.png, pinkelephant.jpg, or pinkelephant.jpeg">
+			<SPAN title='Matched to the image name.  The value "pinkelephant" will match a file named pinkelephant.png, pinkelephant.jpg, or pinkelephant.jpeg'>
 				<B>Plotter Image</B>
 			</SPAN>
 		</TD>
