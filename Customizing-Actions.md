@@ -1,5 +1,5 @@
 --- 
-[Testing](#Append-text-to-file)
+[Testing](#append-text-to-file)
 
 ####To disable Mal4s config files from executing external programs
 
