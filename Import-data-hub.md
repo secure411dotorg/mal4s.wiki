@@ -46,6 +46,8 @@ Send email to data at dissectcyber dot com to request access to automated parsin
 
 ####Format of *.mal4s files:
 
+[Description of mal4s file fields](Description-of-mal4s-file-fields)
+
 Mal4s files are plain text and contain one record per line. Each line causes the display of one colored ball in the screen which carries with it all the details to display in the text box that appears when hovering your mouse cursor over that ball.
 
 Mal4s lines have three types of fields:
