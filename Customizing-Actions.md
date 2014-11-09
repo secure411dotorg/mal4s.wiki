@@ -38,7 +38,7 @@ NOTE: The command in f9-action, "echo", will be executed, but not display the ou
 
 ###Action: Command execution
 
-To execute a command, begin the action with `#!COMMAND` where COMMAND is the command you wish to execute.  Using a complete path to the executable is the best (safest) practice.  Mal4s will perform [field substitution](Hover-box-text-formatting) as it does for key-format and hover-line-NUM to format the command.  The `#!${browser}` command can be used to reference the browser set in the [gource] section from the main config file.
+To execute a command, begin the action with `#!COMMAND` where COMMAND is the command you wish to execute.  Using a complete path to the executable is the best (safest) practice.  Mal4s will perform [[Testing|Append-text-to-file]] as it does for key-format and hover-line-NUM to format the command.  The `#!${browser}` command can be used to reference the browser set in the [gource] section from the main config file.
 
 If `browser-command` is not set or `disable-browser` is set, the action will not execute.  Commands other than `#!${browser}` will not execute if `disable-exec` is set (note that disable-exec will not disable the browser command).
 
