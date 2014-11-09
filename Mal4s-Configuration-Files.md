@@ -71,6 +71,10 @@ Included in the data/ dir of mal4s is a sample text config file named newns.conf
 
 The main purpose of a text config file is to control how imported data fields display on screen when hovering the mouse over a particular ball.
 
+---
+####Summary of fields:
+[Description of mal4s file fields](Description-of-mal4s-file-fields)
+
 ######Non-displayable Fields:
 
 A few of the fields are required by the original gource platform that Mal4s is based on, such as:
@@ -202,6 +206,8 @@ caption-colour FFFFFF - Caption colours in hex (eg FF0000).
 caption-duration SECONDS - How long each captions appears for in seconds.
 caption-offset PIXELS - Horizontal offset of captions (0=centered).
 ```
+---
+A more complete list of available options is located [here](Which-of-my-configuration-files-is-Mal4s-using-now)
 
 #####Gource Controls Documentation
 
