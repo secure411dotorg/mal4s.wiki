@@ -3,6 +3,8 @@
 ###Wiki pages changed in the last 30 days
 ---
 
+November 11: [Compile on ubuntu](https://github.com/secure411dotorg/mal4s/wiki/Compile-on-ubuntu)
+
 November 9: [Mal4s Configuration Files](https://github.com/secure411dotorg/mal4s/wiki/Mal4s-Configuration-Files)
 
 November 9: [mal4s Cheat Sheet](https://github.com/secure411dotorg/mal4s/wiki/mal4s-Cheat-Sheet)
