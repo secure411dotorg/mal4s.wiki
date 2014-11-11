@@ -1,5 +1,7 @@
 ***
-UPDATE: Mal4s now successfully compiles with SDL2 on 14.04
+UPDATE: Mal4s now successfully compiles with SDL2 on 14.04 and 14.10
+
+Attempts to compile on 13.04/13.10 were not successful.  Support for 13.x has reached end of life status.
 
 ***
 Tested with Ubuntu 12.04 and 14.04 LTS
@@ -12,7 +14,7 @@ sudo apt-get install git build-essential autoconf libtool libsdl1.2-dev \
 libsdl-image1.2-dev libpcre3-dev libfreetype6-dev libglew-dev libglm-dev \
 libboost-filesystem-dev libtinyxml-dev libsdl-mixer1.2-dev
 
-# Ubuntu 14.04
+# Ubuntu 14.04 and 14.10
 sudo apt-get install git build-essential autoconf libtool libsdl2-dev \
 libsdl2-image-dev libpcre3-dev libfreetype6-dev libglew-dev libglm-dev \
 libboost-filesystem-dev libtinyxml-dev libsdl2-mixer-dev
