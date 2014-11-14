@@ -3,6 +3,8 @@ Example line:
 ---
 `1|Pink Elephants|A|alpha/beta/example.com|C638EE|pinkelephant|This is an example|Give me more fields`
 
+***Hover over table cells for added info***
+
 <TABLE>
 	<TR>
 		<TD>
