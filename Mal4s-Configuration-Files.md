@@ -11,7 +11,7 @@ You can optionally specify one or both config file names on the command line whe
 `mal4s --load-config /opt/mal4s/mal4s.conf --load-text-config /opt/mal4s/httpm.conf 2014-01-01--httpm.conf`
 
 ***
-#####Automatic selection of configuration files
+##### Automatic selection of configuration files
 
 `mal4s.conf` is automatically read from `/usr/local/share/mal4s/` (Linux/Mac) or the under the `INSTALLDIR\data\` directory (Windows) if the file exists, unless `--load-config PATH2CONFIG` is specified at the command line.
 
@@ -24,7 +24,7 @@ The textconfname portion of the file name will match textconfname.conf.  `sample
 
 The text-config-dir may be specified in the main config with `text-config-dir=/path2/`, or at the command line with `--text-config-dir /path2/`.
 
-####--load-config mal4s.conf
+#### --load-config mal4s.conf
 ***
 
 The main config file could be named anything - for ease of referring to it we'll call it mal4s.conf. The first thing you may wish to customize is the viewport resolution for the size of your screen:
@@ -79,7 +79,7 @@ Some additional esoteric settings probably not needed by most Mal4s users can be
 
 ***
 
-####--load-text-config newns.conf
+#### --load-text-config newns.conf
 ***
 
 `--load-text-config PATH2CONFIG` bypasses the search paths and attempts to load the configuration only from the path specified.  This is required when using STDIN for the input data as the file name can not read from STDIN.
@@ -89,8 +89,8 @@ Included in the data/ dir of mal4s is a sample text config file named newns.conf
 The main purpose of a text config file is to control how imported data fields display on screen when hovering the mouse over a particular ball.
 
 ---
-###Data fields and formatting
-####Summary of fields:
+### Data fields and formatting
+#### Summary of fields:
 [Description of mal4s file fields](Description-of-mal4s-file-fields)
 
 ---
@@ -103,7 +103,7 @@ A few of the fields are required by the original gource platform that Mal4s is b
 
 The fields mentioned above are not addressable or displayable.
 
-######Displayable Field Identifiers
+###### Displayable Field Identifiers
 
 Pipe symbols `|` delimit all fields except the "branching" field which is delimited by forward slash `/`. Branching fields are what creates a new branching off of the diagram. 
 
@@ -125,7 +125,7 @@ A few fields have names, such as `plotter`, `host`, and `tld`. We tried to keep 
 
 ![hover-box-format-sample](https://f.cloud.github.com/assets/655557/1850351/3529482e-76cf-11e3-9a11-5f124b984865.png)
 
-######Formatting the lines
+###### Formatting the lines
 Under the [text] section of the config file, `hover-line-NUM=FORMAT` will define the hover text format.
 
 ```
@@ -184,7 +184,7 @@ Mal4s supports a maximum of 16 hover lines.  You must specify each line from 1 t
 
 ***
 
-####Legend aka Key Field Counts:
+#### Legend aka Key Field Counts:
 ---
 
 By default a legend with counts displays on the left side of the screen. The field(s) to aggregate in the count are set using the `key-format` under the `[text]` section, normally located in the text config file.
@@ -202,7 +202,7 @@ You can adjust the width of the key with `key-width`.  Key width should be an in
 ![mal4s-sample](https://f.cloud.github.com/assets/655557/1850188/621dfef8-76c8-11e3-8050-2b1c7b59a801.png)
 
 ***
-####Timeline Captions
+#### Timeline Captions
 ---
 
 Mal4s can display captions along the timeline by specifying a caption file (using --caption-file) in the pipe ('|') delimited format below:
@@ -226,7 +226,7 @@ caption-duration SECONDS - How long each captions appears for in seconds.
 caption-offset PIXELS - Horizontal offset of captions (0=centered).
 ```
 ---
-###Action configuration settings
+### Action configuration settings
 
 The button actions for mouse click, f5, f7, f9, and O, for open, may be configured to execute any command the user is able to run at the command prompt.  For this reason, command execution and open browser are disabled by default.  You must add `enable-exec` and/or `enable-browser` to the main config or `--enable-exec`/`--enable-browser` on the command line to enable this feature.
 
@@ -253,13 +253,13 @@ f9-action=#!echo 'The possibilities are endless!'
 ```
 NOTE: The command in f9-action, "echo", will be executed, but will not display the output, "The possibilities are endless!", to the screen as it logically should.  The output is displayed in a subshell that is not attached to your terminal.  This can be fixed by redirecting the output to file or another program.  If you are using MacOSX, try `#!echo 'The possibilities are endless!' | open -fFn`  The standard output of any command must be redirected to see it.
 
-####Action: Command execution
+#### Action: Command execution
 
 To execute a command, begin the action with `#!COMMAND` where COMMAND is the command you wish to execute.  Using a complete path to the executable is the best (safest) practice.  Mal4s will perform field substitution using the field identifiers described in [displayable fields identifiers](#displayable-field-identifiers) above.  The `#!${browser}` command can be used to reference the browser set in main config file.
 
 If `browser-command` is not set or `disable-browser` is set, the action will not execute.  Commands other than `#!${browser}` will not execute if `disable-exec` is set. `disable-exec` does not disable the browser command.  The default settings for Mal4s are disable-exec and disable-browser.
 
-####Append text to file
+#### Append text to file
 
 To append text to file, begin the action with `#>pathto/file.ext`.  If the file does not exist, it will be created, if it does, it will be appended to.  Spaces are not permitted in file names or path.
 
@@ -269,8 +269,8 @@ Mal4s stops reading the file name at the first space after `#>`, so failure to f
 
 Image on hover is still experimental, so the options may change.  The feature and related configuration options are described in [Image-on-hover](Image-on-hover)
 
-###Built in defaults
-####Text defaults
+### Built in defaults
+#### Text defaults
 `hover-replace-unset=` defaults to blank.
 
 `key-format=${n1}`
@@ -281,7 +281,7 @@ Image on hover is still experimental, so the options may change.  The feature an
 
 `hover-line-1=hover-line-1 not configured`
 
-####[gource] defaults (main section)
+#### [gource] defaults (main section)
 `wrap-hover-lines=true` 
 
 `truncate-hover-lines=false`
@@ -391,9 +391,9 @@ Image on hover is still experimental, so the options may change.  The feature an
 
 `hash-seed=31`
 
-####[display] defaults
+#### [display] defaults
 
-#####Gource Controls Documentation
+##### Gource Controls Documentation
 
 FIXME make sure we are documenting every possible option including those mentioned in the gource docs:
 
