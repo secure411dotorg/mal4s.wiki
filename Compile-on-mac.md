@@ -59,7 +59,7 @@ Early beta users [click here for how to remove early beta versions](Mac-remove-e
 ***
 
 
-# # # Installing Homebrew on Mac
+Installing Homebrew on Mac
 1.	Before installing Homebrew do the following:
 o	Make sure that all upgrades are up to date 
 o	Install Xcode go to  developer.apple.com/downloads  
