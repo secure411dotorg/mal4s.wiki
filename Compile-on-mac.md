@@ -57,3 +57,31 @@ brew remove --force mal4s;brew install -v --fresh mal4s --HEAD
 Early beta users [click here for how to remove early beta versions](Mac-remove-early-beta)
 
 ***
+
+
+Installing Homebrew on Mac
+1.	Before installing Homebrew do the following:
+o	Make sure that all upgrades are up to date 
+o	Install Xcode go to  developer.apple.com/downloads  
+o	Install Homebrew to /usr/local only is recommended
+
+2.	In terminal paste /bin/bash -c “$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)”
+
+Installing Zetalytics API on Mac 
+
+1.	Open Terminal 
+
+2.	If you have Homebrew already installed go to step 3, if not Install Homebrew- (you need Homebrew installed in order to download Python 3 and pip) 
+Paste into Terminal
+**/bin/bash -c “$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)”**
+
+
+3.	Install Python 3- paste **brew install python** into Terminal (the Zetalytics API won’t install unless you have Python 3) 
+
+4.	Install pip- paste curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py into Terminal followed by the command python get-pip.py
+
+5.	Check to see if you have the right pip version installed, type which pip into Terminal, it should say /Library/Frameworks/Python.framework/Versions/3.8/bin/pip
+To Upgrade pip Paste   **pip install -U pip**
+
+6.	Install Zetalytics API-  In Terminal paste **pip3 install zetalytics-api **
+
