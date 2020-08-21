@@ -83,5 +83,24 @@ Paste into Terminal
 5.	Check to see if you have the right pip version installed, type which pip into Terminal, it should say /Library/Frameworks/Python.framework/Versions/3.8/bin/pip
 To Upgrade pip Paste   **pip install -U pip**
 
-6.	Install Zetalytics API-  In Terminal paste **pip3 install zetalytics-api **
+6.	Install Zetalytics API-  In Terminal paste pip3 install zetalytics-api
 
+
+Installing Mal4s on a Mac
+Make sure to install Homebrew before installing Mal4s
+
+1.	In Terminal paste 
+        brew update
+
+2.	In Terminal paste 
+        brew doctor
+
+3.	Install sdl2 – In Terminal paste 
+        brew -v install sdl2
+
+4.	Install Mal4s  - In terminal paste
+
+        brew tap Zlightning/mal4s
+
+
+        xxxxxxxxxxx
