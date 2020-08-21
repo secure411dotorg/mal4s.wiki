@@ -5,4 +5,4 @@
 ---
 
 
-No recent changes
+August 21: [Compile-on-mac](https://github.com/secure411dotorg/mal4s/wiki/Compile-on-mac)
