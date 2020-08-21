@@ -59,7 +59,7 @@ Early beta users [click here for how to remove early beta versions](Mac-remove-e
 ***
 
 
-# # Installing Homebrew on Mac
+# # # Installing Homebrew on Mac
 1.	Before installing Homebrew do the following:
 o	Make sure that all upgrades are up to date 
 o	Install Xcode go to  developer.apple.com/downloads  
@@ -80,13 +80,14 @@ Paste into Terminal
 
 4.	Install pip- paste curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py into Terminal followed by the command python get-pip.py
 
-5.	Check to see if you have the right pip version installed, type which pip into Terminal, it should say /Library/Frameworks/Python.framework/Versions/3.8/bin/pip
+5.	Check to see if you have the right pip version installed, type which pip into Terminal, it should say    /Library/Frameworks/Python.framework/Versions/3.8/bin/pip
+
 To Upgrade pip Paste   **pip install -U pip**
 
 6.	Install Zetalytics API-  In Terminal paste pip3 install zetalytics-api
 
 
-Installing Mal4s on a Mac
+# Installing Mal4s on a Mac
 Make sure to install Homebrew before installing Mal4s
 
 1.	In Terminal paste 
