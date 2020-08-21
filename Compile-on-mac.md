@@ -59,15 +59,16 @@ Early beta users [click here for how to remove early beta versions](Mac-remove-e
 ***
 
 
-Installing Homebrew on Mac
-1.	Before installing Homebrew do the following:
-o	Make sure that all upgrades are up to date 
-o	Install Xcode go to  developer.apple.com/downloads  
-o	Install Homebrew to /usr/local only is recommended
+# Installing Homebrew on Mac
+1.Before installing Homebrew do the following:
+
+* Make sure that all upgrades are up to date 
+* Install Xcode go to  developer.apple.com/downloads  
+* Install Homebrew to /usr/local only is recommended
 
 2.	In terminal paste /bin/bash -c “$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)”
 
-## Installing Zetalytics API on Mac
+# Installing Zetalytics API on Mac
 
 1.	Open Terminal 
 
